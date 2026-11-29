@@ -1,19 +1,19 @@
 {
-  "target": 535,
-  "published": 535,
+  "target": 542,
+  "published": 542,
   "domains": 54,
-  "colours": 2831,
-  "updatedAt": "2026-11-27T22:07:02Z",
+  "colours": 2862,
+  "updatedAt": "2026-11-28T22:07:14Z",
   "reviewed": true,
-  "previousPublished": 528,
+  "previousPublished": 535,
   "added": 7,
   "newIds": [
-    "neurips2026-auteur",
-    "neurips2026-faithfulfaces",
-    "neurips2026-lamo",
-    "neurips2026-phyprobe",
-    "neurips2026-pila",
-    "neurips2026-socialdirector",
-    "neurips2026-diffusion-drf"
+    "neurips2026-turbovggt",
+    "neurips2026-omniselect",
+    "neurips2026-blarm",
+    "neurips2026-sp2ec",
+    "neurips2026-twinprune",
+    "neurips2026-nrf-gs",
+    "neurips2026-peach"
   ]
 }
