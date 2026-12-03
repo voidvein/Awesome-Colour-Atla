@@ -20334,5 +20334,232 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "仅裁切冻结骨干，排除鱼眼照片、位置编码色图和输出示例。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-sr-prominence",
+    "order": 563,
+    "name": "SR-Prominence",
+    "title": "SR-Prominence: A Crowdsourced Protocol and Dataset Suite for Perceptually-Weighted Super-Resolution Artifact Evaluation",
+    "domain": "图像恢复",
+    "tags": [
+      "图像恢复",
+      "显著性",
+      "特征融合"
+    ],
+    "mood": "浅橙色 × 浅蓝色 × 浅绿色",
+    "colors": [
+      "#FFF2CC",
+      "#FFE6CC",
+      "#DAE8FC",
+      "#D5E8D4"
+    ],
+    "analysis": "浅黄标记低分辨率输入，桃色串起三套对照图像及特征，蓝色表示汇合模块，绿框标注输出。",
+    "usage": "多输入架构可先用同一色系汇集输入，再用冷色标出融合步骤。",
+    "image": "assets/batch500/neurips2026-sr-prominence.webp",
+    "thumbnail": "assets/batch500/neurips2026-sr-prominence-thumb.webp",
+    "figure": "Figure 9",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.14847v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/image_restoration/sr-prominence_a_crowdsourced_protocol_and_dataset_suite_for_perceptually-weighte/",
+    "provenance": "Ivan Molodetskikh, Kirill Malyshev, Mark Mirgaleev, Nikita Zagainov, Evgeney Bogatyrev, Dmitriy Vatolin · SR-Prominence: A Crowdsourced Protocol and Dataset Suite for Perceptually-Weighted Super-Resolution Artifact Evaluation · arXiv:2605.14847v2 · Figure 9 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.14847v2/arch-long-v3.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 9 的网络示意，未使用论文的样例、热图或结果面板。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-baton",
+    "order": 564,
+    "name": "Baton",
+    "title": "Baton: Explicit Semantic Blueprints for Joint Video-Audio Generation",
+    "domain": "音频/语音",
+    "tags": [
+      "音频/语音",
+      "音视频生成",
+      "条件规划"
+    ],
+    "mood": "蓝色 × 浅橙色",
+    "colors": [
+      "#4E94D9",
+      "#F6C5AC"
+    ],
+    "analysis": "蓝橙两路在规划器与扩散模块之间保持一致，交叉注意力连线说明信息交换的位置。",
+    "usage": "在跨模态结构的不同高度保持每种模态的颜色不变。",
+    "image": "assets/batch500/neurips2026-baton.webp",
+    "thumbnail": "assets/batch500/neurips2026-baton-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.25195v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/",
+    "provenance": "Shuyuan Tu, Qi Tian, Zihan Yang, Yue Wu, Xintong Han, Weijie Kong, Jiangfeng Xiong, Jian-Wei Zhang, Zhao Zhong, Liefeng Bo, Zuxuan Wu, Yu-Gang Jiang · Baton: Explicit Semantic Blueprints for Joint Video-Audio Generation · arXiv:2605.25195v2 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.25195v2/framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "截取图 2 中央双分支的计算区，移除视频帧及右侧音频示例。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-av-flamingo",
+    "order": 565,
+    "name": "Audio-Visual Flamingo",
+    "title": "Audio-Visual Flamingo: Open Audio-Visual Intelligence for Long and Complex Videos",
+    "domain": "音频/语音",
+    "tags": [
+      "音频/语音",
+      "多模态理解",
+      "时序对齐"
+    ],
+    "mood": "浅黄色 × 浅绿色 × 浅蓝色",
+    "colors": [
+      "#F7E4A7",
+      "#CFE3D8",
+      "#C5DAEF",
+      "#F5C8C0"
+    ],
+    "analysis": "视觉与音频 token 用蓝、粉区分，绿色提示词流在对齐层汇合，浅黄突出时间编码。",
+    "usage": "用同色的 token 和适配器提示读者这些层沿用同一模态。",
+    "image": "assets/batch500/neurips2026-av-flamingo.webp",
+    "thumbnail": "assets/batch500/neurips2026-av-flamingo-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2607.16107v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/",
+    "provenance": "Sreyan Ghosh1,2,∗ Arushi Goel1,∗ Kaousheik Jayakumar2 Lasha Koroshinadze2 Nishit Anand2 Siddharth Gururani1 Hanrong Ye1 Pritam Biswas1 Yuanhang Su1 Ehsan Hosseini-Asl1 Sang-gil Lee1 Zhifeng Kong1 Jaehyeon Kim1 Sungwon Kim1 Karan Sapra1 S Sakshi2 Ramani Duraiswami2 Dinesh Manocha2 Andrew Tao1 Mohammad Shoeybi1 Bryan Catanzaro1 Ming-Yu Liu1 Wei Ping1 1NVIDIA, USA 2University of Maryland, USA Code Model Project Page Dataset Demo · Audio-Visual Flamingo: Open Audio-Visual Intelligence for Long and Complex Videos · arXiv:2607.16107v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2607.16107v1/temp_3.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留输入嵌入与时序对齐模块，裁除训练横幅、模型标志、输入照片和示例波形。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-robust-audio",
+    "order": 566,
+    "name": "Adaptive Compression",
+    "title": "Adaptive Compression and Targeted Perturbation: A Unified Framework for Generalized Audio Deepfake Detection",
+    "domain": "音频/语音",
+    "tags": [
+      "音频/语音",
+      "音频防伪",
+      "自适应路由"
+    ],
+    "mood": "浅蓝色 × 浅粉色 × 浅黄色",
+    "colors": [
+      "#B8D0F1",
+      "#D0CDE2",
+      "#E0AFC7",
+      "#FFF4C2"
+    ],
+    "analysis": "浅黄标出路由器，紫、蓝与玫粉色块区分压缩池、汇合及输出 token。",
+    "usage": "并行池内保持同类 token 的颜色一致，只给路由节点独立的强调色。",
+    "image": "assets/batch500/neurips2026-robust-audio.webp",
+    "thumbnail": "assets/batch500/neurips2026-robust-audio-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.16049v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/adaptive_compression_and_targeted_perturbation_a_unified_framework_for_generaliz/",
+    "provenance": "Jianqiao Cui, Haoxian Zhu, Hanbiao Meng, Yanghao Zhang22footnotemark: 2 · Adaptive Compression and Targeted Perturbation: A Unified Framework for Generalized Audio Deepfake Detection · arXiv:2610.16049v1 · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.16049v1/pipeline_nips.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "截取图 1 自适应路由与压缩池示意，去掉训练声谱及热图。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-gs-codec",
+    "order": 567,
+    "name": "GS-Codec",
+    "title": "GS-Codec: A Gaussian-Splatting Bottleneck for Neural Audio Coding",
+    "domain": "音频/语音",
+    "tags": [
+      "音频/语音",
+      "音频编码",
+      "高斯瓶颈"
+    ],
+    "mood": "浅橙色 × 浅绿色",
+    "colors": [
+      "#FAE093",
+      "#EAF0EB",
+      "#F5C6A8"
+    ],
+    "analysis": "黄色编码器与桃色解码器夹着浅绿色优化模块，直接提示中间高斯表示承担压缩。",
+    "usage": "把成对的编码和解码画成形状呼应、但色相不同的模块。",
+    "image": "assets/batch500/neurips2026-gs-codec.webp",
+    "thumbnail": "assets/batch500/neurips2026-gs-codec-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.04651v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/gs_codec_a_gaussian_splatting_bottleneck_for_neural_audio_coding/",
+    "provenance": "Ron Aluf, Alon Canfi, Eliya Nachmani · GS-Codec: A Gaussian-Splatting Bottleneck for Neural Audio Coding · arXiv:2610.04651v1 · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.04651v1/figures/fig_train_pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 1 上部训练流程；不取波形图线、底色或下方量化区的颜色。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mast",
+    "order": 568,
+    "name": "MAST",
+    "title": "MAST: Label-Efficient, Robust, and Generalizable Sound Detection for Biodiversity Monitoring via Masked Audio Pretraining and Self-Training",
+    "domain": "音频/语音",
+    "tags": [
+      "音频/语音",
+      "声学检测",
+      "自训练"
+    ],
+    "mood": "浅绿色 × 橙色 × 浅橙色",
+    "colors": [
+      "#B4E4A1",
+      "#C04F15",
+      "#F2C6A9",
+      "#F1AA84"
+    ],
+    "analysis": "循环中的绿框连续标出模型状态，深橙与浅桃把伪标签池、专家标注池分开。",
+    "usage": "在迭代图中，同色标示同一实体的不同版本，数据池另用暖色。",
+    "image": "assets/batch500/neurips2026-mast.webp",
+    "thumbnail": "assets/batch500/neurips2026-mast-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.15221v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/mast_label-efficient_robust_and_generalizable_sound_detection_for_biodiversity_m/",
+    "provenance": "Tianyi Xu, Daniel L. Pimentel-Alarcón, Zuzana Buřivalová, Claudia Solís-Lemus, University of Wisconsin--Madison · MAST: Label-Efficient, Robust, and Generalizable Sound Detection for Biodiversity Monitoring via Masked Audio Pretraining and Self-Training · arXiv:2609.15221v1 · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.15221v1/figure2_frame.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅截取图 3 的分阶段自训练流程区，排除左侧声谱、重建示例和检测图。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-nava",
+    "order": 569,
+    "name": "NAVA",
+    "title": "Native Audio-Visual Alignment for Generation",
+    "domain": "音频/语音",
+    "tags": [
+      "音频/语音",
+      "音视频生成",
+      "分层对齐"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅绿色",
+    "colors": [
+      "#DAE3F2",
+      "#FFF2CF",
+      "#E2F0DB"
+    ],
+    "analysis": "蓝和黄从分离的模态 token 留到共享层，绿色强调联合注意力与对齐后的公共路径。",
+    "usage": "逐层改变配色的含义前，先保留一组贯穿全图的模态标记。",
+    "image": "assets/batch500/neurips2026-nava.webp",
+    "thumbnail": "assets/batch500/neurips2026-nava-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.30073v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/",
+    "provenance": "Longbin Ji*, Guan Wang*, Xuan Wei, Chenye Yang, Xiangrui Liu, Shuohuan Wang, Yu Sun, Jingzhou He · Native Audio-Visual Alignment for Generation · arXiv:2605.30073v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.30073v1/figs/arch.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "截取图 2 右侧的分层对齐与统一融合，不含左侧图片或声谱图。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
