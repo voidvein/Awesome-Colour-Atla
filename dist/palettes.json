@@ -20107,5 +20107,232 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "保留图 3 的分块锚点和 LTX-2 结构示意，不加入论文的物体照片或重建结果。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-articraft",
+    "order": 556,
+    "name": "Articraft",
+    "title": "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation",
+    "domain": "3D 生成与编辑",
+    "tags": [
+      "3D 生成与编辑",
+      "方法图",
+      "Agent"
+    ],
+    "mood": "深青色 × 浅绿色 × 红色",
+    "colors": [
+      "#347166",
+      "#E0F9E5",
+      "#DD9899",
+      "#9AB8B3"
+    ],
+    "analysis": "首轮执行反馈用深青标识步骤、浅绿标识代码增量、红色提示运行错误。",
+    "usage": "适合区分程序修订与执行反馈，不用红绿单独传递状态。",
+    "image": "assets/batch500/neurips2026-articraft.webp",
+    "thumbnail": "assets/batch500/neurips2026-articraft-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.15187v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_vision/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/",
+    "provenance": "Matt Zhou, Ruining Li, Xiaoyang Lyu, Zhaomou Song, Zhening Huang, Chuanxia Zheng, Christian Rupprecht, Andrea Vedaldi, Shangzhe Wu · Articraft: An Agentic System for Scalable Articulated 3D Asset Generation · arXiv:2605.15187v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.15187v1/method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切首轮修订步骤，排除下部资产预览。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-birth",
+    "order": 557,
+    "name": "Birth–Death",
+    "title": "Birth-Death Structural Learning for 3D Gaussian Splatting",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建",
+      "方法图",
+      "高斯溅射"
+    ],
+    "mood": "浅红色 × 浅绿色 × 红色",
+    "colors": [
+      "#FBF2F0",
+      "#BBD4BB",
+      "#FA0000",
+      "#569959"
+    ],
+    "analysis": "删除与增加的规则分列，暖红和绿分别标识两种操作。",
+    "usage": "适合在同一流程中并排展示相反操作，用标题确保无障碍。",
+    "image": "assets/batch500/neurips2026-birth.webp",
+    "thumbnail": "assets/batch500/neurips2026-birth-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.34344v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_reconstruction/birth-death_structural_learning_for_3d_gaussian_splatting/",
+    "provenance": "Quan Tran Hong Long Nguyen-Chi Binh T. Nguyen 26quan.th@vinuni.edu.vn lc.stilldomath@gmail.com binh.nt2@vinuni.edu.vn Center for AI Research, VinUniversity Hanoi, Vietnam · Birth-Death Structural Learning for 3D Gaussian Splatting · arXiv:2610.34344v1 · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.34344v1/main_pipeline_2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切出生与移除两块规则，排除渲染和点云。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-anchor3dgs",
+    "order": 558,
+    "name": "Anchor3DGS",
+    "title": "Anchor3DGS: Feed-Forward 3D Gaussian Splatting with Compact Anchor-Based Representation",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建",
+      "方法图",
+      "高斯溅射"
+    ],
+    "mood": "紫色 × 浅紫色 × 浅绿色",
+    "colors": [
+      "#7030A0",
+      "#C787E8",
+      "#CCBAE2",
+      "#BCDDB3"
+    ],
+    "analysis": "紫色条带编码特征，绿色节点保留锚点身份。",
+    "usage": "适合用颜色加形状区分图中节点和属性。",
+    "image": "assets/batch500/neurips2026-anchor3dgs.webp",
+    "thumbnail": "assets/batch500/neurips2026-anchor3dgs-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.21634v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_reconstruction/anchor3dgs_feed-forward_3d_gaussian_splatting_with_compact_anchor-based_represen/",
+    "provenance": "Sheng Ye, Jiangke Lin, Fudong Wang, Yi Yuan, Zhen-Hui Dong, Yong-Jin Liu · Anchor3DGS: Feed-Forward 3D Gaussian Splatting with Compact Anchor-Based Representation · arXiv:2610.21634v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.21634v1/pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切遮挡感知聚合和自注意力，排除输入照片和渲染。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-q-probe",
+    "order": 559,
+    "name": "Q-Probe",
+    "title": "Q-Probe: Scaling Image Quality Assessment to High Resolution via Context-Aware Agentic Probing",
+    "domain": "图像恢复",
+    "tags": [
+      "图像恢复",
+      "方法图",
+      "奖励"
+    ],
+    "mood": "绿色 × 浅黄色 × 蓝色",
+    "colors": [
+      "#A8D18D",
+      "#FFE699",
+      "#8FABDD"
+    ],
+    "analysis": "绿、黄、蓝的小块区分排序奖励示意中的候选。",
+    "usage": "适合说明候选与排序关系，不把色值当作分数。",
+    "image": "assets/batch500/neurips2026-q-probe.webp",
+    "thumbnail": "assets/batch500/neurips2026-q-probe-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2601.15356v6",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/image_restoration/q-probe_scaling_image_quality_assessment_to_high_resolution_via_context-aware_ag/",
+    "provenance": "Xiang Li, Xueheng Li, Yu Wang, Xuanhua He, Zhangchi Hu, Chengjun Xie · Q-Probe: Scaling Image Quality Assessment to High Resolution via Context-Aware Agentic Probing · arXiv:2601.15356v6 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2601.15356v6/SFTtrage.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切排序奖励块，排除训练输入照片和裁剪示例。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-setdiff",
+    "order": 560,
+    "name": "SetDiff",
+    "title": "Enhancing Novel View Synthesis via Geometry Grounded Set Diffusion",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建",
+      "方法图",
+      "扩散"
+    ],
+    "mood": "浅粉色 × 浅蓝色",
+    "colors": [
+      "#F1CFED",
+      "#CFDBE2"
+    ],
+    "analysis": "浅粉强调 Set Mixer，浅蓝对照其余网络模块。",
+    "usage": "适合用单个强调色定位主要贡献。",
+    "image": "assets/batch500/neurips2026-setdiff.webp",
+    "thumbnail": "assets/batch500/neurips2026-setdiff-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2601.07540v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_reconstruction/enhancing_novel_view_synthesis_via_geometry_grounded_set_diffusion/",
+    "provenance": "Farhad G. Zanjani Hong Cai Amirhossein Habibian, {fzanjani, hongcai, ahabibia}@qti.qualcomm.com · Enhancing Novel View Synthesis via Geometry Grounded Set Diffusion · arXiv:2601.07540v3 · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2601.07540v3/overview_figure_v2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切二维 U-Net 核心，排除照片、几何图和注意力图。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-unisharp",
+    "order": 561,
+    "name": "UniSHARP",
+    "title": "UniSHARP: Universal Sharp Monocular View Synthesis",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建",
+      "方法图",
+      "高斯溅射"
+    ],
+    "mood": "浅红色 × 浅橙色 × 橙色",
+    "colors": [
+      "#F7B7BE",
+      "#E6DBC5",
+      "#F3EDDF",
+      "#C7A65B"
+    ],
+    "analysis": "浅红和赭色线路进入高斯合成块，浅色保留结构层次。",
+    "usage": "适合区分双层分支并指向共享汇合模块。",
+    "image": "assets/batch500/neurips2026-unisharp.webp",
+    "thumbnail": "assets/batch500/neurips2026-unisharp-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.07514v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_reconstruction/unisharp_universal_sharp_monocular_view_synthesis/",
+    "provenance": "Meixi Song, Dizhe Zhang11footnotemark: 1, Hao Ren, Ruiyang Zhang, Bo Du, Ming-Hsuan Yang, Lu Qi, Insta360 Research · UniSHARP: Universal Sharp Monocular View Synthesis · arXiv:2606.07514v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.07514v1/unisharp_pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切两层高斯与合成器，排除照片、深度图和新视角结果。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-raytun3r",
+    "order": 562,
+    "name": "RayTun3R",
+    "title": "RayTun3R: Online Camera Adaptation in 3D Foundation Models",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建",
+      "方法图",
+      "相机模型"
+    ],
+    "mood": "浅蓝色 × 蓝色 × 深蓝色",
+    "colors": [
+      "#CDE4FF",
+      "#77B3FD",
+      "#004D80"
+    ],
+    "analysis": "浅蓝容器与中蓝 token 形成层次，深蓝雪花标记冻结模型。",
+    "usage": "适合区分模块容器、内容和冻结状态。",
+    "image": "assets/batch500/neurips2026-raytun3r.webp",
+    "thumbnail": "assets/batch500/neurips2026-raytun3r-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2607.02711v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_vision/raytun3r_online_camera_adaptation_in_3d_foundation_models/",
+    "provenance": "Daniil Sinitsyn, Nikita Araslanov, Daniel Cremers · RayTun3R: Online Camera Adaptation in 3D Foundation Models · arXiv:2607.02711v1 · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2607.02711v1/x1.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅裁切冻结骨干，排除鱼眼照片、位置编码色图和输出示例。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

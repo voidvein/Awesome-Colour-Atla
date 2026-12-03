@@ -1,19 +1,19 @@
 {
-  "target": 556,
-  "published": 556,
+  "target": 563,
+  "published": 563,
   "domains": 54,
-  "colours": 2922,
-  "updatedAt": "2026-11-30T22:00:05Z",
+  "colours": 2946,
+  "updatedAt": "2026-12-03T02:46:32Z",
   "reviewed": true,
-  "previousPublished": 549,
+  "previousPublished": 556,
   "added": 7,
   "newIds": [
-    "neurips2026-archattend",
-    "neurips2026-grefem",
-    "neurips2026-eps",
-    "neurips2026-token-quant",
-    "neurips2026-ll-score",
-    "neurips2026-mess",
-    "neurips2026-pygmalion"
+    "neurips2026-articraft",
+    "neurips2026-birth",
+    "neurips2026-anchor3dgs",
+    "neurips2026-q-probe",
+    "neurips2026-setdiff",
+    "neurips2026-unisharp",
+    "neurips2026-raytun3r"
   ]
 }
