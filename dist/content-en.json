@@ -3293,6 +3293,25 @@
     "蓝和黄从分离的模态 token 留到共享层，绿色强调联合注意力与对齐后的公共路径。": "Blue and yellow carry the two token streams into the shared layers, where pale green highlights joint attention and alignment.",
     "逐层改变配色的含义前，先保留一组贯穿全图的模态标记。": "Keep a modality legend stable from layer to layer before assigning auxiliary colors.",
     "截取图 2 右侧的分层对齐与统一融合，不含左侧图片或声谱图。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps the alignment and unified fusion blocks, excluding images and spectrograms on the left. The figure is not redrawn. Website assets composite over white when needed, resize proportionally, and convert to WebP. Equal-width swatches do not indicate area.",
-    "浅绿色 × 橙色 × 浅橙色": "Pale green × Orange × Pale orange"
+    "浅绿色 × 橙色 × 浅橙色": "Pale green × Orange × Pale orange",
+    "蓝色叠卡区分历史描述和当前描述；浅橙解释判断任务，绿与浅红分列两种判定结果。": "Blue stacks distinguish previous captions from the target; pale orange explains the criterion, while green and pale red separate its two outcomes.",
+    "将背景分组与内容颜色分开，深色保留给标签和连线。": "Separate background groupings from content colors, keeping dark tones for labels and connectors.",
+    "只保留 Anaphora Detection 框；排除其余数据流程和示例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Isolate the Anaphora Detection panel; omit the other data-processing stages and examples. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "浅蓝和浅粉分开图像补丁与手网格顶点，蓝灰与浅绿分开空间和时间注意力，输出头收回浅灰。": "Pale blue and blush distinguish image patches and mesh vertices; blue-gray and pale green separate spatial and temporal attention, with light-gray output heads.",
+    "只保留图 2(b) 的网络框图；排除视频帧与其他子图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Isolate the network diagram in panel (b); omit video frames and other panels. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "淡紫与暖灰拆开语音构音记忆和拓扑组合；粉色引出声学查询，浅橙、绿、蓝分别标出展唇、张口、突唇。": "Lavender and warm gray separate speech-articulatory memory from topology-aware composition; pink flags the acoustic query, while orange, green and blue mark spreading, opening and protrusion.",
+    "只保留主体网络，排除边缘的输入和输出样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep the central method diagram and exclude peripheral input and output examples. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "浅灰输入与灰紫视觉对齐阶段分开，暖粉标出接触感知优化；蓝色人体模型保留贯穿流程的视觉线索。": "Light-gray inputs are separated from the lilac visual alignment and blush contact-aware block; blue body models remain a visual reference across the pipeline.",
+    "保留人体与物体对齐阶段的渲染示意和接触先验；排除输入视频和物理模拟结果列。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep rendered alignment schematics and contact priors, excluding input video and final simulation results. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "红、蓝、绿的半透明约束面在浅蓝坐标网格上叠加，交界处保留几何边界。": "Translucent red, blue and green constraint surfaces overlap on a pale-blue axis grid while preserving their geometric boundaries.",
+    "只保留图 1(b) 的理论约束可视化；不含实验结果渲染。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep only the constraint illustration in Figure 1(b), not experimental renders. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "淡蓝框起预测器，橙、绿、紫标记不同点特征，灰蓝做初始化模块的中性底色。": "A pale blue frame groups the predictor. Orange, green and purple distinguish point features, and blue-gray gives feature initialization a neutral fill.",
+    "只保留预测器子图；排除其他模块和示例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep only the predictor block, omitting other modules and examples. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "蓝与绿保持两组对象令牌的身份，浅橙括出视觉骨干和注意力范围，浅灰框起整体。": "Blues and greens preserve the identities of two object token groups; pale orange frames the backbone and attention groups against light gray.",
+    "只保留视觉骨干和注意力令牌示意；排除实景图像与实物样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Isolate the backbone and attention token schematic, omitting scene images and object examples. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not represent area.",
+    "浅灰色 × 浅粉色 × 浅橙色": "Pale gray × Pale pink × Pale orange",
+    "浅蓝色 × 蓝色 × 红色": "Pale blue × Blue × Red",
+    "浅蓝色 × 橙色 × 绿色": "Pale blue × Orange × Green",
+    "浅橙色 × 蓝色 × 浅蓝色": "Pale orange × Blue × Pale blue"
   }
 }

@@ -1,19 +1,19 @@
 {
-  "target": 570,
-  "published": 570,
+  "target": 577,
+  "published": 577,
   "domains": 54,
-  "colours": 2970,
-  "updatedAt": "2026-12-03T02:47:05Z",
+  "colours": 3007,
+  "updatedAt": "2026-12-04T02:23:45Z",
   "reviewed": true,
-  "previousPublished": 563,
+  "previousPublished": 570,
   "added": 7,
   "newIds": [
-    "neurips2026-sr-prominence",
-    "neurips2026-baton",
-    "neurips2026-av-flamingo",
-    "neurips2026-robust-audio",
-    "neurips2026-gs-codec",
-    "neurips2026-mast",
-    "neurips2026-nava"
+    "neurips2026-elma",
+    "neurips2026-hope",
+    "neurips2026-seeing-speech",
+    "neurips2026-real2sim-hoi",
+    "neurips2026-s2mdf",
+    "neurips2026-invaria",
+    "neurips2026-lookalike3d"
   ]
 }

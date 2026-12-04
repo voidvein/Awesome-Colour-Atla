@@ -20561,5 +20561,231 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "截取图 2 右侧的分层对齐与统一融合，不含左侧图片或声谱图。 原图像素未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-elma",
+    "order": 570,
+    "name": "ELMA",
+    "title": "ELMA: Benchmarking Anaphoric Compositions for Long-Term Text-to-Motion Generation",
+    "domain": "人体理解",
+    "tags": [
+      "人体理解"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 绿色",
+    "colors": [
+      "#D0EBFF",
+      "#FFE6CC",
+      "#97D077",
+      "#FFCCCC"
+    ],
+    "analysis": "蓝色叠卡区分历史描述和当前描述；浅橙解释判断任务，绿与浅红分列两种判定结果。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-elma.webp",
+    "thumbnail": "assets/batch500/neurips2026-elma-thumb.webp",
+    "figure": "Figure 4",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.13549v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/human_understanding/elma_benchmarking_anaphoric_compositions_for_long-term_text-to-motion_generation/",
+    "provenance": "Shun Kato, Dixin Yang, Kotaro Amaya, Yuiga Wada, Kazumi Fukuda, Takashi Shibuya, Yuki Mitsufuji, Mariko Isogawa · ELMA: Benchmarking Anaphoric Compositions for Long-Term Text-to-Motion Generation · arXiv:2610.13549v3 · Figure 4 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.13549v3/data_collection.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留 Anaphora Detection 框；排除其余数据流程和示例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-hope",
+    "order": 571,
+    "name": "HOPE",
+    "title": "HOPE: Hand-Object Pressure Estimation from Monocular Videos",
+    "domain": "人体理解",
+    "tags": [
+      "人体理解"
+    ],
+    "mood": "浅蓝色 × 浅红色 × 浅绿色",
+    "colors": [
+      "#E8F0FC",
+      "#FBE7E4",
+      "#D6DDE5",
+      "#DAF3D0",
+      "#F2F2F2"
+    ],
+    "analysis": "浅蓝和浅粉分开图像补丁与手网格顶点，蓝灰与浅绿分开空间和时间注意力，输出头收回浅灰。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-hope.webp",
+    "thumbnail": "assets/batch500/neurips2026-hope-thumb.webp",
+    "figure": "Figure 2b",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2608.06192v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/",
+    "provenance": "Subin Jeon, Byungjun Kim, Hanbyul Joo · HOPE: Hand-Object Pressure Estimation from Monocular Videos · arXiv:2608.06192v1 · Figure 2b · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2608.06192v1/method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 2(b) 的网络框图；排除视频帧与其他子图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-seeing-speech",
+    "order": 572,
+    "name": "Seeing Speech",
+    "title": "Seeing Speech: Learning Visible Articulatory Dynamics for Speech-Driven 3D Facial Animation",
+    "domain": "人体理解",
+    "tags": [
+      "人体理解"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅粉色",
+    "colors": [
+      "#EBEAFC",
+      "#EEEBE4",
+      "#F1C7EB",
+      "#FFE4DD",
+      "#E2F5EF",
+      "#E4F0FE",
+      "#E0D7CE"
+    ],
+    "analysis": "淡紫与暖灰拆开语音构音记忆和拓扑组合；粉色引出声学查询，浅橙、绿、蓝分别标出展唇、张口、突唇。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-seeing-speech.webp",
+    "thumbnail": "assets/batch500/neurips2026-seeing-speech-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.30517v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/human_understanding/seeing_speech_learning_visible_articulatory_dynamics_for_speech-driven_3d_facial/",
+    "provenance": "Hyung Kyu Kim, Byungchan Hwang, Hak Gu Kim · Seeing Speech: Learning Visible Articulatory Dynamics for Speech-Driven 3D Facial Animation · arXiv:2609.30517v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.30517v1/fig2_proposed_method_v64-hk.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留主体网络，排除边缘的输入和输出样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-real2sim-hoi",
+    "order": 573,
+    "name": "Real2Sim in HOI",
+    "title": "Real2Sim in HOI: Toward Physically Plausible HOI Reconstruction from Monocular Videos",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建"
+    ],
+    "mood": "浅灰色 × 浅粉色 × 浅橙色",
+    "colors": [
+      "#FAFAFA",
+      "#F9F0F8",
+      "#FCF5F2",
+      "#8B9DC1",
+      "#FFFFFF"
+    ],
+    "analysis": "浅灰输入与灰紫视觉对齐阶段分开，暖粉标出接触感知优化；蓝色人体模型保留贯穿流程的视觉线索。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-real2sim-hoi.webp",
+    "thumbnail": "assets/batch500/neurips2026-real2sim-hoi-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.14462v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_reconstruction/real2sim_in_hoi_toward_physically_plausible_hoi_reconstruction_from_monocular_vi/",
+    "provenance": "Yubo Zhao, Yujin Chai, Yunao Dong, Chengfeng Zhao, Zijiao Zeng, Yuan Liu, Chi-Keung Tang · Real2Sim in HOI: Toward Physically Plausible HOI Reconstruction from Monocular Videos · arXiv:2605.14462v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.14462v1/pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留人体与物体对齐阶段的渲染示意和接触先验；排除输入视频和物理模拟结果列。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-s2mdf",
+    "order": 574,
+    "name": "S2MDF",
+    "title": "S2MDF: A Plug-And-Play Layer for Intersection-Free Multi-Object Signed Distance Fields",
+    "domain": "三维重建",
+    "tags": [
+      "三维重建"
+    ],
+    "mood": "浅蓝色 × 蓝色 × 红色",
+    "colors": [
+      "#E5ECF6",
+      "#7B91CE",
+      "#AC6975",
+      "#82CCA8",
+      "#7CA77B"
+    ],
+    "analysis": "红、蓝、绿的半透明约束面在浅蓝坐标网格上叠加，交界处保留几何边界。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-s2mdf.webp",
+    "thumbnail": "assets/batch500/neurips2026-s2mdf-thumb.webp",
+    "figure": "Figure 1b",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.29761v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_reconstruction/s2mdf_a_plug-and-play_layer_for_intersection-free_multi-object_signed_distance_f/",
+    "provenance": "Deniz Sayin Mercadier, Federico Stella, Aurel Bizeau, Nicolas Talabot, Pascal Fua · S2MDF: A Plug-And-Play Layer for Intersection-Free Multi-Object Signed Distance Fields · arXiv:2605.29761v3 · Figure 1b · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.29761v3/figs/constraints2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 1(b) 的理论约束可视化；不含实验结果渲染。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-invaria",
+    "order": 575,
+    "name": "Invaria",
+    "title": "Invaria: Learning Scale and Density Invariance in Point Clouds via Next-Resolution Prediction",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "浅蓝色 × 橙色 × 绿色",
+    "colors": [
+      "#D9E7FB",
+      "#FFB46F",
+      "#97D077",
+      "#A680B8",
+      "#F5F5F5"
+    ],
+    "analysis": "淡蓝框起预测器，橙、绿、紫标记不同点特征，灰蓝做初始化模块的中性底色。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-invaria.webp",
+    "thumbnail": "assets/batch500/neurips2026-invaria-thumb.webp",
+    "figure": "Figure 5",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.15923v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/invaria_learning_scale_and_density_invariance_in_point_clouds_via_next-resolutio/",
+    "provenance": "Chun-Peng Chang, Shaoxiang Wang, Alain Pagani, Dariu Gavrila, Holger Caesar · Invaria: Learning Scale and Density Invariance in Point Clouds via Next-Resolution Prediction · arXiv:2605.15923v2 · Figure 5 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.15923v2/architecture.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留预测器子图；排除其他模块和示例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-lookalike3d",
+    "order": 576,
+    "name": "Lookalike3D",
+    "title": "Lookalike3D: Seeing Double in 3D",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "浅橙色 × 蓝色 × 浅蓝色",
+    "colors": [
+      "#FBE4D6",
+      "#82CBEB",
+      "#C1E5F5",
+      "#D9F3D0",
+      "#85E291",
+      "#F2AA84"
+    ],
+    "analysis": "蓝与绿保持两组对象令牌的身份，浅橙括出视觉骨干和注意力范围，浅灰框起整体。",
+    "usage": "将背景分组与内容颜色分开，深色保留给标签和连线。",
+    "image": "assets/batch500/neurips2026-lookalike3d.webp",
+    "thumbnail": "assets/batch500/neurips2026-lookalike3d-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2603.24713v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/lookalike3d_seeing_double_in_3d/",
+    "provenance": "Chandan Yeshwanth, Angela Dai · Lookalike3D: Seeing Double in 3D · arXiv:2603.24713v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2603.24713v1/img/method.jpg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留视觉骨干和注意力令牌示意；排除实景图像与实物样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
