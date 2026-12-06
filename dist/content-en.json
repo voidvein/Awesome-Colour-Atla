@@ -3312,6 +3312,26 @@
     "浅灰色 × 浅粉色 × 浅橙色": "Pale gray × Pale pink × Pale orange",
     "浅蓝色 × 蓝色 × 红色": "Pale blue × Blue × Red",
     "浅蓝色 × 橙色 × 绿色": "Pale blue × Orange × Green",
-    "浅橙色 × 蓝色 × 浅蓝色": "Pale orange × Blue × Pale blue"
+    "浅橙色 × 蓝色 × 浅蓝色": "Pale orange × Blue × Pale blue",
+    "淡紫填充和紫线标出位姿求解器；浅绿和深绿把参考、估计和误差比较归为一组，红色突出估计位姿图标。": "Lavender fill and outline identify the pose solver. Pale and dark green group the comparison boxes, while red highlights the estimated pose glyph.",
+    "只保留位姿求解与误差计算的示意，排除原始照片、匹配图和深度图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Isolate the pose solver and error computation schematic, omitting photographs, image matches, and depth maps. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅橙标视频编辑配对，绿色标图像编辑配对和辅助三元组，浅蓝标普通视频，淡黄聚合到联合模型。": "Peach marks video edit pairs, green marks image edit pairs and auxiliary triplets, pale blue marks plain videos, and pale yellow groups the joint model.",
+    "只保留多源训练数据面板，排除前后帧样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Isolate the multi-source training panel and omit before-and-after frames. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "深蓝与洋红分开学生和教师，黑色虚线标示由学生到教师的 EMA 更新。": "Deep blue and magenta separate student and teacher. The black dotted arrow marks the student-to-teacher EMA update.",
+    "只保留学生、教师和更新关系，排除视频帧及掩码。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Isolate student, teacher and update direction; omit frames and masks. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅橙框住解释器，浅蓝贯穿区域平均、Softmax 和遮罩模块，淡绿区分特征消融，淡黄标示贡献图层。": "Pale orange groups the explainer, blue repeats across regional averaging, softmax and masking, green identifies feature ablation, and pale yellow marks contribution layers.",
+    "只保留 Affinity Explainer 上排，排除支持图、查询图、掩码和归因热图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep the Affinity Explainer row only, omitting support and query images, masks and attribution heatmaps. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "棕橙标射线先验，浅黄标代价体与帧注意力相关块，浅蓝承载视图令牌，淡绿标解码器，输出示意用黄和浅橙区分深度与点图。": "Burnt orange marks ray priors, pale yellows separate cost-volume and frame-attention blocks, pale blue carries view tokens, and green identifies the decoder. Yellow and peach distinguish schematic depth and point outputs.",
+    "去掉左侧三张输入照片；右侧仅保留深度与点图的符号方框。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Remove the three input photos at left; retain only schematic boxes for depth and point maps. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "绿、黄、橙、蓝沿用四个模态分支的身份，灰色区分共享权重和常规模块；同色模块和箭头使路由可追踪。": "Green, yellow, orange and blue track the four modality branches. Gray marks shared weights and standard modules, keeping routing traceable through the repeated branch colors.",
+    "只保留融合适配模块，排除传感器图像、预测面板和其他子图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep only the adaptation-space fusion module; omit sensor images, prediction panels and other subfigures. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "暖红标提示令牌，淡蓝标几何令牌，绿框标线性投影，浅黄与蓝色区分专家和路由。": "Warm red marks prompt tokens, pale blue marks geometry tokens, green marks linear projection, and yellow and blue separate experts and routing.",
+    "只保留 MSSA 融合子图，排除实景、掩码及预测深度。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keep only the MSSA fusion panel; omit scene images, masks and predicted depth. Display derivatives use a white composite if needed and are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅紫色 × 紫色 × 浅绿色": "Light purple × Purple × Light green",
+    "浅橙色 × 浅绿色 × 浅黄色": "Light orange × Light green × Light yellow",
+    "蓝色 × 粉色": "Blue × Pink",
+    "橙色 × 浅橙色 × 浅蓝色": "Orange × Light orange × Light blue",
+    "绿色 × 黄色 × 橙色": "Green × Yellow × Orange",
+    "红色 × 浅蓝色 × 浅绿色": "Red × Light blue × Light green"
   }
 }

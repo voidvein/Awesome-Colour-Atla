@@ -20787,5 +20787,226 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "只保留视觉骨干和注意力令牌示意；排除实景图像与实物样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-depth2pose",
+    "order": 577,
+    "name": "Depth2Pose",
+    "title": "Depth2Pose: A Pose-Based Benchmark for Monocular Depth Estimation without Ground-Truth Depth",
+    "domain": "深度法线与立体",
+    "tags": [
+      "深度法线与立体"
+    ],
+    "mood": "浅紫色 × 紫色 × 浅绿色",
+    "colors": [
+      "#F8F6FB",
+      "#9686BA",
+      "#F7F9F3",
+      "#718E5E",
+      "#AD4D45"
+    ],
+    "analysis": "淡紫填充和紫线标出位姿求解器；浅绿和深绿把参考、估计和误差比较归为一组，红色突出估计位姿图标。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-depth2pose.webp",
+    "thumbnail": "assets/batch500/neurips2026-depth2pose-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.19797v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/depth_stereo/depth2pose_a_pose-based_benchmark_for_monocular_depth_estimation_without_ground-/",
+    "provenance": "Viktor Kocur, Sithu Aung, Gabrielle Flood, Yaqing Ding, Lukas Bujnak, Torsten Sattler, Zuzana Kukelova · Depth2Pose: A Pose-Based Benchmark for Monocular Depth Estimation without Ground-Truth Depth · arXiv:2605.19797v1 · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.19797v1/eval_framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留位姿求解与误差计算的示意，排除原始照片、匹配图和深度图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-vincie-next",
+    "order": 578,
+    "name": "VINCIE-NExT",
+    "title": "VINCIE-NExT: Unlocking Video Editing from Images via In-Context Modeling",
+    "domain": "视频生成",
+    "tags": [
+      "视频生成"
+    ],
+    "mood": "浅橙色 × 浅绿色 × 浅黄色",
+    "colors": [
+      "#FAE1CE",
+      "#D7EAD9",
+      "#FEF6DC",
+      "#D4DDF2"
+    ],
+    "analysis": "浅橙标视频编辑配对，绿色标图像编辑配对和辅助三元组，浅蓝标普通视频，淡黄聚合到联合模型。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-vincie-next.webp",
+    "thumbnail": "assets/batch500/neurips2026-vincie-next-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.12104v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_generation/vincie-next_unlocking_video_editing_from_images_via_in-context_modeling/",
+    "provenance": "Leigang Qu, Feng Cheng, Ziyan Yang, Bangbang Yang, Zhaoyang Huang, Wei Chow, Yicong Li, Wenjie Wang, Tat-Seng Chua, Yan Zeng · VINCIE-NExT: Unlocking Video Editing from Images via In-Context Modeling · arXiv:2610.12104v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.12104v1/framework_v2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留多源训练数据面板，排除前后帧样例。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-s2d-keymask",
+    "order": 579,
+    "name": "S2D",
+    "title": "S2D: Sparse-To-Dense Keymask Distillation for Unsupervised Video Instance Segmentation",
+    "domain": "语义分割",
+    "tags": [
+      "语义分割"
+    ],
+    "mood": "蓝色 × 粉色",
+    "colors": [
+      "#364BBB",
+      "#D31876"
+    ],
+    "analysis": "深蓝与洋红分开学生和教师，黑色虚线标示由学生到教师的 EMA 更新。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-s2d-keymask.webp",
+    "thumbnail": "assets/batch500/neurips2026-s2d-keymask-thumb.webp",
+    "figure": "Figure 4",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2512.14440v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/segmentation/s2d_sparse-to-dense_keymask_distillation_for_unsupervised_video_instance_segment/",
+    "provenance": "Leon Sick, Lukas Hoyer, Dominik Engel, Pedro Hermosilla, Timo Ropinski · S2D: Sparse-To-Dense Keymask Distillation for Unsupervised Video Instance Segmentation · arXiv:2512.14440v1 · Figure 4 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2512.14440v1/x4.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留学生、教师和更新关系，排除视频帧及掩码。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-affex",
+    "order": 580,
+    "name": "AffEx",
+    "title": "Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design",
+    "domain": "语义分割",
+    "tags": [
+      "语义分割"
+    ],
+    "mood": "浅橙色 × 浅蓝色 × 浅绿色",
+    "colors": [
+      "#FFE6CC",
+      "#D9E7FB",
+      "#D5E7D4",
+      "#FFF1CC"
+    ],
+    "analysis": "浅橙框住解释器，浅蓝贯穿区域平均、Softmax 和遮罩模块，淡绿区分特征消融，淡黄标示贡献图层。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-affex.webp",
+    "thumbnail": "assets/batch500/neurips2026-affex-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2511.18163v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/segmentation/matching-based_few-shot_semantic_segmentation_models_are_interpretable_by_design/",
+    "provenance": "Pasquale De Marinis, Uzay Kaymak, Rogier Brussee, Gennaro Vessio, Giovanna Castellano · Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design · arXiv:2511.18163v1 · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2511.18163v1/FSSAffex.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留 Affinity Explainer 上排，排除支持图、查询图、掩码和归因热图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-s2smvs",
+    "order": 581,
+    "name": "Seq2Seq MVS",
+    "title": "Revisiting Multi-View Stereo: A Sequence-to-Sequence Formulation",
+    "domain": "深度法线与立体",
+    "tags": [
+      "深度法线与立体"
+    ],
+    "mood": "橙色 × 浅橙色 × 浅蓝色",
+    "colors": [
+      "#C55A11",
+      "#FFF1CC",
+      "#CFE1F3",
+      "#EAF4FF",
+      "#E1EFD9",
+      "#FFD966",
+      "#F4B083"
+    ],
+    "analysis": "棕橙标射线先验，浅黄标代价体与帧注意力相关块，浅蓝承载视图令牌，淡绿标解码器，输出示意用黄和浅橙区分深度与点图。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-s2smvs.webp",
+    "thumbnail": "assets/batch500/neurips2026-s2smvs-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.24850v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/depth_stereo/revisiting_multi_view_stereo_a_sequence_to_sequence_formulation/",
+    "provenance": "Aoxiang Fan, Corentin Dumery, Nicolas Talabot, Pascal Fua · Revisiting Multi-View Stereo: A Sequence-to-Sequence Formulation · arXiv:2609.24850v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.24850v1/method_diagram2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "去掉左侧三张输入照片；右侧仅保留深度与点图的符号方框。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-fuseadapt",
+    "order": 582,
+    "name": "FuseAdapt",
+    "title": "FuseAdapt: Parameter-Efficient Multimodal Fusion for Semantic Segmentation with Missing Modalities",
+    "domain": "语义分割",
+    "tags": [
+      "语义分割"
+    ],
+    "mood": "绿色 × 黄色 × 橙色",
+    "colors": [
+      "#A9D18E",
+      "#FFD966",
+      "#F4B183",
+      "#8FAADC",
+      "#D0CECE"
+    ],
+    "analysis": "绿、黄、橙、蓝沿用四个模态分支的身份，灰色区分共享权重和常规模块；同色模块和箭头使路由可追踪。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-fuseadapt.webp",
+    "thumbnail": "assets/batch500/neurips2026-fuseadapt-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.21779v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/segmentation/fuseadapt_parameter_efficient_multimodal_fusion_for_semantic_segmentation_w/",
+    "provenance": "Xin Zhang, Robby T. Tan · FuseAdapt: Parameter-Efficient Multimodal Fusion for Semantic Segmentation with Missing Modalities · arXiv:2610.21779v1 · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.21779v1/figures/figure3_main_v3.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留融合适配模块，排除传感器图像、预测面板和其他子图。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-focusdepth",
+    "order": 583,
+    "name": "FocusDepth",
+    "title": "Focusable Monocular Depth Estimation",
+    "domain": "深度法线与立体",
+    "tags": [
+      "深度法线与立体"
+    ],
+    "mood": "红色 × 浅蓝色 × 浅绿色",
+    "colors": [
+      "#EE908B",
+      "#B2C8F6",
+      "#DEEAD6",
+      "#FEEFCC",
+      "#84A2D6"
+    ],
+    "analysis": "暖红标提示令牌，淡蓝标几何令牌，绿框标线性投影，浅黄与蓝色区分专家和路由。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-focusdepth.webp",
+    "thumbnail": "assets/batch500/neurips2026-focusdepth-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.11756v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/depth_stereo/focusable_monocular_depth_estimation/",
+    "provenance": "Yuxin Du, Tao Lin, Zile Zhong, Runting Li, Xiyao Chen, Jiting Liu, Chenglin Liu, Ying-Cong Chen, Yuqian Fu, Bo Zhao · Focusable Monocular Depth Estimation · arXiv:2605.11756v1 · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.11756v1/method511.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留 MSSA 融合子图，排除实景、掩码及预测深度。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

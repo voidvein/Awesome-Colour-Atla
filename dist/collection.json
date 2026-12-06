@@ -1,19 +1,19 @@
 {
-  "target": 577,
-  "published": 577,
+  "target": 584,
+  "published": 584,
   "domains": 54,
-  "colours": 3007,
-  "updatedAt": "2026-12-04T02:23:45Z",
+  "colours": 3039,
+  "updatedAt": "2026-12-06T03:14:04Z",
   "reviewed": true,
-  "previousPublished": 570,
+  "previousPublished": 577,
   "added": 7,
   "newIds": [
-    "neurips2026-elma",
-    "neurips2026-hope",
-    "neurips2026-seeing-speech",
-    "neurips2026-real2sim-hoi",
-    "neurips2026-s2mdf",
-    "neurips2026-invaria",
-    "neurips2026-lookalike3d"
+    "neurips2026-depth2pose",
+    "neurips2026-vincie-next",
+    "neurips2026-s2d-keymask",
+    "neurips2026-affex",
+    "neurips2026-s2smvs",
+    "neurips2026-fuseadapt",
+    "neurips2026-focusdepth"
   ]
 }
