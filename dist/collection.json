@@ -1,19 +1,19 @@
 {
-  "target": 584,
-  "published": 584,
+  "target": 591,
+  "published": 591,
   "domains": 54,
-  "colours": 3039,
-  "updatedAt": "2026-12-06T03:14:04Z",
+  "colours": 3068,
+  "updatedAt": "2026-12-06T22:07:14Z",
   "reviewed": true,
-  "previousPublished": 577,
+  "previousPublished": 584,
   "added": 7,
   "newIds": [
-    "neurips2026-depth2pose",
-    "neurips2026-vincie-next",
-    "neurips2026-s2d-keymask",
-    "neurips2026-affex",
-    "neurips2026-s2smvs",
-    "neurips2026-fuseadapt",
-    "neurips2026-focusdepth"
+    "neurips2026-scenescaffold",
+    "neurips2026-instruct-particulate",
+    "neurips2026-shared-canonical-frame",
+    "neurips2026-dimp-dynamic-point-cloud",
+    "neurips2026-pack3d-geometry",
+    "neurips2026-samor-motion",
+    "neurips2026-ssr3d-llm-grounding"
   ]
 }

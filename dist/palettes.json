@@ -21008,5 +21008,223 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "只保留 MSSA 融合子图，排除实景、掩码及预测深度。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-scenescaffold",
+    "order": 584,
+    "name": "SceneScaffold",
+    "title": "SceneScaffold: Active Scene-State Construction for Unified 3D Scene Understanding",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "浅橙色 × 浅青色 × 浅粉色",
+    "colors": [
+      "#FCE7D1",
+      "#D5ECE8",
+      "#E8DBE9",
+      "#273B62"
+    ],
+    "analysis": "浅杏、浅青和淡紫分别托住实体、场景框架与关系状态，深蓝汇聚块单独标识全局摘要。相同的色组在右侧令牌栈中复现，短标签仍在，流程缩小后也能追踪角色。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-scenescaffold.webp",
+    "thumbnail": "assets/batch500/neurips2026-scenescaffold-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.33518v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/scenescaffold_active_scene-state_construction_for_unified_3d_scene_understanding/",
+    "provenance": "Xiangqi Li et al. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.33518v2/method-0503_cropped.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 右侧状态归纳和序列化模块；排除左侧场景及对象示例。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-instruct-particulate",
+    "order": 585,
+    "name": "Instruct-Particulate",
+    "title": "Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "深紫色 × 深青色 × 深绿色",
+    "colors": [
+      "#482274",
+      "#20908B",
+      "#89A40C",
+      "#F0FADC"
+    ],
+    "analysis": "紫、青绿、黄绿区分形状、查询及部件向量；右侧浅黄绿长条把三类令牌收束进同一组重复注意力模块。颜色用来标示向量来源，并非部件分割结果。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-instruct-particulate.webp",
+    "thumbnail": "assets/batch500/neurips2026-instruct-particulate-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.14699v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/",
+    "provenance": "Ruining Li et al. · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.14699v1/fig-architecture.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 3 的三类令牌与重复注意力计算模块；排除资产示例、点云和结果。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-shared-canonical-frame",
+    "order": 586,
+    "name": "Shared Canonical Frame",
+    "title": "Emergence of a Shared Canonical Object Frame from In-the-Wild Videos",
+    "domain": "几何匹配与定位",
+    "tags": [
+      "几何匹配与定位"
+    ],
+    "mood": "浅红色 × 浅蓝色 × 浅绿色",
+    "colors": [
+      "#FFA69D",
+      "#D0E2FB",
+      "#D3F7DD",
+      "#E3E7EF"
+    ],
+    "analysis": "珊瑚、雾蓝和浅薄荷只用于标准网格的三个面；灰蓝的特征提取和解码块退到第二层。几何图标用多色，而计算块复用低饱和底色，避免把面色误读为网络的分支。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-shared-canonical-frame.webp",
+    "thumbnail": "assets/batch500/neurips2026-shared-canonical-frame-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.30058v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/emergence_of_a_shared_canonical_object_frame_from_in_the_wild_videos/",
+    "provenance": "Tom Fischer et al. · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.30058v2/MainFigure.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 3(a) 与 3(b) 左段标准网格与对应估计模块；排除图像、训练对齐实例和坐标输出示例。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-dimp-dynamic-point-cloud",
+    "order": 587,
+    "name": "DiMP",
+    "title": "Diffusion Masked Pretraining for Dynamic Point Cloud",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "蓝色 × 浅红色 × 浅橙色",
+    "colors": [
+      "#9EC2E1",
+      "#E7B4A6",
+      "#F7CBAB",
+      "#AA9FBB",
+      "#A9B3A5"
+    ],
+    "analysis": "蓝色 P4DConv 对应可见输入，鲑粉的线性投影对应掩蔽输入；浅橙共享编码器居中。右侧再用淡紫和灰绿区分编码后的可见与掩蔽令牌，而没有把输入色一路沿用。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-dimp-dynamic-point-cloud.webp",
+    "thumbnail": "assets/batch500/neurips2026-dimp-dynamic-point-cloud-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.03639v5",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/",
+    "provenance": "Zhuoyue Zhang et al. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.03639v5/pipelinenew.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 上排嵌入、共享编码器及令牌组；排除输入点云、重建及运动结果。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-pack3d-geometry",
+    "order": 588,
+    "name": "Pack3D",
+    "title": "Geometry Matters in Packed 3D Attention",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "红色 × 绿色 × 青色",
+    "colors": [
+      "#D4939E",
+      "#ADDF99",
+      "#75D2EA",
+      "#9A7BDC"
+    ],
+    "analysis": "轴向旋转用粉红、浅绿、浅青分别标示三组维度；淡紫线框又在右侧标识三维块。轴的填色与块的描边分工，让旋转前后和压缩步骤不靠相近色差辨别。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-pack3d-geometry.webp",
+    "thumbnail": "assets/batch500/neurips2026-pack3d-geometry-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.38694v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/geometry_matters_in_packed_3d_attention/",
+    "provenance": "Amil Khan et al. · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.38694v2/pack3d_main.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1 第 3–5 栏的坐标、轴向旋转及压缩计算图；省略边缘的其他流程栏。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-samor-motion",
+    "order": 589,
+    "name": "SAMoR",
+    "title": "SAMoR: Motion Modelling for Articulated Objects of Any Skeleton and Topology",
+    "domain": "3D 生成与编辑",
+    "tags": [
+      "3D 生成与编辑"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 蓝色",
+    "colors": [
+      "#A4D4FC",
+      "#FCE08C",
+      "#016FBC",
+      "#EAF7A8",
+      "#B5E2CE"
+    ],
+    "analysis": "图变换器和交叉注意力在编码、解码两行复用浅蓝与浅黄，深蓝的残差量化块把两行连成一条通路。输入特征的黄绿与解码特征的薄荷绿提供弱对比，不和运算模块抢层级。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-samor-motion.webp",
+    "thumbnail": "assets/batch500/neurips2026-samor-motion-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2607.02148v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/samor_motion_modelling_for_articulated_objects_of_any_skeleton_and_topology/",
+    "provenance": "Yuhao Zhang et al. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2607.02148v1/SAMOR_model.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 的编码、解码和残差量化模块；不含左侧骨架与动作示例。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-ssr3d-llm-grounding",
+    "order": 590,
+    "name": "SSR3D-LLM",
+    "title": "SSR3D-LLM: Structured Spatial Reasoning via Latent Steps for Fine-Grained Grounding in Unified 3D-LLMs",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "蓝色 × 绿色 × 红色",
+    "colors": [
+      "#1863E3",
+      "#A6B89F",
+      "#E33516"
+    ],
+    "analysis": "蓝色提示路线、隐空间与评分图标属于同一条定位分支；右侧绿框和朱红标签才区分目标、干扰项。用色只对这组角色生效，不把绿色理解为分数数值。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-ssr3d-llm-grounding.webp",
+    "thumbnail": "assets/batch500/neurips2026-ssr3d-llm-grounding-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.28490v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/ssr3d-llm_structured_spatial_reasoning_via_latent_steps_for_fine-grained_groundi/",
+    "provenance": "Jiawei Li et al. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.28490v1/new-framework-202605051631.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 的 S3G 路由、候选令牌与符号化选取框；排除左侧场景实例和默认语言分支。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
