@@ -3351,6 +3351,26 @@
     "深紫色 × 深青色 × 深绿色": "Deep purple × Deep cyan × Deep green",
     "蓝色 × 浅红色 × 浅橙色": "Blue × Light red × Light orange",
     "红色 × 绿色 × 青色": "Red × Green × Cyan",
-    "蓝色 × 绿色 × 红色": "Blue × Green × Red"
+    "蓝色 × 绿色 × 红色": "Blue × Green × Red",
+    "青色几何编码与玫红分割编码各自保留描边和浅底，在中间的融合块并入同一路径。右侧彩色查询以重复堆叠标识令牌，灰色解码块不再沿用分支色。": "Cyan geometry and rose segmentation use matching borders and tints until they converge at fusion. A repeating stack marks learned queries, while neutral decoder blocks avoid carrying either branch color forward.",
+    "图 2 的 proposer 编码、融合、查询与解码模块；裁去左侧道路视频、传播分支和右侧掩码示例。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Proposer encoders, fusion, queries and decoders in Figure 2; excludes the road footage, propagation branch and right-hand mask examples. Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "查询点用绿，编码后的查询用橙，解码轨迹用蓝；浅绿运动潜变量和淡黄注意力容器排在第二层。颜色分的是表示阶段，不是同一量的大小。": "Green marks query points, orange marks encoded queries, and blue marks decoded tracks. Pale green motion latents and soft yellow attention containers are secondary. Hue names a representation stage, not a quantitative value.",
+    "图 2 右侧解码器模块；排除 RGB 视频帧、点轨迹输入示例和热图。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Decoder at right in Figure 2; excludes RGB frames, input track examples and the heatmap. Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "蓝紫图像特征直连多个状态参数，青色雷达特征只接到与步长调制相关的节点。粉红、杏橙和浅黄区分 B、Δ、C，让读者不用沿着交叉连线猜变量。": "Periwinkle image features feed multiple state parameters; aqua radar features connect to step-size modulation. Pink, apricot and pale yellow distinguish B, Δ and C, even where paths cross.",
+    "图 1(b) 的雷达调制选择计算模块；排除图 1(a) 的道路输入和其他高层流程。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Radar-modulated selection in Figure 1(b); excludes the road input and higher-level pipeline in Figure 1(a). Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅蓝包住重复的 Transformer 编码层，淡紫定位 MoE 及其专家。展开后，浅杏托住路由器，保留紫色前馈网络标签，把分支选择与常规注意力分开。": "Pale blue encloses the repeated Transformer layers, while violet marks the MoE layer and its experts. The expanded router uses pale apricot around a purple feed-forward network, separating routing from ordinary attention.",
+    "图 1 中央的 Transformer 编码器与专家路由；排除 RGB、特征热图、点云及姿态输出。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Central Transformer encoder and expert router in Figure 1; excludes RGB, feature heatmaps, point clouds and pose outputs. Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "淡紫包住视觉条件化的文本细化，浅蓝托住视觉引导的文本池化。橙、亮青和紫红类别令牌在两块之间保持对应，颜色不表示分割置信度。": "Lavender groups vision-conditioned text refinement, and pale blue groups vision-guided text pooling. Orange, cyan and magenta class tokens keep their identity across the two blocks without encoding segmentation confidence.",
+    "图 3 下排文本细化与池化模块；排除上排照片、预测掩码和真值。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Text refinement and pooling in the lower panels of Figure 3; excludes photos, predictions and ground truth above. Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅粉托住可学习查询，虚线红块标出注意力后的异常向量；下方用杏橙圆与粉红方块区分参照特征和学习目标。用形状和边框做第二重标记。": "Pale pink marks learnable queries and dashed red blocks mark anomaly vectors after attention. Apricot circles and pink squares distinguish reference features and learning targets, with shape and borders reinforcing the roles.",
+    "图 2(c) 的 IDE 交叉注意力与损失模块；排除参考照片和检测热图。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "IDE cross-attention and losses in Figure 2(c); excludes reference photos and detection heatmaps. Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "深红到浅红显示候选排序，淡蓝小块标出预测器，右上浅杏底圈定动态预算方案。保留斜纹来标出丢弃候选，避免只用红色深浅区分是否保留。": "Deep to pale red tracks proposal ranking, pale blue marks predictors, and the pale apricot panel highlights the dynamic-budget variant. Hatching distinguishes discarded proposals without relying on the red scale alone.",
+    "图 3 中央的四种查询初始化计算支路；排除两侧的海面输入和检测输出。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Four query-initialization operators in the central grid of Figure 3; excludes the sea-surface input and detection output at the sides. Transparent pixels, if present, are composited over white. No redrawing. Display derivatives are resized proportionally to WebP. Equal swatch widths do not indicate area.",
+    "青色 × 浅青色 × 粉色": "Cyan × Light cyan × Pink",
+    "绿色 × 橙色 × 蓝色": "Green × Orange × Blue",
+    "浅蓝色 × 青色 × 浅红色": "Light blue × Cyan × Light red",
+    "浅紫色 × 浅蓝色 × 橙色": "Light purple × Light blue × Orange",
+    "浅红色 × 橙色": "Light red × Orange",
+    "红色 × 浅蓝色 × 浅橙色": "Red × Light blue × Light orange"
   }
 }

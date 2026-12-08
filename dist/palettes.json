@@ -21226,5 +21226,226 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "图 2 的 S3G 路由、候选令牌与符号化选取框；排除左侧场景实例和默认语言分支。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-gmos",
+    "order": 591,
+    "name": "GMOS",
+    "title": "GMOS: Grounding Moving Object Segmentation in 3D Space and Time",
+    "domain": "视频理解",
+    "tags": [
+      "视频理解"
+    ],
+    "mood": "青色 × 浅青色 × 粉色",
+    "colors": [
+      "#50D1DD",
+      "#F0FDFF",
+      "#F62D73",
+      "#FFE9F0",
+      "#FFBD4B"
+    ],
+    "analysis": "青色几何编码与玫红分割编码各自保留描边和浅底，在中间的融合块并入同一路径。右侧彩色查询以重复堆叠标识令牌，灰色解码块不再沿用分支色。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-gmos.webp",
+    "thumbnail": "assets/batch500/neurips2026-gmos-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.30352v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/",
+    "provenance": "Junyu Xie et al. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.30352v1/model_v2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 的 proposer 编码、融合、查询与解码模块；裁去左侧道路视频、传播分支和右侧掩码示例。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-3dspa",
+    "order": 592,
+    "name": "3DSPA",
+    "title": "3DSPA: A 3D Semantic Point Autoencoder for Evaluating Video Realism",
+    "domain": "视频理解",
+    "tags": [
+      "视频理解"
+    ],
+    "mood": "绿色 × 橙色 × 蓝色",
+    "colors": [
+      "#72D899",
+      "#EF9637",
+      "#00A1FF",
+      "#CCE7CF",
+      "#FFFFD6"
+    ],
+    "analysis": "查询点用绿，编码后的查询用橙，解码轨迹用蓝；浅绿运动潜变量和淡黄注意力容器排在第二层。颜色分的是表示阶段，不是同一量的大小。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-3dspa.webp",
+    "thumbnail": "assets/batch500/neurips2026-3dspa-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.20354v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_understanding/3dspa_a_3d_semantic_point_autoencoder_for_evaluating_video_realism/",
+    "provenance": "Bhavik Chandna and Kelsey R. Allen · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.20354v1/architecture_new.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 右侧解码器模块；排除 RGB 视频帧、点轨迹输入示例和热图。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-semodepth",
+    "order": 593,
+    "name": "SemoDepth",
+    "title": "Selection, Not Fusion: Radar-Modulated State Space Models for Radar-Camera Depth Estimation",
+    "domain": "深度法线与立体",
+    "tags": [
+      "深度法线与立体"
+    ],
+    "mood": "浅蓝色 × 青色 × 浅红色",
+    "colors": [
+      "#A6AEF3",
+      "#94E0E1",
+      "#F19594",
+      "#F4C18F",
+      "#F1E4A2"
+    ],
+    "analysis": "蓝紫图像特征直连多个状态参数，青色雷达特征只接到与步长调制相关的节点。粉红、杏橙和浅黄区分 B、Δ、C，让读者不用沿着交叉连线猜变量。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-semodepth.webp",
+    "thumbnail": "assets/batch500/neurips2026-semodepth-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.11840v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/depth_stereo/selection_not_fusion_radar-modulated_state_space_models_for_radar-camera_depth_e/",
+    "provenance": "Zhangcheng Hou and Tomoaki Ohtsuki · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.11840v1/semodepth_arch.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1(b) 的雷达调制选择计算模块；排除图 1(a) 的道路输入和其他高层流程。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-f2g-pose",
+    "order": 594,
+    "name": "F2G-Pose",
+    "title": "F2G-Pose: Geometry-Aware Foundation Feature Lifting for Direct RGB-D Category-Level Object Pose Estimation",
+    "domain": "几何匹配与定位",
+    "tags": [
+      "几何匹配与定位"
+    ],
+    "mood": "浅蓝色 × 浅紫色 × 浅橙色",
+    "colors": [
+      "#DAE3F3",
+      "#B4C7E7",
+      "#D29BFF",
+      "#FBE5D6",
+      "#8EAADC"
+    ],
+    "analysis": "浅蓝包住重复的 Transformer 编码层，淡紫定位 MoE 及其专家。展开后，浅杏托住路由器，保留紫色前馈网络标签，把分支选择与常规注意力分开。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-f2g-pose.webp",
+    "thumbnail": "assets/batch500/neurips2026-f2g-pose-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.31623v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/localization_slam/f2g-pose_geometry-aware_foundation_feature_lifting_for_direct_rgb-d_category-lev/",
+    "provenance": "Jinyu Zhang et al. · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.31623v1/pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1 中央的 Transformer 编码器与专家路由；排除 RGB、特征热图、点云及姿态输出。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-dcr-sam",
+    "order": 595,
+    "name": "DCR-SAM",
+    "title": "Efficient SAM 3 Adaptation for Multi-Class Semantic Segmentation via Dense Competitive Representations",
+    "domain": "语义分割",
+    "tags": [
+      "语义分割"
+    ],
+    "mood": "浅紫色 × 浅蓝色 × 橙色",
+    "colors": [
+      "#C6B7D2",
+      "#DCEAF0",
+      "#EA9C5B",
+      "#61CAF3",
+      "#D76ECC"
+    ],
+    "analysis": "淡紫包住视觉条件化的文本细化，浅蓝托住视觉引导的文本池化。橙、亮青和紫红类别令牌在两块之间保持对应，颜色不表示分割置信度。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-dcr-sam.webp",
+    "thumbnail": "assets/batch500/neurips2026-dcr-sam-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.27960v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/segmentation/efficient_sam3_adaptation_for_multi-class_semantic_segmentation_via_dense_compet/",
+    "provenance": "Wenbin Liao et al. · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.27960v1/overview.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 3 下排文本细化与池化模块；排除上排照片、预测掩码和真值。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-ideal",
+    "order": 596,
+    "name": "IDEAL",
+    "title": "Beyond Normal References: Discriminative Few-Shot Anomaly Detection",
+    "domain": "异常检测",
+    "tags": [
+      "异常检测"
+    ],
+    "mood": "浅红色 × 橙色",
+    "colors": [
+      "#FF9999",
+      "#FFB366",
+      "#FFCCCC"
+    ],
+    "analysis": "浅粉托住可学习查询，虚线红块标出注意力后的异常向量；下方用杏橙圆与粉红方块区分参照特征和学习目标。用形状和边框做第二重标记。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-ideal.webp",
+    "thumbnail": "assets/batch500/neurips2026-ideal-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.23231v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/object_detection/beyond_normal_references_discriminative_few-shot_anomaly_detection/",
+    "provenance": "Huan Wang et al. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.23231v1/fig_framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2(c) 的 IDE 交叉注意力与损失模块；排除参考照片和检测热图。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-dynamic-query-budget",
+    "order": 597,
+    "name": "Dynamic Query Budgeting",
+    "title": "Dynamic Query as Budgeting for Tiny Object Detection",
+    "domain": "目标检测",
+    "tags": [
+      "目标检测"
+    ],
+    "mood": "红色 × 浅蓝色 × 浅橙色",
+    "colors": [
+      "#C00000",
+      "#D96360",
+      "#DAE2F5",
+      "#FFF7EC"
+    ],
+    "analysis": "深红到浅红显示候选排序，淡蓝小块标出预测器，右上浅杏底圈定动态预算方案。保留斜纹来标出丢弃候选，避免只用红色深浅区分是否保留。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-dynamic-query-budget.webp",
+    "thumbnail": "assets/batch500/neurips2026-dynamic-query-budget-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.33430v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/object_detection/dynamic_query_as_budgeting_for_tiny_object_detection/",
+    "provenance": "Yi Zhang et al. · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.33430v1/models2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 3 中央的四种查询初始化计算支路；排除两侧的海面输入和检测输出。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
