@@ -21447,5 +21447,223 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "图 3 中央的四种查询初始化计算支路；排除两侧的海面输入和检测输出。 以白色合成透明像素，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-bitresedit",
+    "order": 598,
+    "name": "BitResEdit",
+    "title": "Edit the Bits, Diff the Codes: Bitwise Residual Editing for Visual Autoregressive Models",
+    "domain": "图像生成",
+    "tags": [
+      "图像生成"
+    ],
+    "mood": "浅红色 × 浅黄色 × 浅蓝色",
+    "colors": [
+      "#F4D9D6",
+      "#FAF4DD",
+      "#CFE2F5",
+      "#D4E7C2"
+    ],
+    "analysis": "浅红围住 BitEdit 的对数几率更新，浅黄标识伯努利采样，浅蓝标识 ResEdit 与编码模块，浅绿保留给码块。红蓝区分两种干预，不表示效果优劣。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-bitresedit.webp",
+    "thumbnail": "assets/batch500/neurips2026-bitresedit-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.13558v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/image_generation/edit_the_bits_diff_the_codes_bitwise_residual_editing_for_visual_autoregressive_/",
+    "provenance": "Shengqiang Zhang et al., Edit the Bits, Diff the Codes: Bitwise Residual Editing for Visual Autoregressive Models (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.13558v1/bitresedit_pipeline_claude.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取单尺度编辑计算，排除输入与输出照片、定位热图和图例。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-sala",
+    "order": 599,
+    "name": "SALA",
+    "title": "Sample-Grained Approximate Unlearning with Provable Per-Sample Bounds",
+    "domain": "安全",
+    "tags": [
+      "安全"
+    ],
+    "mood": "浅黄色 × 浅青色 × 浅橙色",
+    "colors": [
+      "#FFE699",
+      "#A4E6DA",
+      "#F8CAAD",
+      "#BDD7ED",
+      "#54AAC0"
+    ],
+    "analysis": "黄色表头标记数据装载，青绿色区分遗忘步骤，浅橙框出快速探测，蓝色贯穿停止条件和样本级界。阶段色不会取代框内公式和流程箭头。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-sala.webp",
+    "thumbnail": "assets/batch500/neurips2026-sala-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.04501v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/ai_safety/sample_grained_approximate_unlearning_with_provable_per_sample_bounds/",
+    "provenance": "Yaxin Xiao et al., Sample-Grained Approximate Unlearning with Provable Per-Sample Bounds (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.04501v2/sala_framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原版算法图及其中的公式，取色不使用白底或文字。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-pisa",
+    "order": 600,
+    "name": "PISA",
+    "title": "PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers",
+    "domain": "图像生成",
+    "tags": [
+      "图像生成"
+    ],
+    "mood": "浅蓝色 × 浅红色 × 浅橙色",
+    "colors": [
+      "#DAE8FC",
+      "#F8CECC",
+      "#FFE599"
+    ],
+    "analysis": "浅蓝、浅红与浅黄分别标出键值统计、查询和聚合量；三个计算阶段保持同一映射，让视线跟着张量走，而不是给每一列另换一套颜色。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-pisa.webp",
+    "thumbnail": "assets/batch500/neurips2026-pisa-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.01077v5",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/",
+    "provenance": "Haopeng Li et al., PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.01077v5/pipeline_v2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图的准备、精确计算与近似计算支路，取色仅来自张量块。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-bernini",
+    "order": 601,
+    "name": "Bernini",
+    "title": "Bernini: Latent Semantic Planning for Video Diffusion",
+    "domain": "视频生成",
+    "tags": [
+      "视频生成"
+    ],
+    "mood": "紫色 × 浅紫色 × 浅绿色",
+    "colors": [
+      "#713B9A",
+      "#E1D4ED",
+      "#CADABA",
+      "#C1D0E7",
+      "#FDECC9"
+    ],
+    "analysis": "深紫标出允许注意的块，浅紫保留给目标片段底色；浅绿和浅蓝分别追踪两组条件片段，浅黄则把文字条件区别于视觉片段。相位图继续沿用对应的片段色。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-bernini.webp",
+    "thumbnail": "assets/batch500/neurips2026-bernini-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.22344v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/",
+    "provenance": "Bernini Team, Bernini: Latent Semantic Planning for Video Diffusion (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.22344v2/framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取分段注意力掩码与分段感知位置编码两个计算子图，排除上方输入和生成画面。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-tango3d",
+    "order": 602,
+    "name": "Tango3D",
+    "title": "Tango3D: Towards Alignment for Global and Local 2D-3D Correspondence",
+    "domain": "3D 表示与场景理解",
+    "tags": [
+      "3D 表示与场景理解"
+    ],
+    "mood": "浅紫色 × 浅黄色 × 浅橙色",
+    "colors": [
+      "#DCD4EC",
+      "#FFF0B1",
+      "#FBE3D6",
+      "#F2AA84"
+    ],
+    "analysis": "浅紫保留给二维特征，浅黄保留给三维特征；浅桃色区分几种对齐约束，更饱和的橙色把共同训练目标从分支中突出出来。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-tango3d.webp",
+    "thumbnail": "assets/batch500/neurips2026-tango3d-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.19727v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_understanding/tango3d_towards_alignment_for_global_and_local_2d-3d_correspondence/",
+    "provenance": "Zebin He et al., Tango3D: Towards Alignment for Global and Local 2D-3D Correspondence (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.19727v1/overview2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取中央特征对齐计算，排除两侧示例物体和渲染结果。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-egostream",
+    "order": 603,
+    "name": "EgoStream",
+    "title": "EgoStream: A Diagnostic Benchmark for Streaming Episodic Memory in Egocentric Vision",
+    "domain": "视频理解",
+    "tags": [
+      "视频理解"
+    ],
+    "mood": "浅橙色 × 青色 × 蓝色",
+    "colors": [
+      "#FFECD8",
+      "#61B89A",
+      "#7DA6DF",
+      "#E6D0DE",
+      "#FF3333"
+    ],
+    "analysis": "浅橙圈住压缩和溢出处理；缓存示意以绿、蓝、淡粉区分不同区域，再用亮红标出待剪枝位置。颜色配合编号保留了状态变化的顺序。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-egostream.webp",
+    "thumbnail": "assets/batch500/neurips2026-egostream-thumb.webp",
+    "figure": "Figure 4",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.31557v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/",
+    "provenance": "Rosario Forte et al., EgoStream: A Diagnostic Benchmark for Streaming Episodic Memory in Egocentric Vision (NeurIPS 2026) · Figure 4 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.31557v3/Method3.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取记忆管理器和缓存状态示意，排除左侧视频帧和总流程。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-solaris",
+    "order": 604,
+    "name": "Solaris",
+    "title": "Solaris: Building a Multiplayer Video World Model in Minecraft",
+    "domain": "视频生成",
+    "tags": [
+      "视频生成"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 灰色",
+    "colors": [
+      "#A6CAEC",
+      "#F6C6AD",
+      "#AEAEAE"
+    ],
+    "analysis": "浅蓝与浅橙区分两组玩家身份，灰色把通用视频 token 留在独立一行。共享注意力框用同一对端点颜色过渡，而不是再为共享层引入一套编码。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-solaris.webp",
+    "thumbnail": "assets/batch500/neurips2026-solaris-thumb.webp",
+    "figure": "Figure 5",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.22208v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/",
+    "provenance": "Georgy Savva et al., Solaris: Building a Multiplayer Video World Model in Minecraft (NeurIPS 2026) · Figure 5 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.22208v3/arch.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取玩家标识嵌入、视频 token 和共享注意力模块，不含游戏画面或条件图标。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

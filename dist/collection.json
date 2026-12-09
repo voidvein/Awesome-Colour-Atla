@@ -1,19 +1,19 @@
 {
-  "target": 598,
-  "published": 598,
+  "target": 605,
+  "published": 605,
   "domains": 54,
-  "colours": 3100,
-  "updatedAt": "2026-12-07T22:03:02Z",
+  "colours": 3129,
+  "updatedAt": "2026-12-09T22:08:23Z",
   "reviewed": true,
-  "previousPublished": 591,
+  "previousPublished": 598,
   "added": 7,
   "newIds": [
-    "neurips2026-gmos",
-    "neurips2026-3dspa",
-    "neurips2026-semodepth",
-    "neurips2026-f2g-pose",
-    "neurips2026-dcr-sam",
-    "neurips2026-ideal",
-    "neurips2026-dynamic-query-budget"
+    "neurips2026-bitresedit",
+    "neurips2026-sala",
+    "neurips2026-pisa",
+    "neurips2026-bernini",
+    "neurips2026-tango3d",
+    "neurips2026-egostream",
+    "neurips2026-solaris"
   ]
 }
