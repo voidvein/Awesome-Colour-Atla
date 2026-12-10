@@ -3389,6 +3389,26 @@
     "浅红色 × 浅黄色 × 浅蓝色": "Light red × Light yellow × Light blue",
     "浅黄色 × 浅青色 × 浅橙色": "Light yellow × Light cyan × Light orange",
     "浅紫色 × 浅黄色 × 浅橙色": "Light purple × Light yellow × Light orange",
-    "浅橙色 × 青色 × 蓝色": "Light orange × Cyan × Blue"
+    "浅橙色 × 青色 × 蓝色": "Light orange × Cyan × Blue",
+    "浅蓝与浅橙区分双向跨模态细化的两条注意力路径，同一暖灰保留给两路共享的注意力算子。": "Pale blue and peach distinguish the two directions of cross-modal refinement; the same warm gray identifies the attention operator in both directions.",
+    "仅保留双向跨模态细化与投影，排除输入图像、特征热图和目标输出掩码。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps bidirectional cross-modal refinement and projection only, without inputs, feature heatmaps, or the output mask. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "蓝色标识速度门控汇聚，青色标识逐通道速度剖面；两路颜色分别延续到张量和箭头，能从底色一路跟到算子。": "Blue identifies velocity-gated aggregation and teal identifies channel-faithful velocity profiling. Each branch carries its colors from panel to operator and tensor.",
+    "保留速度门控汇聚与逐通道速度剖面子图，排除上方视频输入和最终真假读出。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps the two velocity readout panels, excluding the video input and final real/fake readout above. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "淡蓝表示邻域与编码层，深蓝突出参与注意力汇聚的节点；绿色和红色连线把训练路径与推理路径区分开。": "Pale blue fills the neighborhood and encoder layers, with deeper blue highlighting nodes in the attention aggregation. Green and red connectors distinguish training from inference.",
+    "仅取图构建、掩蔽图和图注意力编码部分，排除输入照片与异常得分热图。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps graph construction, masking, and graph-attention encoding, excluding input photos and the anomaly-score heatmap. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅蓝和浅粉分别用于两条示例奖励损失；蓝与紫的连线保留各自分支身份，绿色标出加权后返回策略的共同更新。": "Pale blue and pink fill the two example reward losses. Blue and purple links preserve branch identity; green marks the shared update flowing back to the policy.",
+    "仅取奖励、优势估计和损失汇合，排除左侧生成图像和输入示例。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps rewards, advantage estimation, and loss combination only, excluding the generated image and source example at left. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "紫、橙、绿给过采样、双向 Chamfer 引导与细化选择编号；蓝色表示真实参考表，淡绿则把选择算子与输入分开。": "Purple, orange, and green mark oversampling, bidirectional Chamfer guidance, and refinement selection. Blue identifies the real reference table; pale green separates the selection operator from its inputs.",
+    "保留三段 BCR 计算，裁去解释性图例；颜色取自阶段标记、表格填色和算子。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps the three BCR computation stages and omits the explanatory legend. Samples come from stage markers, table fills, and an operator. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "米黄用于图像编码，浅紫用于文本概念；蓝色边界包住按概念处理的时间模块，绿色边界再区分末端的分类头。": "Cream identifies image encoding and lavender identifies text concepts. Blue boundaries enclose per-concept temporal processing; green separates the classification head.",
+    "保留编码、相似度、时间模块和分类头，排除原始视频帧和右方时间依赖热图。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps encoding, similarity, temporal processing, and the classifier, excluding the original video strip and the temporal-dependence heatmap. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "灰色标记分层记忆管理，珊瑚色围住在线推理；红色对应记忆文本、橙色对应静默或回复文本、金黄对应视觉 token。": "Gray identifies tiered memory management, and coral frames online inference. Red marks memory text, orange marks silence or response text, and gold marks visual tokens.",
+    "保留下半部记忆管理、在线推理和 token 示意，排除上方实拍视频帧。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Keeps the lower memory management, online inference, and token diagram, excluding the real video strip above. The original raster is cropped with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅蓝色 × 浅橙色 × 浅灰色": "Light blue × Light orange × Light gray",
+    "浅蓝色 × 蓝色 × 深青色": "Light blue × Blue × Deep cyan",
+    "浅蓝色 × 蓝色 × 深绿色": "Light blue × Blue × Deep green",
+    "浅蓝色 × 浅粉色 × 绿色": "Light blue × Light pink × Green",
+    "紫色 × 橙色 × 深绿色": "Purple × Orange × Deep green",
+    "灰色 × 浅红色 × 红色": "Gray × Light red × Red"
   }
 }

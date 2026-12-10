@@ -21665,5 +21665,225 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "仅取玩家标识嵌入、视频 token 和共享注意力模块，不含游戏画面或条件图标。按原始像素裁切（整图保留时不裁）；无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-sigma",
+    "order": 605,
+    "name": "SIGMA",
+    "title": "SIGMA: Semantic-Difference Instruction-Grounding Mask Annotator for Text-Driven Image Manipulation Localization",
+    "domain": "AIGC 检测",
+    "tags": [
+      "AIGC 检测"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅灰色",
+    "colors": [
+      "#DDE7F0",
+      "#FBE6D4",
+      "#E3E2E0"
+    ],
+    "analysis": "浅蓝与浅橙区分双向跨模态细化的两条注意力路径，同一暖灰保留给两路共享的注意力算子。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-sigma.webp",
+    "thumbnail": "assets/batch500/neurips2026-sigma-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.27924v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/aigc_detection/sigma_semantic-difference_instruction-grounding_mask_annotator_for_text-driven_i/",
+    "provenance": "Peiyu Zhuang et al., SIGMA: Semantic-Difference Instruction-Grounding Mask Annotator for Text-Driven Image Manipulation Localization (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.27924v2/sigmaFramework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留双向跨模态细化与投影，排除输入图像、特征热图和目标输出掩码。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-v-pvp",
+    "order": 606,
+    "name": "V-PVP",
+    "title": "Rethinking the Readout: Unlocking Video Backbones for AI-Generated Video Detection",
+    "domain": "AIGC 检测",
+    "tags": [
+      "AIGC 检测"
+    ],
+    "mood": "浅蓝色 × 蓝色 × 深青色",
+    "colors": [
+      "#E9F0FA",
+      "#376EAC",
+      "#248A83",
+      "#E0F0ED"
+    ],
+    "analysis": "蓝色标识速度门控汇聚，青色标识逐通道速度剖面；两路颜色分别延续到张量和箭头，能从底色一路跟到算子。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-v-pvp.webp",
+    "thumbnail": "assets/batch500/neurips2026-v-pvp-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2607.15321v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/aigc_detection/rethinking_the_readout_unlocking_video_backbones_for_ai-generated_video_detectio/",
+    "provenance": "Manni Cui et al., Rethinking the Readout: Unlocking Video Backbones for AI-Generated Video Detection (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2607.15321v2/vpvp_architecture.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留速度门控汇聚与逐通道速度剖面子图，排除上方视频输入和最终真假读出。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-gate-ad",
+    "order": 607,
+    "name": "GATE-AD",
+    "title": "GATE-AD: Graph Attention Network Encoding For Few-Shot Industrial Visual Anomaly Detection",
+    "domain": "异常检测",
+    "tags": [
+      "异常检测"
+    ],
+    "mood": "浅蓝色 × 蓝色 × 深绿色",
+    "colors": [
+      "#C9DDF0",
+      "#E5EEF8",
+      "#2766B2",
+      "#1F8A4A",
+      "#D84C4A"
+    ],
+    "analysis": "淡蓝表示邻域与编码层，深蓝突出参与注意力汇聚的节点；绿色和红色连线把训练路径与推理路径区分开。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-gate-ad.webp",
+    "thumbnail": "assets/batch500/neurips2026-gate-ad-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2603.15300v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/anomaly_detection/gate_ad_graph_attention_network_encoding_for_few_shot_industrial_visual_anomaly/",
+    "provenance": "Aggelos Psiris et al., GATE-AD: Graph Attention Network Encoding For Few-Shot Industrial Visual Anomaly Detection (NeurIPS 2026) · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2603.15300v2/GAT-encoder_v3.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取图构建、掩蔽图和图注意力编码部分，排除输入照片与异常得分热图。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-paretoslider",
+    "order": 608,
+    "name": "ParetoSlider",
+    "title": "ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control",
+    "domain": "图像生成",
+    "tags": [
+      "图像生成"
+    ],
+    "mood": "浅蓝色 × 浅粉色 × 绿色",
+    "colors": [
+      "#CAEDFB",
+      "#F2CFED",
+      "#4EA72E",
+      "#7030A0",
+      "#0F9ED5"
+    ],
+    "analysis": "浅蓝和浅粉分别用于两条示例奖励损失；蓝与紫的连线保留各自分支身份，绿色标出加权后返回策略的共同更新。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-paretoslider.webp",
+    "thumbnail": "assets/batch500/neurips2026-paretoslider-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2604.20816v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/",
+    "provenance": "Shelly Golan et al., ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2604.20816v2/method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取奖励、优势估计和损失汇合，排除左侧生成图像和输入示例。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-tardis-bcr",
+    "order": 609,
+    "name": "TARDIS / BCR",
+    "title": "inference-time refinement closes the synthetic-real gap in tabular diffusion",
+    "domain": "其他",
+    "tags": [
+      "其他"
+    ],
+    "mood": "紫色 × 橙色 × 深绿色",
+    "colors": [
+      "#781FFE",
+      "#FD6312",
+      "#12670C",
+      "#9BB6EB",
+      "#F1F7ED"
+    ],
+    "analysis": "紫、橙、绿给过采样、双向 Chamfer 引导与细化选择编号；蓝色表示真实参考表，淡绿则把选择算子与输入分开。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-tardis-bcr.webp",
+    "thumbnail": "assets/batch500/neurips2026-tardis-bcr-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.06261v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/generative_models/inference_time_refinement_closes_the_synthetic_real_gap_in_tabular_diffusion/",
+    "provenance": "Eugenio Lomurno et al., inference-time refinement closes the synthetic-real gap in tabular diffusion (NeurIPS 2026) · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.06261v1/graphical_abstract.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留三段 BCR 计算，裁去解释性图例；颜色取自阶段标记、表格填色和算子。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-motif",
+    "order": 610,
+    "name": "MoTIF",
+    "title": "Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification",
+    "domain": "视频理解",
+    "tags": [
+      "视频理解"
+    ],
+    "mood": "浅橙色 × 浅蓝色 × 蓝色",
+    "colors": [
+      "#FBF6E8",
+      "#EBE8F9",
+      "#5E77A1",
+      "#85B19E"
+    ],
+    "analysis": "米黄用于图像编码，浅紫用于文本概念；蓝色边界包住按概念处理的时间模块，绿色边界再区分末端的分类头。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-motif.webp",
+    "thumbnail": "assets/batch500/neurips2026-motif-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2509.20899v4",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/",
+    "provenance": "Patrick Knab et al., Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2509.20899v4/MoTIF_Pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留编码、相似度、时间模块和分类头，排除原始视频帧和右方时间依赖热图。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-streamingharness",
+    "order": 611,
+    "name": "StreamingHarness",
+    "title": "Harnessing Streaming Video in the Wild",
+    "domain": "视频理解",
+    "tags": [
+      "视频理解"
+    ],
+    "mood": "灰色 × 浅红色 × 红色",
+    "colors": [
+      "#7E7E7E",
+      "#EAA39C",
+      "#C00000",
+      "#ED7D31",
+      "#BE9100"
+    ],
+    "analysis": "灰色标记分层记忆管理，珊瑚色围住在线推理；红色对应记忆文本、橙色对应静默或回复文本、金黄对应视觉 token。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-streamingharness.webp",
+    "thumbnail": "assets/batch500/neurips2026-streamingharness-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.08615v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_understanding/harnessing_streaming_video_in_the_wild/",
+    "provenance": "Dingyu Yao et al., Harnessing Streaming Video in the Wild (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.08615v1/method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留下半部记忆管理、在线推理和 token 示意，排除上方实拍视频帧。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
