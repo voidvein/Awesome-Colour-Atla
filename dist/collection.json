@@ -1,19 +1,19 @@
 {
-  "target": 612,
-  "published": 612,
+  "target": 619,
+  "published": 619,
   "domains": 54,
-  "colours": 3160,
-  "updatedAt": "2026-12-10T22:00:40Z",
+  "colours": 3194,
+  "updatedAt": "2026-12-11T22:07:43Z",
   "reviewed": true,
-  "previousPublished": 605,
+  "previousPublished": 612,
   "added": 7,
   "newIds": [
-    "neurips2026-sigma",
-    "neurips2026-v-pvp",
-    "neurips2026-gate-ad",
-    "neurips2026-paretoslider",
-    "neurips2026-tardis-bcr",
-    "neurips2026-motif",
-    "neurips2026-streamingharness"
+    "neurips2026-tpc",
+    "neurips2026-bgs",
+    "neurips2026-worldvln",
+    "neurips2026-genrm-flow",
+    "neurips2026-proclip",
+    "neurips2026-flow-map-lm",
+    "neurips2026-compactattention"
   ]
 }

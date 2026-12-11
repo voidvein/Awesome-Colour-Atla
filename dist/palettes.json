@@ -21885,5 +21885,228 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "保留下半部记忆管理、在线推理和 token 示意，排除上方实拍视频帧。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-tpc",
+    "order": 612,
+    "name": "TPC",
+    "title": "Text as Partial Constraint: Core–Residual Alignment for Robust Vision–Language Learning",
+    "domain": "多模态 VLM",
+    "tags": [
+      "多模态 VLM"
+    ],
+    "mood": "浅绿色 × 紫色 × 红色",
+    "colors": [
+      "#EBF4E2",
+      "#6F2F9F",
+      "#FF0000",
+      "#0E2F68",
+      "#3A7B27"
+    ],
+    "analysis": "绿色在共识核心和保留路径中反复出现，紫色表示不同描述视图，红色突出未说出的残差；蓝色用于图像侧表示和最后的对齐。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-tpc.webp",
+    "thumbnail": "assets/batch500/neurips2026-tpc-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2607.03143v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/multimodal_vlm/text_as_partial_constraint_coreresidual_alignment_for_robust_visionlanguage_lear/",
+    "provenance": "Chengzhen Yu et al., Text as Partial Constraint: Core–Residual Alignment for Robust Vision–Language Learning (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2607.03143v1/pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留共识、核心过滤和不确定性对齐三个计算子图，排除照片、图像 patch 和输入示例。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-bgs",
+    "order": 613,
+    "name": "BGS",
+    "title": "Behavioral Geometric Supervision Aligns Video Foundation Models with Human Social Perception",
+    "domain": "视频理解",
+    "tags": [
+      "视频理解"
+    ],
+    "mood": "紫色 × 蓝色 × 浅蓝色",
+    "colors": [
+      "#674EA7",
+      "#3B77D7",
+      "#A4C2F3",
+      "#B6D7A7"
+    ],
+    "analysis": "蓝色边框区分逐步更新的三元组损失，紫色边框区分低频计算的 RSA 损失。绿色留给验证节点，不与两条训练分支混用。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-bgs.webp",
+    "thumbnail": "assets/batch500/neurips2026-bgs-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2510.01502v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_understanding/behavioral_geometric_supervision_aligns_video_foundation_models_with_human_socia/",
+    "provenance": "Kathy Garcia and Leyla Isik, Behavioral Geometric Supervision Aligns Video Foundation Models with Human Social Perception (NeurIPS 2026) · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2510.01502v3/fig1.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取 LoRA 主干与损失调度模块，排除左侧视频三元组与人类相似矩阵。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-worldvln",
+    "order": 614,
+    "name": "WorldVLN",
+    "title": "WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation",
+    "domain": "遥感",
+    "tags": [
+      "遥感"
+    ],
+    "mood": "浅蓝色 × 黄色 × 深蓝色",
+    "colors": [
+      "#DDEBF6",
+      "#F8E61F",
+      "#1D4D79",
+      "#440359",
+      "#27B56D"
+    ],
+    "analysis": "浅蓝标出 WorldVLN 展开模块，黄色突出预测动作和已训练策略；紫色区分真值轨迹，绿色区分参考策略，深蓝箭头明确回流更新。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-worldvln.webp",
+    "thumbnail": "assets/batch500/neurips2026-worldvln-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.15964v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/",
+    "provenance": "Baining Zhao et al., WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.15964v2/training.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取第二阶段的展开、奖励建模与更新流程，排除第一阶段的渲染帧。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-genrm-flow",
+    "order": 615,
+    "name": "GenRM-Flow",
+    "title": "GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching",
+    "domain": "视频生成",
+    "tags": [
+      "视频生成"
+    ],
+    "mood": "浅蓝色 × 蓝色 × 绿色",
+    "colors": [
+      "#D9E7FB",
+      "#6B8EBE",
+      "#669844",
+      "#F4BE29",
+      "#09AFFF"
+    ],
+    "analysis": "浅蓝统一承载生成器、偏好损失和评分链路；奖励模块用绿色与中性色区分两条视频分支，冷暖符号提示冻结与训练，金色集中在最终奖励分。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-genrm-flow.webp",
+    "thumbnail": "assets/batch500/neurips2026-genrm-flow-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.11421v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/generative_models/genrm_flow_generators_are_process_aware_reward_models_in_flow_matching/",
+    "provenance": "Siming Fu et al., GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.11421v1/reward_pipeline.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取 B 面板从生成器到评分的计算块，排除偏好样本影片和上半部对照范式。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-proclip",
+    "order": 616,
+    "name": "ProCLIP",
+    "title": "ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder",
+    "domain": "多模态 VLM",
+    "tags": [
+      "多模态 VLM"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 橙色",
+    "colors": [
+      "#BADDF3",
+      "#F8CAAD",
+      "#FFF2CC",
+      "#ED8B19",
+      "#79DAF0",
+      "#C4E0B4"
+    ],
+    "analysis": "桃色连续标记语言模型编码器，浅黄标出第一阶段的 CLIP 文本教师，浅蓝和青色换到第二阶段的视觉支路；橙色始终保留给适配器侧。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-proclip.webp",
+    "thumbnail": "assets/batch500/neurips2026-proclip-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2510.18795v5",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/multimodal_vlm/proclip_progressive_vision-language_alignment_via_llm-based_embedder/",
+    "provenance": "Xiaoxing Hu et al., ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2510.18795v5/framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅取表征继承及对比式调优流程，排除第三阶段的照片、查询和预测例图。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-flow-map-lm",
+    "order": 617,
+    "name": "Flow Map LM",
+    "title": "Flow Map Language Models: One-step Language Modeling via Continuous Denoising",
+    "domain": "LLM 其他",
+    "tags": [
+      "LLM 其他"
+    ],
+    "mood": "浅紫色 × 紫色",
+    "colors": [
+      "#D7CCE8",
+      "#6A5B94",
+      "#F3EFF8"
+    ],
+    "analysis": "同一紫色系贯穿逐步去噪与跨时刻流映射：浅紫托住逐渐可读的 token，深紫用于算子标识，较淡的中间态与最终输出分层。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-flow-map-lm.webp",
+    "thumbnail": "assets/batch500/neurips2026-flow-map-lm-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.16813v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/",
+    "provenance": "Jerry Huang, Flow Map Language Models: One-step Language Modeling via Continuous Denoising (NeurIPS 2026) · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.16813v3/overview_6.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留 Flow LM 与 Flow Map LM 的两个计算路径，排除左侧连续插值说明。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-compactattention",
+    "order": 618,
+    "name": "CompactAttention",
+    "title": "CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅黄色 × 青色 × 橙色",
+    "colors": [
+      "#FFE699",
+      "#6DCFAE",
+      "#F1AD47",
+      "#9DC3E6",
+      "#0070C0",
+      "#C00000"
+    ],
+    "analysis": "青绿和橙色贯穿两阶段，分别指已选历史 KV 和当前块；红色单独留给当前查询。深浅蓝在执行图中区分已有的 K/V，浅黄围住分页注意力内核。",
+    "usage": "可借用原图的颜色分工，保留文字或形状标识而不单靠色相。",
+    "image": "assets/batch500/neurips2026-compactattention.webp",
+    "thumbnail": "assets/batch500/neurips2026-compactattention-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.16839v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/compactattention_accelerating_chunked_prefill_with_block_union_kv_selection/",
+    "provenance": "Jiwon Song et al., CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection (NeurIPS 2026) · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.16839v2/figures/overview.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留 KV 选择与分页执行结构，颜色来自块、查询及内核面板，无样本图像或结果图。按原始像素裁切，无重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
