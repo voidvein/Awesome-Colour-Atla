@@ -3428,6 +3428,25 @@
     "紫色 × 蓝色 × 浅蓝色": "Purple × Blue × Light blue",
     "浅蓝色 × 黄色 × 深蓝色": "Light blue × Yellow × Deep blue",
     "浅紫色 × 紫色": "Light purple × Purple",
-    "浅黄色 × 青色 × 橙色": "Light yellow × Cyan × Orange"
+    "浅黄色 × 青色 × 橙色": "Light yellow × Cyan × Orange",
+    "浅紫只用于数据存储与更新箭头，蓝色串起策略和响应；绿色圈出奖励模型，橙色只在评分后的响应出现。": "Pale purple marks storage and update arrows, blue connects policy and responses, green frames the reward model, and orange marks a scored response.",
+    "用原图的模块色组织信息层级；白底、小字和细线应独立检查可读性，不按色卡宽度推断用色比例。": "Use the module colours to organise the visual hierarchy. Check contrast for small labels and thin lines separately; swatch width does not encode area.",
+    "保留迭代训练流程，未保留对比结果图。保留该原始图像面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The supplied architecture panel is kept with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "绿色跟随干净或加噪的输入嵌入，蓝色区分自条件预测；黄色到桃色的小格单独编码控制输入。": "Green tracks clean or corrupted embeddings, blue separates self-conditioning, and yellow-to-peach cells mark control inputs.",
+    "保留附录 Figure 10 的训练词元流程，无输出图或照片。保留该原始图像面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The supplied architecture panel is kept with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅绿用在形式化依赖树的节点及阶段转换，蓝色圆点用于右侧重排；适合区分知识结构和检索流程。": "Light green marks the dependency tree and transitions, while blue nodes mark reranking on the right. The two hues separate library structure from retrieval.",
+    "裁去左侧声明代码面板，保留自底向上组织及向量检索/重排部分。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The selected architecture portion is cropped from the original raster with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "青色 MLLM 和桃色触发器把理解与响应时机分开；灰蓝、黄、亮蓝三类小块标记视觉、音频和查询词元。": "Cyan separates the MLLM from the peach response trigger; slate blue, yellow, and bright blue distinguish visual, audio, and query tokens.",
+    "截取 MLLM、触发器及词元顶部，排除视频帧、波形实例与问答样例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The selected architecture portion is cropped from the original raster with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "红、绿、蓝小方块区分实体，淡紫和粉色分别收拢跨实体注意力与路由操作；同色可用在矩阵和下游投影中。": "Red, green, and blue squares distinguish entities. Lavender and pink separate attention and routing while keeping entity colours consistent across matrices and projections.",
+    "仅保留图 2 子图 (b) 和 (c) 的计算模块，不含顶部输入和预测曲线。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The selected architecture portion is cropped from the original raster with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "绿色标记空间词元和残差路径，粉红到深红用于基系数；蓝色编号把四个步骤串起来，不抢占主路径颜色。": "Green marks spatial tokens and the residual path, pink to deep red identifies basis coefficients, and blue numerals tie the four steps together.",
+    "保留词元网格、坐标重组和残差连接；不取白底、灰箭头或外部素材。保留该原始图像面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The supplied architecture panel is kept with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "淡紫、青绿和桃色反复指示语言相关的分支，深色 Transformer 保持统一；适合用彩色分支区分路径，而不为共享骨干重复配色。": "Lavender, pale teal, and peach repeat on language-specific routes, while the shared transformer stays dark and visually constant.",
+    "保留原作者的语言路由管线面板；未重绘或补齐图注提到的另一侧。保留该原始图像面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The supplied architecture panel is kept with no redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not indicate area.",
+    "浅紫色 × 浅蓝色 × 绿色": "Light purple × Light blue × Green",
+    "绿色 × 蓝色": "Green × Blue",
+    "深绿色 × 浅绿色 × 浅红色": "Dark green × Pale green × Pale red",
+    "浅紫色 × 浅青色 × 浅橙色": "Pale purple × Pale cyan × Pale orange"
   }
 }

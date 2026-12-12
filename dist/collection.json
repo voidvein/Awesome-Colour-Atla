@@ -1,19 +1,19 @@
 {
-  "target": 619,
-  "published": 619,
+  "target": 626,
+  "published": 626,
   "domains": 54,
-  "colours": 3194,
-  "updatedAt": "2026-12-11T22:07:43Z",
+  "colours": 3228,
+  "updatedAt": "2026-12-12T21:59:38Z",
   "reviewed": true,
-  "previousPublished": 612,
+  "previousPublished": 619,
   "added": 7,
   "newIds": [
-    "neurips2026-tpc",
-    "neurips2026-bgs",
-    "neurips2026-worldvln",
-    "neurips2026-genrm-flow",
-    "neurips2026-proclip",
-    "neurips2026-flow-map-lm",
-    "neurips2026-compactattention"
+    "neurips2026-mappo",
+    "neurips2026-elf",
+    "neurips2026-leansearch-v2",
+    "neurips2026-streamov",
+    "neurips2026-falcon-x",
+    "neurips2026-braco",
+    "neurips2026-moto"
   ]
 }
