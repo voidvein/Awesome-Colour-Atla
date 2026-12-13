@@ -22338,5 +22338,222 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "保留原作者的语言路由管线面板；未重绘或补齐图注提到的另一侧。保留该原始图像面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-excomm",
+    "order": 626,
+    "name": "ExComm",
+    "title": "ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+    "domain": "LLM Reasoning",
+    "tags": [
+      "LLM Reasoning",
+      "Test-time scaling"
+    ],
+    "mood": "浅绿色 × 浅黄色",
+    "colors": [
+      "#E2F0D9",
+      "#FDF8E0"
+    ],
+    "analysis": "浅绿框住信念一致性核查，浅黄列出轨迹多样化；两个并排职责在原图中以上下模块区隔。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-excomm.webp",
+    "thumbnail": "assets/batch500/neurips2026-excomm-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.22102v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_reasoning/excomm_exploration_stage_communication_for_error_resilient_agentic_test_time_sca/",
+    "provenance": "Woomin Song, Beomjun Kim, Daewon Choi, Sai Muralidhar Jayanthi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.22102v2/excomm_main_figure.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 1 的沟通层，移除两侧代理状态与更新流程。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-agent-tom",
+    "order": 627,
+    "name": "Agent-ToM",
+    "title": "Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning",
+    "domain": "LLM Agent",
+    "tags": [
+      "LLM Agent",
+      "Agent monitoring"
+    ],
+    "mood": "浅蓝色 × 黄色 × 浅绿色",
+    "colors": [
+      "#DCEAF7",
+      "#F6F46E",
+      "#D9F2D0"
+    ],
+    "analysis": "浅蓝、亮黄和浅绿顺次区分推理、批评与归因、知识蒸馏；回馈箭头保持中性。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-agent-tom.webp",
+    "thumbnail": "assets/batch500/neurips2026-agent-tom-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.24216v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_agent/agent_tom_learning_to_monitor_autonomous_llm_agents_via_theory_of_mind_reasoning/",
+    "provenance": "Nesreen K. Ahmed, Nima Nafisi · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.24216v1/figures/agent-tom-train.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原作者的监控训练流程，不含结果或样例。保留供稿面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-rrd-rubrics",
+    "order": 628,
+    "name": "RRD",
+    "title": "Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks",
+    "domain": "对齐 / RLHF",
+    "tags": [
+      "对齐 / RLHF",
+      "Rubric generation"
+    ],
+    "mood": "浅黄色 × 浅绿色 × 浅红色",
+    "colors": [
+      "#F9E6AC",
+      "#D8EBC4",
+      "#F4DDDC"
+    ],
+    "analysis": "黄色表示需要拆分，绿色保留到后续加权，浅粉标识被过滤条目；颜色配合勾叉而非独自传递状态。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-rrd-rubrics.webp",
+    "thumbnail": "assets/batch500/neurips2026-rrd-rubrics-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.05125v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/",
+    "provenance": "William F. Shen, Xinchi Qiu, Chenxi Whitehouse, Lisa Alazraki, Shashwat Goel, Francesco Barbieri, Timon Willi, Akhil Mathur, Ilias Leontiadis · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.05125v1/section/figure/RRD_illustration.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 2 的拆解、过滤与加权，裁掉初始提案示例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-langflow",
+    "order": 629,
+    "name": "LangFlow",
+    "title": "LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling",
+    "domain": "预训练",
+    "tags": [
+      "预训练",
+      "Continuous diffusion"
+    ],
+    "mood": "浅青色 × 橙色 × 红色",
+    "colors": [
+      "#AADCE0",
+      "#FFD06E",
+      "#E76154",
+      "#E7E0F3"
+    ],
+    "analysis": "青、黄、红反复标记原始词元，浅紫固定在去噪器上，便于沿训练和采样两条路径阅读同一种算子。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-langflow.webp",
+    "thumbnail": "assets/batch500/neurips2026-langflow-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2604.11748v4",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/",
+    "provenance": "Yuxin Chen, Chumeng Liang, Hangke Sui, Ruihan Guo, Chaoran Cheng, Jiaxuan You, Ge Liu · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2604.11748v4/mainfig.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留训练与采样结构，只从词元实色和去噪器取色，不采噪声或概率柱。保留供稿面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-cola-dlm",
+    "order": 630,
+    "name": "Cola DLM",
+    "title": "Continuous Latent Diffusion Language Model",
+    "domain": "预训练",
+    "tags": [
+      "预训练",
+      "Latent language model"
+    ],
+    "mood": "浅蓝色 × 浅紫色 × 浅橙色",
+    "colors": [
+      "#A5CCFF",
+      "#DACDEF",
+      "#FEE1CA"
+    ],
+    "analysis": "蓝色突出解码后输出的方向，浅紫标记扩散模块，桃色标记文本 VAE；这里采的是推理子图。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-cola-dlm.webp",
+    "thumbnail": "assets/batch500/neurips2026-cola-dlm-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.06548v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/",
+    "provenance": "Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei, Yan Zeng · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.06548v1/x2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 1 的推理分栏，不采其他训练图块。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-deltaprompts",
+    "order": 631,
+    "name": "DeltaPrompts",
+    "title": "DeltaPrompts: Escaping the Zero-Delta Trap in Multimodal Distillation",
+    "domain": "多模态 VLM",
+    "tags": [
+      "多模态 VLM",
+      "Prompt distillation"
+    ],
+    "mood": "浅橙色 × 浅蓝色",
+    "colors": [
+      "#FEEFCF",
+      "#DBE9F7",
+      "#B6CBE5"
+    ],
+    "analysis": "米黄标明数据池及新提示，较浅的蓝色用于生成器，略深的蓝色标出对照轨迹。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-deltaprompts.webp",
+    "thumbnail": "assets/batch500/neurips2026-deltaprompts-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.15532v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/multimodal_vlm/deltaprompts_escaping_the_zero_delta_trap_in_multimodal_distillation/",
+    "provenance": "Jaehun Jung, Hyunwoo Kim, Brandon Cui, Ximing Lu, David Acuna, Prithviraj Ammanabrolu, Yejin Choi · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.15532v3/overview.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁去左半经验分布与统计说明，保留右侧生成、比较和筛选流程。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-tsqagent",
+    "order": 632,
+    "name": "TSQAgent",
+    "title": "TSQAgent: Rating Time Series Data Quality via Dedicated Agentic Reasoning",
+    "domain": "时间序列",
+    "tags": [
+      "时间序列",
+      "Data quality"
+    ],
+    "mood": "绿色 × 蓝色 × 紫色",
+    "colors": [
+      "#588E31",
+      "#5C9BC7",
+      "#8267A7"
+    ],
+    "analysis": "从三个模块边框抽取绿、蓝、紫：分别表示感知、检查与裁决。不用外围时间序列实例或打分结果取色。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-tsqagent.webp",
+    "thumbnail": "assets/batch500/neurips2026-tsqagent-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.03629v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/time_series/tsqagent_rating_time_series_data_quality_via_dedicated/",
+    "provenance": "Shunyu Wu, Dan Li, Haozheng Ye, Weibin Feng, Jian Lou, Bo Zhang, Wenjie Feng, Chenjuan Guo, See-Kiong Ng · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.03629v2/figures/framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留三个计算模块及内部反思循环，裁去外围数据示例与评分输出。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

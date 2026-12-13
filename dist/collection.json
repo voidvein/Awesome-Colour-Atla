@@ -1,19 +1,19 @@
 {
-  "target": 626,
-  "published": 626,
+  "target": 633,
+  "published": 633,
   "domains": 54,
-  "colours": 3228,
-  "updatedAt": "2026-12-12T21:59:38Z",
+  "colours": 3249,
+  "updatedAt": "2026-12-13T22:04:55Z",
   "reviewed": true,
-  "previousPublished": 619,
+  "previousPublished": 626,
   "added": 7,
   "newIds": [
-    "neurips2026-mappo",
-    "neurips2026-elf",
-    "neurips2026-leansearch-v2",
-    "neurips2026-streamov",
-    "neurips2026-falcon-x",
-    "neurips2026-braco",
-    "neurips2026-moto"
+    "neurips2026-excomm",
+    "neurips2026-agent-tom",
+    "neurips2026-rrd-rubrics",
+    "neurips2026-langflow",
+    "neurips2026-cola-dlm",
+    "neurips2026-deltaprompts",
+    "neurips2026-tsqagent"
   ]
 }

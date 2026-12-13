@@ -3447,6 +3447,26 @@
     "浅紫色 × 浅蓝色 × 绿色": "Light purple × Light blue × Green",
     "绿色 × 蓝色": "Green × Blue",
     "深绿色 × 浅绿色 × 浅红色": "Dark green × Pale green × Pale red",
-    "浅紫色 × 浅青色 × 浅橙色": "Pale purple × Pale cyan × Pale orange"
+    "浅紫色 × 浅青色 × 浅橙色": "Pale purple × Pale cyan × Pale orange",
+    "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。": "Use module fills to separate roles. Check contrast for labels, outlines and small text independently; swatches do not encode area.",
+    "浅绿框住信念一致性核查，浅黄列出轨迹多样化；两个并排职责在原图中以上下模块区隔。": "Pale green marks belief consistency and pale yellow marks trajectory diversification, separating the communication layer’s two roles.",
+    "只保留图 1 的沟通层，移除两侧代理状态与更新流程。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is cropped without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "浅蓝、亮黄和浅绿顺次区分推理、批评与归因、知识蒸馏；回馈箭头保持中性。": "Pale blue, yellow and light green distinguish reasoning, critique and credit assignment, and knowledge distillation; the feedback arrows remain neutral.",
+    "保留原作者的监控训练流程，不含结果或样例。保留供稿面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is retained without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "黄色表示需要拆分，绿色保留到后续加权，浅粉标识被过滤条目；颜色配合勾叉而非独自传递状态。": "Yellow indicates criteria to decompose, green carries retained criteria into weighting, and pink marks filtered criteria. Check and cross marks reinforce the colours.",
+    "只保留图 2 的拆解、过滤与加权，裁掉初始提案示例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is cropped without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "青、黄、红反复标记原始词元，浅紫固定在去噪器上，便于沿训练和采样两条路径阅读同一种算子。": "Cyan, yellow and red track example tokens, while pale violet consistently marks the denoiser across training and sampling.",
+    "保留训练与采样结构，只从词元实色和去噪器取色，不采噪声或概率柱。保留供稿面板，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is retained without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "蓝色突出解码后输出的方向，浅紫标记扩散模块，桃色标记文本 VAE；这里采的是推理子图。": "Blue emphasises the decoded output direction, lavender marks the diffusion blocks, and peach marks the text VAE in the inference panel.",
+    "只保留图 1 的推理分栏，不采其他训练图块。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is cropped without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "米黄标明数据池及新提示，较浅的蓝色用于生成器，略深的蓝色标出对照轨迹。": "Cream marks the data pool and new prompts; pale blue identifies the generator, and a slightly deeper blue marks a comparison trajectory.",
+    "裁去左半经验分布与统计说明，保留右侧生成、比较和筛选流程。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is cropped without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "从三个模块边框抽取绿、蓝、紫：分别表示感知、检查与裁决。不用外围时间序列实例或打分结果取色。": "Green, blue and purple are sampled from the borders of the Perceiver, Inspector and Adjudicator, not from data traces or rating outputs.",
+    "仅保留三个计算模块及内部反思循环，裁去外围数据示例与评分输出。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "The original architecture panel is cropped without redrawing. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
+    "浅绿色 × 浅黄色": "light green × light yellow",
+    "浅蓝色 × 黄色 × 浅绿色": "light blue × yellow × light green",
+    "浅黄色 × 浅绿色 × 浅红色": "light yellow × light green × light red",
+    "浅青色 × 橙色 × 红色": "light cyan × orange × red",
+    "绿色 × 蓝色 × 紫色": "green × blue × purple"
   }
 }
