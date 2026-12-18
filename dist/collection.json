@@ -1,19 +1,19 @@
 {
-  "target": 633,
-  "published": 633,
+  "target": 640,
+  "published": 640,
   "domains": 54,
-  "colours": 3249,
-  "updatedAt": "2026-12-13T22:04:55Z",
+  "colours": 3272,
+  "updatedAt": "2026-12-18T22:03:29Z",
   "reviewed": true,
-  "previousPublished": 626,
+  "previousPublished": 633,
   "added": 7,
   "newIds": [
-    "neurips2026-excomm",
-    "neurips2026-agent-tom",
-    "neurips2026-rrd-rubrics",
-    "neurips2026-langflow",
-    "neurips2026-cola-dlm",
-    "neurips2026-deltaprompts",
-    "neurips2026-tsqagent"
+    "neurips2026-compact-so3-pruning",
+    "neurips2026-spatialbench-depth-anything-next",
+    "neurips2026-refine-fast-weights",
+    "neurips2026-roboalign-r1",
+    "neurips2026-dual-pathway-circuits",
+    "neurips2026-nca-pre-pre-training",
+    "neurips2026-ares-reasoning-effort"
   ]
 }

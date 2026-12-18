@@ -22555,5 +22555,224 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "仅保留三个计算模块及内部反思循环，裁去外围数据示例与评分输出。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-compact-so3-pruning",
+    "order": 633,
+    "name": "Compact SO(3) Pruning",
+    "title": "Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning",
+    "domain": "模型压缩",
+    "tags": [
+      "模型压缩",
+      "Equivariant models"
+    ],
+    "mood": "浅紫色 × 蓝色",
+    "colors": [
+      "#C5B4E7",
+      "#D8CDEF",
+      "#799DD2"
+    ],
+    "analysis": "淡紫将结构对齐与其他流程隔开，蓝色矩阵贯穿权重切片前后，便于追踪减小的是结构大小而非更换张量角色。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-compact-so3-pruning.webp",
+    "thumbnail": "assets/batch500/neurips2026-compact-so3-pruning-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.08885v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/compact_so3_equivariant_atomistic_foundation_models_via_structural_pruning/",
+    "provenance": "Wang, Chen, Hu, Siyu, Tan, Guangming, Jia, Weile · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.08885v2/Method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留结构对齐子图 (b)，去除分子示意图和剪枝子流程。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-spatialbench-depth-anything-next",
+    "order": 634,
+    "name": "SpatialBench / Depth-Anything-Next",
+    "title": "SpatialBench: Is Your Spatial Foundation Model an All-Round Player",
+    "domain": "深度法线与立体",
+    "tags": [
+      "深度法线与立体",
+      "Spatial foundation models"
+    ],
+    "mood": "黄色 × 蓝色 × 浅蓝色",
+    "colors": [
+      "#F7DF7D",
+      "#61CAF3",
+      "#DCEAF7",
+      "#FBE3D6",
+      "#D9F2D0"
+    ],
+    "analysis": "黄块贯穿 Transformer 的 token 序列，青色单列尺度 token；桃色和浅绿把 Dual-DPT 与尺度输出头分开。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-spatialbench-depth-anything-next.webp",
+    "thumbnail": "assets/batch500/neurips2026-spatialbench-depth-anything-next-thumb.webp",
+    "figure": "Figure 5",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.27367v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/",
+    "provenance": "Peng, Haosong, Li, Hao, Chen, Jiaqi, Pan, Yuhao, Yao, Runmao, Dai, Yalun, Huo, Fushuo, Hong, Fangzhou, Chen, Zhaoxi, Wang, Haozhao, Zhang, Dingwen, Liu, Ziwei, Xu, Wenchao · Figure 5 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.27367v2/danext.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留嵌入、Transformer、token 及预测头，排除原始帧和输出可视化。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-refine-fast-weights",
+    "order": 635,
+    "name": "ReFINE",
+    "title": "Reinforced Fast Weights via Next-Sequence Prediction",
+    "domain": "预训练",
+    "tags": [
+      "预训练",
+      "Fast weights"
+    ],
+    "mood": "橙色 × 蓝色",
+    "colors": [
+      "#ECAE41",
+      "#8C97AA"
+    ],
+    "analysis": "橙色铺出序列的常规 token，少量蓝灰色标出按熵选出的 token，突出后续填前缀与截断的起点。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-refine-fast-weights.webp",
+    "thumbnail": "assets/batch500/neurips2026-refine-fast-weights-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.16704v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/reinforced_fast_weights_via_next-sequence_prediction/",
+    "provenance": "Hwang, Hee Seung, Wu, Xindi, Chun, Sanghyuk, Russakovsky, Olga, Deng, Zhiwei · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.16704v2/figures/main_method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 2 左侧序列处理三步，裁去奖励计算示例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-roboalign-r1",
+    "order": 636,
+    "name": "RoboAlign-R1",
+    "title": "RoboAlign-R1: Distilled Multimodal Reward Alignment for Robot Video World Models",
+    "domain": "机器人/具身智能",
+    "tags": [
+      "机器人/具身智能",
+      "World models"
+    ],
+    "mood": "蓝色 × 绿色 × 紫色",
+    "colors": [
+      "#2D64BC",
+      "#B1CAA0",
+      "#B87FD9"
+    ],
+    "analysis": "蓝、绿、紫三种 token 依次对应上下文、动态和动作；相同色组向下对应各自来源和编码支路。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-roboalign-r1.webp",
+    "thumbnail": "assets/batch500/neurips2026-roboalign-r1-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.03821v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/",
+    "provenance": "Wu, Hao, Li, Yuqi, Gao, Yuan, Xu, Fan, Zhang, Fan, Wang, Kun, Zhao, Penghao, Wang, Qiufeng, Zhao, Yizhou, Wang, Weiyan, Tian, Yingli, Wu, Xian, Huang, Xiaomeng · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.03821v2/model.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留训练路径中的 token 与编码模块，裁去底部帧和旁边的图像示例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-dual-pathway-circuits",
+    "order": 637,
+    "name": "Dual-Pathway Circuits",
+    "title": "Dual-Pathway Circuits of Object Hallucination in Vision-Language Models",
+    "domain": "可解释性",
+    "tags": [
+      "可解释性",
+      "Activation patching"
+    ],
+    "mood": "浅绿色 × 浅粉色 × 粉色",
+    "colors": [
+      "#D9F1D0",
+      "#EBD0E0",
+      "#9F2B92"
+    ],
+    "analysis": "绿和粉分别区分视觉与文本 token；紫色回路标出从干净运行恢复的组件，和普通黑色信息流分开。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-dual-pathway-circuits.webp",
+    "thumbnail": "assets/batch500/neurips2026-dual-pathway-circuits-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.13156v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/",
+    "provenance": "Liu, Jiaxin, Zhong, Ding, Wang, Yue, Yang, Zhidong, Kang, Zhaolu, Dong, Guangyuan, Zhan, Qishi, Fang, Pengcheng, Liu, Aofan · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.13156v2/fig1_overview.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留底部激活替换电路，去除图像和输出概率示例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-nca-pre-pre-training",
+    "order": 638,
+    "name": "NCA Pre-Pre-Training",
+    "title": "Training Language Models via Neural Cellular Automata",
+    "domain": "预训练",
+    "tags": [
+      "预训练",
+      "Neural cellular automata"
+    ],
+    "mood": "浅绿色 × 绿色 × 深绿色",
+    "colors": [
+      "#D7F3DC",
+      "#95D5B1",
+      "#1B4331"
+    ],
+    "analysis": "从浅绿到墨绿的 token 色带把元胞自动机序列连到语言模型；不从合成网格纹理或性能图取色。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-nca-pre-pre-training.webp",
+    "thumbnail": "assets/batch500/neurips2026-nca-pre-pre-training-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2603.10055v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/",
+    "provenance": "Lee, Dan, Han, Seungwook, Kumar, Akarsh, Agrawal, Pulkit · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2603.10055v2/universal_pretraining.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留左侧的元胞自动机预预训练流程，去除右侧语料和结果。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-ares-reasoning-effort",
+    "order": 639,
+    "name": "Ares",
+    "title": "Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents",
+    "domain": "LLM Reasoning",
+    "tags": [
+      "LLM Reasoning",
+      "Adaptive compute"
+    ],
+    "mood": "橙色 × 浅绿色 × 浅橙色",
+    "colors": [
+      "#C39E3E",
+      "#D9E9D5",
+      "#FBE4C1",
+      "#F7CACA"
+    ],
+    "analysis": "浅绿、浅橙和浅粉将低中高三档推理量分行对应；金色栏头把三档统一归到标注阶段。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-ares-reasoning-effort.webp",
+    "thumbnail": "assets/batch500/neurips2026-ares-reasoning-effort-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2603.07915v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/",
+    "provenance": "Yang, Jingbo, Hou, Bairu, Wei, Wei, Bao, Yujia, Chang, Shiyu · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2603.07915v1/method_v2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留图 2 中间推理量标注分栏，去除两侧轨迹收集、理由生成及下方人物图标。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
