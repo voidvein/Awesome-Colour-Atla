@@ -22774,5 +22774,223 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "仅保留图 2 中间推理量标注分栏，去除两侧轨迹收集、理由生成及下方人物图标。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-next-latent-transition",
+    "order": 640,
+    "name": "Next-Latent Transition",
+    "title": "Next-Latent Prediction Transformers Learn Compact World Models",
+    "domain": "模型压缩",
+    "tags": [
+      "模型压缩"
+    ],
+    "mood": "浅红色 × 浅黄色 × 浅蓝色",
+    "colors": [
+      "#F9D1C6",
+      "#FFFFCC",
+      "#D1E4EF",
+      "#E4D4E8"
+    ],
+    "analysis": "桃色线性层与浅黄 GELU 交替；浅蓝是输入嵌入，淡紫是下一步潜变量。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-next-latent-transition.webp",
+    "thumbnail": "assets/batch500/neurips2026-next-latent-transition-thumb.webp",
+    "figure": "Figure 12",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2511.05963v7",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/",
+    "provenance": "Teoh, Jayden; Tomar, Manan; Ahn, Kwangjun; Hu, Edward S.; Pearce, Tim; Sharma, Pratyusha; Krishnamurthy, Akshay; Islam, Riashat; Lamb, Alex; Langford, John · Figure 12 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2511.05963v7/mlp.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 12 的潜变量转移模块。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-cross-model-kv-transfer",
+    "order": 641,
+    "name": "Cross-Model KV Cache Transfer",
+    "title": "Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 深绿色",
+    "colors": [
+      "#E3F2FD",
+      "#FFF3E0",
+      "#2E7D32"
+    ],
+    "analysis": "浅蓝连起源模型与原缓存，浅橙单独标出映射器，绿色区分目标模型和映射后的缓存。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-cross-model-kv-transfer.webp",
+    "thumbnail": "assets/batch500/neurips2026-cross-model-kv-transfer-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2608.03893v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/",
+    "provenance": "Heo, Taekyung; Shafipour, Rasoul; Zhao, Ritchie; Golub, Maximilian; Kamani, Mohammad Mahdi; Borkar, Ritika; Chandran, Makesh Tarun; Zardoshti, Pantea; Rouhani, Bita Darvish · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2608.03893v1/figures/pipeline_overview.drawio.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 1 的跨模型缓存映射流程。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-catch-your-breath",
+    "order": 642,
+    "name": "Catch Your Breath",
+    "title": "Catch Your Breath: Adaptive Computation for Self-Paced Sequence Production",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "蓝色 × 紫色 × 橙色",
+    "colors": [
+      "#4471C4",
+      "#7030A0",
+      "#ED7D31",
+      "#FF0000",
+      "#00B050"
+    ],
+    "analysis": "蓝色是模型是否暂缓输出的决策，紫色是生成，橙色是环境步骤；红绿小块分开标示两种事件。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-catch-your-breath.webp",
+    "thumbnail": "assets/batch500/neurips2026-catch-your-breath-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2510.13879v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/catch_your_breath_adaptive_computation_for_self-paced_sequence_production/",
+    "provenance": "Galashov, Alexandre; Jones, Matt; Ke, Rosemary; Cao, Yuan; Nagarajan, Vaishnavh; Mozer, Michael C. · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2510.13879v3/mdp.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 2 的单词元顺序决策流程。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-token-alignment-semantic-blending",
+    "order": 643,
+    "name": "Token-to-Token Alignment",
+    "title": "Token-to-Token Alignment of Text Embeddings for Semantic Blending",
+    "domain": "图像生成",
+    "tags": [
+      "图像生成"
+    ],
+    "mood": "浅青色 × 浅蓝色 × 浅橙色",
+    "colors": [
+      "#C4F6ED",
+      "#B6D5EE",
+      "#B8ABEC",
+      "#F6CCA7",
+      "#F7E788"
+    ],
+    "analysis": "青色标记两路输入，浅蓝、淡紫、桃色和浅黄将结构对齐、文本编码、嵌入对齐与插值分开。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-token-alignment-semantic-blending.webp",
+    "thumbnail": "assets/batch500/neurips2026-token-alignment-semantic-blending-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.24021v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/image_generation/token-to-token_alignment_of_text_embeddings_for_semantic_blending/",
+    "provenance": "Huberman, Saar; Mokady, Ron; Patashnik, Or; Cohen-Or, Daniel · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.24021v2/method_high_level_v5.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 3 中的对齐与插值模块，裁去右侧生成样例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mobilewan",
+    "order": 644,
+    "name": "MobileWan",
+    "title": "MobileWan: Closing the Quality Gap for Mobile Video Diffusion",
+    "domain": "视频生成",
+    "tags": [
+      "视频生成"
+    ],
+    "mood": "浅红色 × 浅黄色 × 浅蓝色",
+    "colors": [
+      "#FAD3D6",
+      "#E6EEBC",
+      "#DCEAF7",
+      "#C0E4EB"
+    ],
+    "analysis": "粉色编码文本，黄绿表示潜空间噪声；浅青 DiT 嵌在浅蓝调度器里，用内外色区区分层级。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-mobilewan.webp",
+    "thumbnail": "assets/batch500/neurips2026-mobilewan-thumb.webp",
+    "figure": "Figure 8",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2607.06173v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/",
+    "provenance": "Ghafoorian, Mohsen; Korzhenkov, Denis; Karjauv, Adil; Lelekas, Ioannis; Fathima, Noor; Stasis, Spyridon; Ackermann, Hanno; van Breugel, Boris; Nagel, Markus; Porikli, Fatih; Karnewar, Animesh; Habibian, Amirhossein · Figure 8 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2607.06173v3/inference_pipeline_figure.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 8 的移动端视频扩散管线，不含视频帧。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-gaussian-neural-color-fields",
+    "order": 645,
+    "name": "Gaussian Splatting / Neural Color Fields",
+    "title": "3D Gaussian Splatting within Self-Learned Neural View-Dependent Color Fields",
+    "domain": "重建与渲染",
+    "tags": [
+      "重建与渲染"
+    ],
+    "mood": "蓝色 × 橙色 × 紫色",
+    "colors": [
+      "#5B9BD5",
+      "#ED7D31",
+      "#7030A0"
+    ],
+    "analysis": "蓝、橙、紫重复出现在中央特征堆栈，与右侧 RGB 和表面监督的色标分开。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-gaussian-neural-color-fields.webp",
+    "thumbnail": "assets/batch500/neurips2026-gaussian-neural-color-fields-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.03114v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/3d_vision/3d_gaussian_splatting_within_self_learned_neural_view_dependent_color_fields/",
+    "provenance": "Yang, Yixiao; Liu, Yu-Shen; Han, Zhizhong · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.03114v2/img/overall_v5.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 1 的特征网格、MLP 与渲染结构；只从中央特征堆栈取色。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-ervla",
+    "order": 646,
+    "name": "ERVLA",
+    "title": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
+    "domain": "机器人/具身智能",
+    "tags": [
+      "机器人/具身智能"
+    ],
+    "mood": "浅紫色 × 浅蓝色 × 浅绿色",
+    "colors": [
+      "#E1D5E7",
+      "#DAE8FC",
+      "#D5E8D4",
+      "#FFE6CC",
+      "#F8CECC"
+    ],
+    "analysis": "紫、蓝、绿分别标记观测、指令和具身推理；橙与粉把动作查询和评分查询分开。这些角色色在缓存与策略支路中延续。",
+    "usage": "用模块填色区分角色，标签、边框和小字号文字需单独检查对比；取样不代表面积。",
+    "image": "assets/batch500/neurips2026-ervla.webp",
+    "thumbnail": "assets/batch500/neurips2026-ervla-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.03784v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/",
+    "provenance": "Sun, Nan; Zhang, Yuan; Yang, Yongkun; Zhao, Wentao; Li, Peiyan; Guo, Jun; Song, Wenxuan; Ding, Pengxiang; Suo, Runze; Su, Yifei; Xiao, Xin; Li, Xinghang; Liu, Huaping · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.03784v3/pics/method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 3 的推理、缓存截断、动作及选择策略结构。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

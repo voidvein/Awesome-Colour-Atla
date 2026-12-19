@@ -3487,6 +3487,24 @@
     "浅绿色 × 绿色 × 深绿色": "Pale Green × Green × Deep Green",
     "浅绿、浅橙和浅粉将低中高三档推理量分行对应；金色栏头把三档统一归到标注阶段。": "Pale green, apricot and pale pink distinguish three effort levels; the gold header groups them in a single annotation stage.",
     "仅保留图 2 中间推理量标注分栏，去除两侧轨迹收集、理由生成及下方人物图标。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Only the indicated author panels are cropped; nothing is redrawn. The display composites any transparency over white and resizes proportionally to WebP. Equal swatch widths do not encode area.",
-    "橙色 × 浅绿色 × 浅橙色": "Orange × Pale Green × Pale Orange"
+    "橙色 × 浅绿色 × 浅橙色": "Orange × Pale Green × Pale Orange",
+    "桃色线性层与浅黄 GELU 交替；浅蓝是输入嵌入，淡紫是下一步潜变量。": "Peach linear layers alternate with pale-yellow GELUs. Blue marks the input embedding and lavender the next latent.",
+    "保留图 12 的潜变量转移模块。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Peach linear layers alternate with pale-yellow GELUs. Blue marks the input embedding and lavender the next latent.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
+    "浅蓝连起源模型与原缓存，浅橙单独标出映射器，绿色区分目标模型和映射后的缓存。": "Pale blue links the source model to its cache, pale orange singles out the mapper, and green outlines the target-side path.",
+    "保留图 1 的跨模型缓存映射流程。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Pale blue links the source model to its cache, pale orange singles out the mapper, and green outlines the target-side path.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
+    "蓝色是模型是否暂缓输出的决策，紫色是生成，橙色是环境步骤；红绿小块分开标示两种事件。": "Blue marks abstention, purple generation, and orange environment steps; small red and green blocks distinguish the two events.",
+    "保留图 2 的单词元顺序决策流程。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Blue marks abstention, purple generation, and orange environment steps; small red and green blocks distinguish the two events.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
+    "蓝色 × 紫色 × 橙色": "Blue × Purple × Orange",
+    "青色标记两路输入，浅蓝、淡紫、桃色和浅黄将结构对齐、文本编码、嵌入对齐与插值分开。": "Mint marks both inputs. Light blue, lavender, peach, and yellow distinguish structural alignment, text encoding, embedding alignment, and interpolation.",
+    "只保留图 3 中的对齐与插值模块，裁去右侧生成样例。按源图像素坐标裁切，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Mint marks both inputs. Light blue, lavender, peach, and yellow distinguish structural alignment, text encoding, embedding alignment, and interpolation. Cropped to the alignment and interpolation modules; generation examples are excluded. The web derivative is resized proportionally to WebP; equal swatch widths do not encode area.",
+    "浅青色 × 浅蓝色 × 浅橙色": "Pale Cyan × Pale blue × Pale Orange",
+    "粉色编码文本，黄绿表示潜空间噪声；浅青 DiT 嵌在浅蓝调度器里，用内外色区区分层级。": "Pink marks the text encoder and yellow-green the latent noise. A cyan DiT nested in the blue scheduler shows their hierarchy.",
+    "保留图 8 的移动端视频扩散管线，不含视频帧。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Pink marks the text encoder and yellow-green the latent noise. A cyan DiT nested in the blue scheduler shows their hierarchy.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
+    "蓝、橙、紫重复出现在中央特征堆栈，与右侧 RGB 和表面监督的色标分开。": "Blue, orange, and purple segment the central feature stack, separate from the RGB and surface-supervision markers.",
+    "保留图 1 的特征网格、MLP 与渲染结构；只从中央特征堆栈取色。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Blue, orange, and purple segment the central feature stack, separate from the RGB and surface-supervision markers.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
+    "蓝色 × 橙色 × 紫色": "Blue × Orange × Purple",
+    "紫、蓝、绿分别标记观测、指令和具身推理；橙与粉把动作查询和评分查询分开。这些角色色在缓存与策略支路中延续。": "Lavender, blue, and green label observations, instructions, and embodied reasoning. Orange action queries and pink score queries stay distinct through the cache and policy branch.",
+    "保留图 3 的推理、缓存截断、动作及选择策略结构。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Lavender, blue, and green label observations, instructions, and embodied reasoning. Orange action queries and pink score queries stay distinct through the cache and policy branch.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
+    "浅紫色 × 浅蓝色 × 浅绿色": "Lavender × Pale blue × Pale Green"
   }
 }

@@ -1,19 +1,19 @@
 {
-  "target": 640,
-  "published": 640,
+  "target": 647,
+  "published": 647,
   "domains": 54,
-  "colours": 3272,
-  "updatedAt": "2026-12-18T22:03:29Z",
+  "colours": 3301,
+  "updatedAt": "2026-12-19T22:09:34Z",
   "reviewed": true,
-  "previousPublished": 633,
+  "previousPublished": 640,
   "added": 7,
   "newIds": [
-    "neurips2026-compact-so3-pruning",
-    "neurips2026-spatialbench-depth-anything-next",
-    "neurips2026-refine-fast-weights",
-    "neurips2026-roboalign-r1",
-    "neurips2026-dual-pathway-circuits",
-    "neurips2026-nca-pre-pre-training",
-    "neurips2026-ares-reasoning-effort"
+    "neurips2026-next-latent-transition",
+    "neurips2026-cross-model-kv-transfer",
+    "neurips2026-catch-your-breath",
+    "neurips2026-token-alignment-semantic-blending",
+    "neurips2026-mobilewan",
+    "neurips2026-gaussian-neural-color-fields",
+    "neurips2026-ervla"
   ]
 }
