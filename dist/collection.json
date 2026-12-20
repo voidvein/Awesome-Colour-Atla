@@ -1,19 +1,19 @@
 {
-  "target": 647,
-  "published": 647,
-  "domains": 54,
-  "colours": 3301,
-  "updatedAt": "2026-12-19T22:09:34Z",
+  "target": 654,
+  "published": 654,
+  "domains": 55,
+  "colours": 3332,
+  "updatedAt": "2026-12-20T22:09:33Z",
   "reviewed": true,
-  "previousPublished": 640,
+  "previousPublished": 647,
   "added": 7,
   "newIds": [
-    "neurips2026-next-latent-transition",
-    "neurips2026-cross-model-kv-transfer",
-    "neurips2026-catch-your-breath",
-    "neurips2026-token-alignment-semantic-blending",
-    "neurips2026-mobilewan",
-    "neurips2026-gaussian-neural-color-fields",
-    "neurips2026-ervla"
+    "neurips2026-norm-anchors",
+    "neurips2026-robust-reformulation",
+    "neurips2026-b3-pwl",
+    "neurips2026-paraphrase-aware-conformal",
+    "neurips2026-contrastive-twist-head",
+    "neurips2026-engine-v-cycle",
+    "neurips2026-evooptigraph"
   ]
 }

@@ -22992,5 +22992,225 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "保留图 3 的推理、缓存截断、动作及选择策略结构。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-norm-anchors",
+    "order": 647,
+    "name": "Norm Anchors",
+    "title": "Norm Anchors Make Model Edits Last",
+    "domain": "知识编辑",
+    "tags": [
+      "知识编辑"
+    ],
+    "mood": "浅蓝色 × 蓝色",
+    "colors": [
+      "#EAF6FF",
+      "#1683E6",
+      "#2F9AF0"
+    ],
+    "analysis": "浅蓝标出稳定更新量，两种饱和蓝交错区分更新后的权重矩阵方格。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-norm-anchors.webp",
+    "thumbnail": "assets/batch500/neurips2026-norm-anchors-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.02543v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_nlp/norm_anchors_make_model_edits_last/",
+    "provenance": "Liu, Mingda; Zhu, Zhenghan; Miao, Ze'an; Fujisawa, Katsuki · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.02543v3/mk.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留图 1 的 NAS 插件子模块，排除上方对照和吉祥物。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-robust-reformulation",
+    "order": 648,
+    "name": "Robust Reformulation",
+    "title": "Automated Reformulation of Robust Optimization via Memory-Augmented Large Language Models",
+    "domain": "优化/理论",
+    "tags": [
+      "优化/理论"
+    ],
+    "mood": "浅紫色 × 浅绿色 × 浅蓝色",
+    "colors": [
+      "#FAF5FF",
+      "#F0FFF4",
+      "#F7FAFF",
+      "#FFFAF0",
+      "#F0F6FF"
+    ],
+    "analysis": "顶部淡蓝、淡紫和淡绿标明建模、重写和求解；下方用暖黄和浅蓝区分人工与模型路径。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-robust-reformulation.webp",
+    "thumbnail": "assets/batch500/neurips2026-robust-reformulation-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.11813v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/optimization/automated_reformulation_of_robust_optimization_via_memory-augmented_large_langua/",
+    "provenance": "Chen, Jinbiao; Jin, Shuang; Zhang, Guoyun; Zhang, Junyu; Wang, Guanyi; Qin, Hanzhang · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.11813v2/Reformulation.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 1 的鲁棒重写计算流程与两条推导路径。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-b3-pwl",
+    "order": 649,
+    "name": "B3-PWL",
+    "title": "B3-PWL: GPU-Batched Branch-and-Bound for Piecewise-Linear Optimization with SOS2 Constraints",
+    "domain": "优化/理论",
+    "tags": [
+      "优化/理论"
+    ],
+    "mood": "浅蓝色 × 浅绿色 × 浅橙色",
+    "colors": [
+      "#E7F5FF",
+      "#EBFAED",
+      "#FFF4E6",
+      "#1763AB",
+      "#2B893D"
+    ],
+    "analysis": "蓝色对应 CPU 搜索树，绿对应 GPU 求解器，橙色突出跨两侧传递的线性规划批次。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-b3-pwl.webp",
+    "thumbnail": "assets/batch500/neurips2026-b3-pwl-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2608.28988v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/optimization/b3-pwl_gpu-batched_branch-and-bound_for_piecewise-linear_optimization_with_sos2_/",
+    "provenance": "Guan, Yilin; Luo, Shuqing; Li, Pingzhi; Chen, Tianlong; Xu, Kaidi · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2608.28988v1/pwl_workflow.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 1 的 CPU 搜索与 GPU 批求解计算路径。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-paraphrase-aware-conformal",
+    "order": 650,
+    "name": "Paraphrase-Aware Conformal",
+    "title": "Conformal Prediction with Paraphrase-Aware Scoring for LLM Uncertainty Quantification",
+    "domain": "优化/理论",
+    "tags": [
+      "优化/理论"
+    ],
+    "mood": "浅蓝色 × 浅紫色 × 浅橙色",
+    "colors": [
+      "#EAF3FD",
+      "#F8F2FB",
+      "#FFF7E7",
+      "#EFF7EC",
+      "#FFF6E5"
+    ],
+    "analysis": "浅蓝对应嵌入，淡紫对应代理模型，橙黄凸显任务损失与基础分数，浅绿留给校准。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-paraphrase-aware-conformal.webp",
+    "thumbnail": "assets/batch500/neurips2026-paraphrase-aware-conformal-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.04239v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/optimization/conformal_prediction_with_paraphrase_aware_scoring_for_llm_uncertainty_quantific/",
+    "provenance": "Xin, Jiayi; Qiang, Evan; Zhu, Zihan; Li, Xiang; Su, Weijie J.; Long, Qi · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.04239v1/LLMUQ_fig2_v3.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 2 的训练和推理图；仅从嵌入、模型、损失和分数模块取样。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-contrastive-twist-head",
+    "order": 651,
+    "name": "Contrastive Twist Head",
+    "title": "Contrastive Distribution Matching for Amortized Sequential Monte Carlo in Discrete Diffusion",
+    "domain": "扩散模型",
+    "tags": [
+      "扩散模型"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅黄色",
+    "colors": [
+      "#CCEDFA",
+      "#FBE5D6",
+      "#FFF7D6",
+      "#EAD4F3",
+      "#B4C7E7"
+    ],
+    "analysis": "浅蓝骨干与桃色输出头分开；黄色隐藏状态、紫色运算层和灰蓝中间 token 便于横读三种备选结构。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-contrastive-twist-head.webp",
+    "thumbnail": "assets/batch500/neurips2026-contrastive-twist-head-thumb.webp",
+    "figure": "Figure 6",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.23346v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/optimization/contrastive_distribution_matching_for_amortized_sequential_monte_carlo_in_discre/",
+    "provenance": "Kim, Jaihoon; Yoon, Taehoon; Phunyaphibarn, Prin; Kim, Seungjun; Mardani, Morteza; Sung, Minhyuk · Figure 6 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.23346v2/twist_architectures.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 6 的冻结骨干及三种 twist head 设计；不从图标或图例取样。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-engine-v-cycle",
+    "order": 652,
+    "name": "ENGINE V-Cycle",
+    "title": "ENGINE: Endogenous Variational MultiScale Optimization for Zeroth-Order LLM Fine-Tuning",
+    "domain": "优化/理论",
+    "tags": [
+      "优化/理论"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅紫色",
+    "colors": [
+      "#CCE4FF",
+      "#FFE6CC",
+      "#F7F0FB",
+      "#CCFFE6"
+    ],
+    "analysis": "淡蓝精网格与杏橙粗网格构成循环两端，淡紫和薄荷绿单列中间的优化模块。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-engine-v-cycle.webp",
+    "thumbnail": "assets/batch500/neurips2026-engine-v-cycle-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.03293v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/optimization/engine_endogenous_variational_multiscale_optimization_for_zeroth_order_llm/",
+    "provenance": "Ouyang, Zhuoli; Chi, Changxi; Li, Siyuan; Wu, Tailin · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.03293v1/concept.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只裁取图 3 中间完整的 V-cycle 运算模块，排除两侧面板。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-evooptigraph",
+    "order": 653,
+    "name": "EvoOptiGraph",
+    "title": "EvoOptiGraph: Weakness-Driven Coevolution via Graph-Based Structural Generation for Optimization Modeling",
+    "domain": "优化/理论",
+    "tags": [
+      "优化/理论"
+    ],
+    "mood": "橙色 × 深粉色 × 深蓝色",
+    "colors": [
+      "#CE5003",
+      "#711276",
+      "#0A56A4",
+      "#0B6C12"
+    ],
+    "analysis": "橙色标识模型演化步骤，紫色框出弱点反馈数据，蓝与绿区分训练数据及可核验奖励。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-evooptigraph.webp",
+    "thumbnail": "assets/batch500/neurips2026-evooptigraph-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.26578v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/optimization/evooptigraph_weakness-driven_coevolution_via_graph-based_structural_generation_f/",
+    "provenance": "Kang, Qingcan; Liu, Mingyang; Fu, Xiaojin; Kai, Shixiong; Zhong, Tao; Yuan, Mingxuan · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.26578v3/picture/pic1.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "只保留图 1 的模型演化列，排除数据演化列及其中第三方标志。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

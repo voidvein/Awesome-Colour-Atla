@@ -3505,6 +3505,22 @@
     "蓝色 × 橙色 × 紫色": "Blue × Orange × Purple",
     "紫、蓝、绿分别标记观测、指令和具身推理；橙与粉把动作查询和评分查询分开。这些角色色在缓存与策略支路中延续。": "Lavender, blue, and green label observations, instructions, and embodied reasoning. Orange action queries and pink score queries stay distinct through the cache and policy branch.",
     "保留图 3 的推理、缓存截断、动作及选择策略结构。保持作者原图构图，未重绘；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Lavender, blue, and green label observations, instructions, and embodied reasoning. Orange action queries and pink score queries stay distinct through the cache and policy branch.. The author panel is not redrawn. The web derivative is composited over white if needed and resized proportionally to WebP; equal swatch widths do not encode area.",
-    "浅紫色 × 浅蓝色 × 浅绿色": "Lavender × Pale blue × Pale Green"
+    "浅紫色 × 浅蓝色 × 浅绿色": "Lavender × Pale blue × Pale Green",
+    "浅蓝标出稳定更新量，两种饱和蓝交错区分更新后的权重矩阵方格。": "Pale blue highlights the stabilized update; two saturated blues alternate across the updated weight matrix.",
+    "仅保留图 1 的 NAS 插件子模块，排除上方对照和吉祥物。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "顶部淡蓝、淡紫和淡绿标明建模、重写和求解；下方用暖黄和浅蓝区分人工与模型路径。": "Pale blue, lavender and mint separate formulation, reformulation and solving. Warm yellow and cool blue distinguish expert and model paths.",
+    "保留图 1 的鲁棒重写计算流程与两条推导路径。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "浅紫色 × 浅绿色 × 浅蓝色": "Lavender × Mint × Pale Blue",
+    "蓝色对应 CPU 搜索树，绿对应 GPU 求解器，橙色突出跨两侧传递的线性规划批次。": "Blue marks the CPU search tree, green the GPU solver, and peach the linear-programming batch passed between them.",
+    "保留图 1 的 CPU 搜索与 GPU 批求解计算路径。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "浅蓝对应嵌入，淡紫对应代理模型，橙黄凸显任务损失与基础分数，浅绿留给校准。": "Light blue groups the embeddings, lavender identifies the proxy, warm yellow marks loss and base scores, and green is reserved for calibration.",
+    "保留图 2 的训练和推理图；仅从嵌入、模型、损失和分数模块取样。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "浅蓝骨干与桃色输出头分开；黄色隐藏状态、紫色运算层和灰蓝中间 token 便于横读三种备选结构。": "The pale-blue backbone and peach logit head are separate; yellow states, violet transforms and muted-blue intermediate tokens clarify the three variants.",
+    "保留图 6 的冻结骨干及三种 twist head 设计；不从图标或图例取样。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "淡蓝精网格与杏橙粗网格构成循环两端，淡紫和薄荷绿单列中间的优化模块。": "Blue and apricot bracket the fine and coarse grids, while lavender and mint distinguish the two intervening modules.",
+    "只裁取图 3 中间完整的 V-cycle 运算模块，排除两侧面板。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "橙色标识模型演化步骤，紫色框出弱点反馈数据，蓝与绿区分训练数据及可核验奖励。": "Orange tracks the model-evolution steps, purple flags weakness-derived feedback data, and blue and green distinguish training data and verifiable rewards.",
+    "只保留图 1 的模型演化列，排除数据演化列及其中第三方标志。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "橙色 × 深粉色 × 深蓝色": "Orange × Purple × Blue"
   }
 }
