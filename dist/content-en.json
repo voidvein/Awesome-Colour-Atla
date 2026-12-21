@@ -3521,6 +3521,25 @@
     "只裁取图 3 中间完整的 V-cycle 运算模块，排除两侧面板。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
     "橙色标识模型演化步骤，紫色框出弱点反馈数据，蓝与绿区分训练数据及可核验奖励。": "Orange tracks the model-evolution steps, purple flags weakness-derived feedback data, and blue and green distinguish training data and verifiable rewards.",
     "只保留图 1 的模型演化列，排除数据演化列及其中第三方标志。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
-    "橙色 × 深粉色 × 深蓝色": "Orange × Purple × Blue"
+    "橙色 × 深粉色 × 深蓝色": "Orange × Purple × Blue",
+    "浅蓝将训练与采样分成两栏；橙色标出重加权，红蓝连线区分由训练模块传入采样器的不同条件。": "Pale blue groups training and sampling into two panels. Orange marks reweighting, while red and blue connectors distinguish conditions passed into the sampler.",
+    "浅蓝色 × 橙色 × 红色": "Pale blue × Orange × Deep blue",
+    "仅保留图 2 的两阶段计算流程和反馈回路；裁去周围留白。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "棕色标出可学习的切片器，深青蓝将后续排序和传输方案生成归为同一路径。": "Brown marks the learnable slicer; deep teal-blue groups the downstream sorting and plan construction steps.",
+    "深橙色 × 深蓝色": "Brown × Deep teal",
+    "仅保留图 1(a) 的切片传输计算流程，排除右侧分布图和结果。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "紫色标记 ViT 层，红线表示画布路径；底部绿色、橙色与灰色区分循环状态、视点编码和寄存 token。": "Purple identifies ViT blocks and red traces the canvas path. Green, orange and gray tokens distinguish recurrent state, viewpoint encoding and registers.",
+    "浅紫色 × 红色 × 绿色": "Lavender × Red × Green",
+    "保留图 2 中部三列读写结构和底部 token，排除上方输出图与下方示例照片。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "橙色强调提示库，淡绿区分文本编码器，灰蓝标识扩散和提示模型，浅桃色标识在模块之间传递的向量。": "Orange highlights the repository; pale green marks the text encoder, blue-gray the diffusion and prompt modules, and peach the vectors passed between them.",
+    "保留图 4 的两条提示合成流程，裁去大面积四周留白。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "绿色虚线围住图预训练输入，黄色关联词表与聚合、分类路径；淡粉把投影和特征偏置与其他分支区分开。": "Green frames the pretraining inputs, yellow links the relation vocabulary to aggregation and classification, and pale pink separates projection and feature bias.",
+    "浅绿色 × 浅橙色 × 浅红色": "Pale green × Cream × Pink",
+    "保留图 3 的关系词表与多个预训练分支。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "深蓝框住输入图与边模型，青色用于潜在因子；浅青公式框与高饱和标题条形成层级。": "Deep blue frames the graph input and edge model; teal marks the latent factor. A pale teal formula box sits beneath the stronger header band.",
+    "蓝色 × 深青色 × 浅青色": "Blue × Teal × Pale teal",
+    "仅保留图 1 前三步的图输入、核构造和边模型，排除右侧谱占用和容量示意。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions.",
+    "暖黄串联状态编码与对齐支路，浅绿标识条件适配器；冷灰蓝留给冻结的预训练权重，记忆列用不同淡色区分。": "Warm yellow links state encoding with alignment, pale green marks conditional adaptation, and cool blue-gray identifies frozen weights. Distinct pastels separate memory columns.",
+    "保留图 2 三个计算模块和输入示意；只从模块与记忆方块采样，不从波形取色。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author diagram, shown in whole or as a disclosed crop. Colour swatches do not show proportions."
   }
 }

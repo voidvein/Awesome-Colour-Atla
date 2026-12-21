@@ -1,19 +1,19 @@
 {
-  "target": 654,
-  "published": 654,
+  "target": 661,
+  "published": 661,
   "domains": 55,
-  "colours": 3332,
-  "updatedAt": "2026-12-20T22:09:33Z",
+  "colours": 3360,
+  "updatedAt": "2026-12-21T22:07:28Z",
   "reviewed": true,
-  "previousPublished": 647,
+  "previousPublished": 654,
   "added": 7,
   "newIds": [
-    "neurips2026-norm-anchors",
-    "neurips2026-robust-reformulation",
-    "neurips2026-b3-pwl",
-    "neurips2026-paraphrase-aware-conformal",
-    "neurips2026-contrastive-twist-head",
-    "neurips2026-engine-v-cycle",
-    "neurips2026-evooptigraph"
+    "neurips2026-latent-posterior-optimization",
+    "neurips2026-min-sliced-transport",
+    "neurips2026-canvit",
+    "neurips2026-diffusion-meta-prompt",
+    "neurips2026-reef",
+    "neurips2026-spectra-latent-graphs",
+    "neurips2026-star-state-adapter"
   ]
 }
