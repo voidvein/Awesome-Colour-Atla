@@ -48,6 +48,13 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      # Artifact metadata can lag behind a successful upload. Keep retry
+      # attempts independently named so deploy-pages never finds duplicates.
+      - name: Allow artifact metadata to propagate
+        run: sleep 20
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
