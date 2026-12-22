@@ -1,6 +1,7 @@
 // Runs the actual browser script with a small DOM adapter; no duplicate filter/sort implementation.
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
+const crypto=require('node:crypto');
 const vm=require('node:vm');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
@@ -15,7 +16,7 @@ const seed=release[0];
 const data=Array.from({length:500},(_,i)=>({...seed,id:`p${i}`,order:i,name:`Model ${i}`,title:`Paper ${i}`,domain:i%2?'领域甲':'领域乙',tags:[i%2?'领域甲':'领域乙',i===499?'rare-tag':'common-tag'],image:`assets/original-${i}.png`,thumbnail:`assets/thumb-${i}.webp`}));
 const flush=()=>new Promise(resolve=>setImmediate(resolve));
 
-async function boot(responses,stored={}){
+async function boot(responses,stored={},fetchOverride=null,appScript=script){
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  const events={},elements={},storage={...stored},exports=[];
  function element(){return {innerHTML:'',textContent:'',hidden:false,disabled:false,value:'',attrs:{},classList:{add(){},remove(){}},setAttribute(k,v){this.attrs[k]=v},addEventListener(k,v){this[k]=v},focus(){},scrollIntoView(){},showModal(){this.open=true},close(){this.open=false}}}
@@ -28,7 +29,7 @@ async function boot(responses,stored={}){
  const context={console,Blob,setTimeout:()=>1,clearTimeout(){},window:{},CSS:{escape:s=>s},navigator:{language:'zh-CN',clipboard:{writeText:async()=>{}}},
   localStorage:{getItem:k=>storage[k]||null,setItem:(k,v)=>{storage[k]=v}},
   URL:{createObjectURL:b=>{exports.push(b);return 'blob:test'},revokeObjectURL(){}},
-  fetch:async url=>{url=url.split('?')[0];if(url==='content-en.json')return {ok:true,json:async()=>english};if(url==='content-zh.json')return {ok:true,json:async()=>chineseContent};const response=responses.shift();if(response instanceof Error)throw response;return {ok:true,json:async()=>response}},
+  fetch:async url=>{if(fetchOverride)return fetchOverride(url);url=url.split('?')[0];if(url==='content-en.json')return {ok:true,json:async()=>english};if(url==='content-zh.json')return {ok:true,json:async()=>chineseContent};const response=responses.shift();if(response instanceof Error)throw response;return {ok:true,json:async()=>response}},
   document:{documentElement:{lang:'en'},activeElement:{tagName:'BODY'},body:{append(){}},createElement:()=>({...element(),click(){},select(){},remove(){}}),addEventListener:(k,v)=>{events[k]=v},querySelectorAll:selector=>{
    const attr=selector.match(/^\[data-(i18n(?:-[a-z]+)?)\]$/);if(!attr)return [];
    const key=attr[1].replace(/-([a-z])/g,(_,c)=>c.toUpperCase());return localized.filter(node=>node.dataset[key]);
@@ -39,7 +40,7 @@ async function boot(responses,stored={}){
    assert(s in elements,`Unmatched UI selector: ${s}`);return elements[s];
   }}
  };
- vm.createContext(context);vm.runInContext(i18nScript,context);vm.runInContext(script,context);await flush();
+ vm.createContext(context);vm.runInContext(i18nScript,context);vm.runInContext(appScript,context);await flush();
  return {elements,storage,exports,context,click:dataset=>events.click({target:{closest:()=>({dataset})}}),search:value=>elements['#search'].input({target:{value}}),language:value=>elements['#language-select'].change({target:{value}})};
 }
 const cardCount=x=>(x.elements['#cards'].innerHTML.match(/<article class="card">/g)||[]).length;
@@ -81,6 +82,46 @@ const visibleCopy=markup=>markup.replace(/<[^>]*>/g,' ')+[...markup.matchAll(/(?
   assert(Number.isSafeInteger(manifest.target)&&manifest.target>0&&manifest.reviewed===true);
   assert.equal(manifest.published,manifest.target);
   assert.equal(release.length,manifest.target,'The real released collection must match the manifest target');
+  const digest=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+  const names=['palettes.json','content-en.json','content-zh.json'];
+  const dataVersion=digest(names.map(name=>digest(fs.readFileSync(path.join(root,'dist',name)))).join('')).slice(0,16);
+  assert(html.includes('app.js?v='+digest(fs.readFileSync(path.join(root,'dist/app.js'))).slice(0,16)+'"'),'Stale HTML script version');
+  const expectedUrls=names.map(name=>name+'?v='+dataVersion);
+  assert.deepEqual([...script.matchAll(/fetch\('([^']+\.json\?v=[^']+)'\)/g)].map(m=>m[1]),expectedUrls,'Stale app JSON versions');
+  if(manifest.newIds?.length){
+   const previous=release.filter(p=>!manifest.newIds.includes(p.id));
+   const oldEnglish={...english,strings:{...english.strings}};
+   const newRows=release.filter(p=>manifest.newIds.includes(p.id));
+   for(const p of newRows)delete oldEnglish.strings[p.analysis];
+   const oldUrls=names.map(name=>name+'?v=previous-fixture');
+   const staleScript=script.replaceAll('?v='+dataVersion,'?v=previous-fixture');
+   const cache=new Map([...oldUrls.map((url,i)=>[url,[previous,oldEnglish,chineseContent][i]]),...expectedUrls.map((url,i)=>[url,[release,english,chineseContent][i]])]);
+   const fetchFromCache=async url=>{assert(cache.has(url),'Unexpected visitor URL '+url);return {ok:true,json:async()=>cache.get(url)}};
+   const stale=await boot([],{},fetchFromCache,staleScript);
+   assert.equal(stale.elements['#paper-count'].textContent,previous.length.toLocaleString());
+   stale.search(newRows[0].title);assert(!stale.elements['#cards'].innerHTML.includes('data-detail="'+newRows[0].id+'"'));
+   // A correct count alone is insufficient: an old language bundle must also be rejected by versioning.
+   const mixed=await boot([],{},async url=>url===expectedUrls[1]?{ok:true,json:async()=>oldEnglish}:fetchFromCache(url));
+   assert.equal(mixed.elements['#paper-count'].textContent,release.length.toLocaleString());
+   const target=newRows.find(p=>english.strings[p.analysis]&&english.strings[p.analysis]!==p.analysis);
+   assert(target,'Expected a new translated analysis');assert.equal(vm.runInContext('englishText',mixed.context)[target.analysis],undefined);
+   const visited=[];
+   const fresh=await boot([],{},async url=>{visited.push(url);return fetchFromCache(url)});
+   assert.deepEqual(visited,expectedUrls);
+   assert.equal(fresh.elements['#paper-count'].textContent,release.length.toLocaleString());
+   for(const p of newRows){
+    fresh.search(p.title);assert(fresh.elements['#cards'].innerHTML.includes('data-detail="'+p.id+'"'));
+    fresh.click({detail:p.id});
+    const translated=english.strings[p.analysis]||p.analysis;
+    const quote=value=>vm.runInContext('esc('+JSON.stringify(value)+')',fresh.context);
+    assert(fresh.elements['#detail-body'].innerHTML.includes(quote(translated)),'Missing current English analysis '+p.id);
+    fresh.language('zh-CN');
+    assert(fresh.elements['#detail-body'].innerHTML.includes(quote(chineseContent.strings[p.analysis]||p.analysis)),'Missing current Chinese analysis '+p.id);
+    fresh.language('en');fresh.elements['#close-detail'].onclick();
+   }
+   console.log('PASS: exact visitor URLs, warmed previous-generation cache, mixed dictionary control, and current bilingual batch.');
+  }
+
  }
  if(release.length){
   const real=await boot([release]);assert.equal(cardCount(real),Math.min(24,release.length));assert.equal(real.elements['#paper-count'].textContent,release.length.toLocaleString());
