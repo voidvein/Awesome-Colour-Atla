@@ -1,19 +1,19 @@
 {
-  "target": 668,
-  "published": 668,
+  "target": 675,
+  "published": 675,
   "domains": 55,
-  "colours": 3402,
-  "updatedAt": "2026-12-22T22:03:54Z",
+  "colours": 3430,
+  "updatedAt": "2026-12-23T22:01:32Z",
   "reviewed": true,
-  "previousPublished": 661,
+  "previousPublished": 668,
   "added": 7,
   "newIds": [
-    "neurips2026-textpro-slm",
-    "neurips2026-selfboottok",
-    "neurips2026-npusper",
-    "neurips2026-permuquant",
-    "neurips2026-polestar",
-    "neurips2026-hybrid-lora",
-    "neurips2026-sub-expert-peft"
+    "neurips2026-repercent",
+    "neurips2026-sieve",
+    "neurips2026-dit-long-skip",
+    "neurips2026-hril",
+    "neurips2026-interleaved-head-attention",
+    "neurips2026-seed-self-speculative",
+    "neurips2026-patchkv"
   ]
 }

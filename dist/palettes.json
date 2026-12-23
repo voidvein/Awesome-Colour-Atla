@@ -23660,5 +23660,222 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "保留图 2 的路由、通道分组与阈值选择示意；只取机制色块，不从文字取色。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-repercent",
+    "order": 668,
+    "name": "RePercENT",
+    "title": "RePercENT: Scaling Disentangled Representation Learning Beyond Two Modalities",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "浅蓝色 × 浅红色 × 浅绿色",
+    "colors": [
+      "#D4E1F5",
+      "#F8CECC",
+      "#E9F0EB",
+      "#8CB973"
+    ],
+    "analysis": "浅蓝色的两级注意力与潜在 Transformer 形成统一的模块层级，淡绿背景框标记分组语义处理，粉红色特征条突出各模态的输入表示。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-repercent.webp",
+    "thumbnail": "assets/batch500/neurips2026-repercent-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.05109v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/repercent_scaling_disentangled_representation_learning_beyond_two_modalities/",
+    "provenance": "Rizou, Vasiliki; Frossard, Pascal; Thanou, Dorina · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.05109v2/figures/model_overview.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 3 右侧解耦模块，移除左侧模态示例与编码器图像。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-sieve",
+    "order": 669,
+    "name": "SIEVE",
+    "title": "SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "红色 × 浅蓝色 × 浅红色",
+    "colors": [
+      "#FA7B79",
+      "#9EBDF0",
+      "#F5D4D3",
+      "#E1EAF9"
+    ],
+    "analysis": "红色向量通路与蓝色标量通路形成上下对应结构；浅红、浅蓝区域背景延续同色关系，使被丢弃的向量路径和保留的标量嵌入清晰分离。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-sieve.webp",
+    "thumbnail": "assets/batch500/neurips2026-sieve-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.21087v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/sieve_overcoming_topological_obstruction_in_equivariant_self-supervised_learning/",
+    "provenance": "Lee, Jongann; Park, Sun Woo; Choi, Yun Young · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.21087v1/sieve-main-diagramv2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留图 2 的等变编码器、标量嵌入和等变解码器模块；排除输入、输出及底部点云结果。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-dit-long-skip",
+    "order": 670,
+    "name": "DiT with Long Skip Connections",
+    "title": "Why DiT Models Underperform as Representation Learners without Long Skip Connections",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅灰色",
+    "colors": [
+      "#E0EAF4",
+      "#FBE5D7",
+      "#EDEDED"
+    ],
+    "analysis": "浅蓝卷积层与浅桃色嵌入 ViT 层形成两种模块类别；中性的浅灰填色区分注意力及 FFN 子模块，黑色虚线与实线把不同架构的长跳连表达清楚。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-dit-long-skip.webp",
+    "thumbnail": "assets/batch500/neurips2026-dit-long-skip-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.13344v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/why_dit_models_underperform_as_representation_learners_without_long_skip_connect/",
+    "provenance": "Meng, Benyuan; Zhang, Yiliang; Wu, Jin-Wen; Xu, Qianqian; Huang, Qingming; Huang, Longtao · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.13344v2/iclr2026/figures/lsc-dit-structure.jpg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2 是三种架构的对照示意，完整保留，无示例图像或性能结果。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-hril",
+    "order": 671,
+    "name": "HRIL",
+    "title": "HRIL: Learning Multimodal Synergy via Higher-Order Tensor Modeling",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "浅蓝色 × 橙色 × 黄色",
+    "colors": [
+      "#ABBFE4",
+      "#EC7D31",
+      "#FFCB2F",
+      "#C4B3FC",
+      "#D9D9D9"
+    ],
+    "analysis": "蓝、橙与金黄 token 分别表示不同模态，浅紫表示融合表征；中性灰 Transformer 融合块连接输入，并在下方张量分解支路保留模态配色。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-hril.webp",
+    "thumbnail": "assets/batch500/neurips2026-hril-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.12393v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/hril_learning_multimodal_synergy_via_higher_order_tensor_modeling/",
+    "provenance": "Dai, Qun; Wen, Liangjian; Duan, Jiang; Dai, Yong; Wang, Dongkai; Wang, Maolin; Wang, Mingjie; Liu, Jianzhuang; Yan, He; Kang, Zhao · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.12393v2/flow_chart.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留图 2 上方融合、对齐及张量分解过程，裁除下方能量集中示意与色条。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-interleaved-head-attention",
+    "order": 672,
+    "name": "Interleaved Head Attention",
+    "title": "Interleaved Head Attention",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅红色 × 浅蓝色 × 橙色",
+    "colors": [
+      "#EECDCD",
+      "#AAC1F0",
+      "#ECB576",
+      "#A9C3C8",
+      "#CCCCCC"
+    ],
+    "analysis": "浅粉、浅蓝和暖橙标记各组伪 token，交织后仍保持颜色映射；沉稳蓝绿色承载滑动窗口与因果掩码，灰色原始输入提供中性起点。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-interleaved-head-attention.webp",
+    "thumbnail": "assets/batch500/neurips2026-interleaved-head-attention-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.21371v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/interleaved_head_attention/",
+    "provenance": "Duvvuri, Sai Surya; Ekbote, Chanakya; Bansal, Rachit; Tiwari, Rishabh; Khatri, Devvrit; Brandfonbrener, David; Liang, Paul; Dhillon, Inderjit; Zaheer, Manzil · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.21371v1/figures/IHA.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原图为计算架构，保留完整的伪 token 生成、交织与滑动窗口。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-seed-self-speculative",
+    "order": 673,
+    "name": "SEED",
+    "title": "SEED: Self-Speculative Decoding via Implicit Encoder-Decoder",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅绿色 × 浅红色 × 浅蓝色",
+    "colors": [
+      "#EEF6EE",
+      "#F8CECC",
+      "#DAE8FC",
+      "#FFF2CC"
+    ],
+    "analysis": "淡绿底色统一 SEED 分支，浅粉突出实际参与草稿生成的两层，浅蓝缓存与查询方块和淡黄 token 划分信息类型，未使用层以白色描边表示。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-seed-self-speculative.webp",
+    "thumbnail": "assets/batch500/neurips2026-seed-self-speculative-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.36590v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/seed_self-speculative_decoding_via_implicit_encoder-decoder/",
+    "provenance": "Lin, Hankun; Pynadath, Patrick; Zhang, Ruqi · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.36590v1/figures/DualDecoding.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留图 1 中央 SEED 草稿架构；裁去相邻早退/MTP 对比及底部吞吐数值。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-patchkv",
+    "order": 674,
+    "name": "PatchKV",
+    "title": "PatchKV: Weight-Space Compensation of KV Cache",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "绿色 × 浅蓝色 × 浅紫色",
+    "colors": [
+      "#5B9E6A",
+      "#E9F6FF",
+      "#F5EFF7"
+    ],
+    "analysis": "绿色网格统一原始和压缩缓存的表示，浅蓝 MLP 与浅紫注意力模块区分参数补偿的作用位置；保留简洁的灰色连接与白色背景。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-patchkv.webp",
+    "thumbnail": "assets/batch500/neurips2026-patchkv-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.39329v4",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/patchkv_weight_space_compensation_of_kv_cache/",
+    "provenance": "Lee, Chanryeol; Lee, Chanhyuk; Choi, Yeonwoo; Kim, Donggyun; Hong, Seunghoon · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.39329v4/fig1_main.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1 对照标准缓存压缩和参数补偿计算，保留完整机制；分布示意不参与色样提取。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

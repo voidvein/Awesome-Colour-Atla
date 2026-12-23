@@ -1,0 +1,2158 @@
+etection_through_state_/",
+    "sourceTitle": "STAR: Boosting Time Series Foundation Models for Anomaly Detection through State-aware Adapter",
+    "publishedImage": "assets/batch500/neurips2026-star-state-adapter.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-star-state-adapter-thumb.webp",
+    "publishedImageSHA256": "685319b4339071d06947efcffa221875250df17f60238e921cf1ae1d4308e19c",
+    "publishedThumbnailSHA256": "50f97997c98da63b5e67490c3a4ce2f3049efd616fb270e86ee20f41354bdbbc"
+  },
+  {
+    "id": "neurips2026-textpro-slm",
+    "extraction": {
+      "id": "neurips2026-textpro-slm",
+      "figure": "Figure 2",
+      "source_url": "https://arxiv.org/html/2605.05927v3/methodology_two_sequences.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM",
+      "paper": "https://arxiv.org/html/2605.05927v3",
+      "imageSHA256": "be251aff49a52f1e93f99461a2d3b1157110f375242f8acdd414519629fac28a",
+      "originalSourceSHA256": "856292ed220a5b4b6e254b72ab4d0bc271c186cd26d48529f27eb4b25e4c504b",
+      "sourceRasterSHA256": "856292ed220a5b4b6e254b72ab4d0bc271c186cd26d48529f27eb4b25e4c504b",
+      "sourceRasterDimensions": [
+        1814,
+        603
+      ],
+      "crop": [
+        1132,
+        0,
+        1814,
+        482
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2605.05927v3#S2.F2",
+      "colors": [
+        "#D76DCC",
+        "#0E9ED4",
+        "#FAE2D5",
+        "#D9F1D0",
+        "#9F2B92"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#D76DCC",
+          "rgb": [
+            215,
+            109,
+            204
+          ],
+          "sampleXY": [
+            157,
+            38
+          ],
+          "sourceSampleXY": [
+            1289,
+            38
+          ],
+          "exactSamples": 2491
+        },
+        {
+          "hex": "#0E9ED4",
+          "rgb": [
+            14,
+            158,
+            212
+          ],
+          "sampleXY": [
+            192,
+            42
+          ],
+          "sourceSampleXY": [
+            1324,
+            42
+          ],
+          "exactSamples": 20388
+        },
+        {
+          "hex": "#FAE2D5",
+          "rgb": [
+            250,
+            226,
+            213
+          ],
+          "sampleXY": [
+            154,
+            177
+          ],
+          "sourceSampleXY": [
+            1286,
+            177
+          ],
+          "exactSamples": 6888
+        },
+        {
+          "hex": "#D9F1D0",
+          "rgb": [
+            217,
+            241,
+            208
+          ],
+          "sampleXY": [
+            128,
+            256
+          ],
+          "sourceSampleXY": [
+            1260,
+            256
+          ],
+          "exactSamples": 6576
+        },
+        {
+          "hex": "#9F2B92",
+          "rgb": [
+            159,
+            43,
+            146
+          ],
+          "sampleXY": [
+            154,
+            343
+          ],
+          "sourceSampleXY": [
+            1286,
+            343
+          ],
+          "exactSamples": 2477
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2605.05927v3",
+      "attribution": "Cui, Wenqian; Li, Xiao-Hui; Tan, Daxin; Zheng, Qiyong; King, Irwin",
+      "modifications": "ä»…ä¿ç•™å›¾ 2(b) çš„ token æ’åˆ—ä¸æ–‡æœ¬æ¨¡å‹æ¨¡å—ï¼Œè£å»å·¦ä¾§æ¶æ„å’Œä¸‹æ–¹è¾“å…¥æ³¢å½¢ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-textpro-slm",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä»…ä¿ç•™å›¾ 2(b) çš„ token æ’åˆ—ä¸æ–‡æœ¬æ¨¡å‹æ¨¡å—ï¼Œè£å»å·¦ä¾§æ¶æ„å’Œä¸‹æ–¹è¾“å…¥æ³¢å½¢ã€‚",
+      "reviewedImageSHA256": "be251aff49a52f1e93f99461a2d3b1157110f375242f8acdd414519629fac28a",
+      "reviewedPalette": [
+        "#D76DCC",
+        "#0E9ED4",
+        "#FAE2D5",
+        "#D9F1D0",
+        "#9F2B92"
+      ],
+      "paletteObservation": "ç´«çº¢ä¸é’è“åŒºåˆ†éŸµå¾‹åŠæ–‡æœ¬ tokenï¼Œæµ…æ¡ƒè‰²æŠ•å½±ä¸æµ…ç»¿æ± åŒ–æ¨¡å—å¼•å¯¼ä¸¤ç§åºåˆ—çš„èåˆã€‚",
+      "reviewedAt": "2026-12-22T22:03:12.747862+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/audio_speech/minimizing_modality_gap_from_the_input_side_your_speech_llm_can_be_a_prosody-awa/",
+    "sourceTitle": "Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM",
+    "publishedImage": "assets/batch500/neurips2026-textpro-slm.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-textpro-slm-thumb.webp",
+    "publishedImageSHA256": "a6374c79e43cd1b660bbdc080969e80d3c5da05dcf347261e59d30e08265f7a4",
+    "publishedThumbnailSHA256": "bf946478d68d7ca0fe9333881c2d2755fb454543e7459d18c951357acde411c4"
+  },
+  {
+    "id": "neurips2026-selfboottok",
+    "extraction": {
+      "id": "neurips2026-selfboottok",
+      "figure": "Figure 3",
+      "source_url": "https://arxiv.org/html/2606.05552v2/pipelinenew2.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "Balancing Image Compression and Generation with Bootstrapped Tokenization",
+      "paper": "https://arxiv.org/html/2606.05552v2",
+      "imageSHA256": "b12b0e388c91e15f9e018e6554b0c8f2aae168528acebb11527238cc18c465db",
+      "originalSourceSHA256": "f9bb1550adedc9253a6b4c30e5e143c0dd41a8e10a864800c5a0b8301fa39b16",
+      "sourceRasterSHA256": "f9bb1550adedc9253a6b4c30e5e143c0dd41a8e10a864800c5a0b8301fa39b16",
+      "sourceRasterDimensions": [
+        1591,
+        767
+      ],
+      "crop": [
+        450,
+        0,
+        1210,
+        767
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2606.05552v2#S3.F3",
+      "colors": [
+        "#FFFB52",
+        "#FFFC8B",
+        "#96F887",
+        "#71F649",
+        "#EAB4F4",
+        "#C5C5FF"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#FFFB52",
+          "rgb": [
+            255,
+            251,
+            82
+          ],
+          "sampleXY": [
+            323,
+            52
+          ],
+          "sourceSampleXY": [
+            773,
+            52
+          ],
+          "exactSamples": 1406
+        },
+        {
+          "hex": "#FFFC8B",
+          "rgb": [
+            255,
+            252,
+            139
+          ],
+          "sampleXY": [
+            341,
+            119
+          ],
+          "sourceSampleXY": [
+            791,
+            119
+          ],
+          "exactSamples": 2896
+        },
+        {
+          "hex": "#96F887",
+          "rgb": [
+            150,
+            248,
+            135
+          ],
+          "sampleXY": [
+            191,
+            273
+          ],
+          "sourceSampleXY": [
+            641,
+            273
+          ],
+          "exactSamples": 5541
+        },
+        {
+          "hex": "#71F649",
+          "rgb": [
+            113,
+            246,
+            73
+          ],
+          "sampleXY": [
+            345,
+            358
+          ],
+          "sourceSampleXY": [
+            795,
+            358
+          ],
+          "exactSamples": 1422
+        },
+        {
+          "hex": "#EAB4F4",
+          "rgb": [
+            234,
+            180,
+            244
+          ],
+          "sampleXY": [
+            378,
+            535
+          ],
+          "sourceSampleXY": [
+            828,
+            535
+          ],
+          "exactSamples": 1422
+        },
+        {
+          "hex": "#C5C5FF",
+          "rgb": [
+            197,
+            197,
+            255
+          ],
+          "sampleXY": [
+            581,
+            573
+          ],
+          "sourceSampleXY": [
+            1031,
+            573
+          ],
+          "exactSamples": 19399
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2606.05552v2",
+      "attribution": "Chi, Haozhe; Li, Jinghan; Jiang, Hao; Sheng, Wu; Ma, Yi; Wang, Jing; Mu, Yadong",
+      "modifications": "ä»…ä¿ç•™å›¾ 3 çš„ä¸‰ä¸ªç æœ¬ä¸å±€éƒ¨å¯¹é½åˆ†æ”¯ï¼Œå»æ‰ä¸¤ä¾§åŸå§‹åŠé‡å»ºç…§ç‰‡ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-selfboottok",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä»…ä¿ç•™å›¾ 3 çš„ä¸‰ä¸ªç æœ¬ä¸å±€éƒ¨å¯¹é½åˆ†æ”¯ï¼Œå»æ‰ä¸¤ä¾§åŸå§‹åŠé‡å»ºç…§ç‰‡ã€‚",
+      "reviewedImageSHA256": "b12b0e388c91e15f9e018e6554b0c8f2aae168528acebb11527238cc18c465db",
+      "reviewedPalette": [
+        "#FFFB52",
+        "#FFFC8B",
+        "#96F887",
+        "#71F649",
+        "#EAB4F4",
+        "#C5C5FF"
+      ],
+      "paletteObservation": "é»„è‰²ã€ç»¿è‰²å’Œç´«è‰²åˆ†åˆ«æ ‡è¯†å…¨å±€ã€å±€éƒ¨ä¸€ç»´åŠå±€éƒ¨äºŒç»´ç¼–ç ï¼›é‡åŒ–å™¨å†…éƒ¨ç”¨åŒè‰²æ·±æµ…åŒºåˆ†å¤šä¸ªç æœ¬ tokenã€‚",
+      "reviewedAt": "2026-12-22T22:03:13.133420+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/balancing_image_compression_and_generation_with_bootstrapped_tokenization/",
+    "sourceTitle": "Balancing Image Compression and Generation with Bootstrapped Tokenization",
+    "publishedImage": "assets/batch500/neurips2026-selfboottok.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-selfboottok-thumb.webp",
+    "publishedImageSHA256": "03cfd1940d7fa175dc0146ce58a8f66f894e22746df4a8b7eaeb8a0264919aba",
+    "publishedThumbnailSHA256": "91f856004c42bc23c036c7186b6c3d00342889589f5c9c4a44d2cffbf772ead3"
+  },
+  {
+    "id": "neurips2026-npusper",
+    "extraction": {
+      "id": "neurips2026-npusper",
+      "figure": "Figure 4",
+      "source_url": "https://arxiv.org/html/2607.01108v2/overview.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs",
+      "paper": "https://arxiv.org/html/2607.01108v2",
+      "imageSHA256": "64168922e872422747827eab8651bbea52b16356c1e709defac2e0000a023e1d",
+      "originalSourceSHA256": "e1fe527e68d28e4eb4ec24b2ef776f923ee69363f208daad92a92eb291dacfdb",
+      "sourceRasterSHA256": "e1fe527e68d28e4eb4ec24b2ef776f923ee69363f208daad92a92eb291dacfdb",
+      "sourceRasterDimensions": [
+        1517,
+        403
+      ],
+      "crop": [
+        0,
+        0,
+        1517,
+        403
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2607.01108v2#S4.F4",
+      "colors": [
+        "#BDBDBE",
+        "#4EA72D",
+        "#DCEAF7",
+        "#006FC0",
+        "#B4E4A1",
+        "#FFDF80"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#BDBDBE",
+          "rgb": [
+            189,
+            189,
+            190
+          ],
+          "sampleXY": [
+            62,
+            48
+          ],
+          "sourceSampleXY": [
+            62,
+            48
+          ],
+          "exactSamples": 63063
+        },
+        {
+          "hex": "#4EA72D",
+          "rgb": [
+            78,
+            167,
+            45
+          ],
+          "sampleXY": [
+            165,
+            66
+          ],
+          "sourceSampleXY": [
+            165,
+            66
+          ],
+          "exactSamples": 22273
+        },
+        {
+          "hex": "#DCEAF7",
+          "rgb": [
+            220,
+            234,
+            247
+          ],
+          "sampleXY": [
+            662,
+            62
+          ],
+          "sourceSampleXY": [
+            662,
+            62
+          ],
+          "exactSamples": 128227
+        },
+        {
+          "hex": "#006FC0",
+          "rgb": [
+            0,
+            111,
+            192
+          ],
+          "sampleXY": [
+            938,
+            207
+          ],
+          "sourceSampleXY": [
+            938,
+            207
+          ],
+          "exactSamples": 8430
+        },
+        {
+          "hex": "#B4E4A1",
+          "rgb": [
+            180,
+            228,
+            161
+          ],
+          "sampleXY": [
+            1200,
+            36
+          ],
+          "sourceSampleXY": [
+            1200,
+            36
+          ],
+          "exactSamples": 33694
+        },
+        {
+          "hex": "#FFDF80",
+          "rgb": [
+            255,
+            223,
+            128
+          ],
+          "sampleXY": [
+            108,
+            304
+          ],
+          "sourceSampleXY": [
+            108,
+            304
+          ],
+          "exactSamples": 32762
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2607.01108v2",
+      "attribution": "Lee, Hojeong; Lee, Sihyeon; Woo, Sungwon; Yan, Chengpo; Banerjee, Suman; Kim, Seyeon",
+      "modifications": "ä¿ç•™å›¾ 4 çš„å®Œæ•´è®¡ç®—ç®¡çº¿ï¼›å°å‹è¾“å…¥å£°è°±ä»…ä¾›æµç¨‹è§£é‡Šï¼Œä¸ä»å£°è°±é‡‡è‰²ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-npusper",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 4 çš„å®Œæ•´è®¡ç®—ç®¡çº¿ï¼›å°å‹è¾“å…¥å£°è°±ä»…ä¾›æµç¨‹è§£é‡Šï¼Œä¸ä»å£°è°±é‡‡è‰²ã€‚",
+      "reviewedImageSHA256": "64168922e872422747827eab8651bbea52b16356c1e709defac2e0000a023e1d",
+      "reviewedPalette": [
+        "#BDBDBE",
+        "#4EA72D",
+        "#DCEAF7",
+        "#006FC0",
+        "#B4E4A1",
+        "#FFDF80"
+      ],
+      "paletteObservation": "ç°è‰²è¡¨ç¤ºéŸ³é¢‘ç¼“å­˜ï¼Œè“è‰²ç”¨äº NPU ç¼–è§£ç ä¸åˆ†å— tokenï¼Œæµ…ç»¿è‰²åˆ’å‡ºå¹»è§‰æ£€æµ‹åŒºï¼Œæš–é»„çªå‡ºç”Ÿæˆæ–‡æœ¬çš„ç´¯ç§¯ã€‚",
+      "reviewedAt": "2026-12-22T22:03:12.953693+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/npusper_eliminating_redundant_computation_for_real_time_whisper_on_mobile_np/",
+    "sourceTitle": "NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs",
+    "publishedImage": "assets/batch500/neurips2026-npusper.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-npusper-thumb.webp",
+    "publishedImageSHA256": "aa52854c307d14b47b3449e22fbcec0ffc9c01c82aea876eda28f542390b6bfe",
+    "publishedThumbnailSHA256": "3d40e33c76dc0c4ca2135cd4c3bac156fad152b94a955897ef20bcf7fedb83d3"
+  },
+  {
+    "id": "neurips2026-permuquant",
+    "extraction": {
+      "id": "neurips2026-permuquant",
+      "figure": "Figure 4",
+      "source_url": "https://arxiv.org/html/2605.09503v2/permuquant_pipeline.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "PermuQuant: Lowering Per-Group Quantization Error by Reordering Channels for Diffusion Models",
+      "paper": "https://arxiv.org/html/2605.09503v2",
+      "imageSHA256": "4588e6838ef6156d318da31199db0394653bdbe43536c82fe4abf8d464e3a7ba",
+      "originalSourceSHA256": "27206413aaaa15fc7f00883d23846ddbd16f8073aadf4eda51ea0a076179cfa9",
+      "sourceRasterSHA256": "27206413aaaa15fc7f00883d23846ddbd16f8073aadf4eda51ea0a076179cfa9",
+      "sourceRasterDimensions": [
+        1557,
+        685
+      ],
+      "crop": [
+        0,
+        0,
+        1557,
+        685
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2605.09503v2#S3.F4",
+      "colors": [
+        "#96C5E4",
+        "#915891",
+        "#B6E7D0",
+        "#F1E7F1",
+        "#EDF8F6",
+        "#F9EFF1"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#96C5E4",
+          "rgb": [
+            150,
+            197,
+            228
+          ],
+          "sampleXY": [
+            47,
+            159
+          ],
+          "sourceSampleXY": [
+            47,
+            159
+          ],
+          "exactSamples": 11947
+        },
+        {
+          "hex": "#915891",
+          "rgb": [
+            145,
+            88,
+            145
+          ],
+          "sampleXY": [
+            501,
+            225
+          ],
+          "sourceSampleXY": [
+            501,
+            225
+          ],
+          "exactSamples": 2234
+        },
+        {
+          "hex": "#B6E7D0",
+          "rgb": [
+            182,
+            231,
+            208
+          ],
+          "sampleXY": [
+            647,
+            239
+          ],
+          "sourceSampleXY": [
+            647,
+            239
+          ],
+          "exactSamples": 3075
+        },
+        {
+          "hex": "#F1E7F1",
+          "rgb": [
+            241,
+            231,
+            241
+          ],
+          "sampleXY": [
+            425,
+            42
+          ],
+          "sourceSampleXY": [
+            425,
+            42
+          ],
+          "exactSamples": 18929
+        },
+        {
+          "hex": "#EDF8F6",
+          "rgb": [
+            237,
+            248,
+            246
+          ],
+          "sampleXY": [
+            807,
+            34
+          ],
+          "sourceSampleXY": [
+            807,
+            34
+          ],
+          "exactSamples": 22982
+        },
+        {
+          "hex": "#F9EFF1",
+          "rgb": [
+            249,
+            239,
+            241
+          ],
+          "sampleXY": [
+            1203,
+            35
+          ],
+          "sourceSampleXY": [
+            1203,
+            35
+          ],
+          "exactSamples": 42299
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2605.09503v2",
+      "attribution": "Cheng, Yongsen; Liu, Kai; Tao, Kaiwen; Li, Junxian; Wang, Zhixin; Chen, Zhikai; Pei, Renjing; Zhang, Yulun",
+      "modifications": "ä¿ç•™å›¾ 4 çš„é€šé“é‡æ’ç¤ºæ„åŠä¸‰é˜¶æ®µè®¡ç®—æœºåˆ¶ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-permuquant",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 4 çš„é€šé“é‡æ’ç¤ºæ„åŠä¸‰é˜¶æ®µè®¡ç®—æœºåˆ¶ã€‚",
+      "reviewedImageSHA256": "4588e6838ef6156d318da31199db0394653bdbe43536c82fe4abf8d464e3a7ba",
+      "reviewedPalette": [
+        "#96C5E4",
+        "#915891",
+        "#B6E7D0",
+        "#F1E7F1",
+        "#EDF8F6",
+        "#F9EFF1"
+      ],
+      "paletteObservation": "æµ…è“ç”¨äºé€šé“ç¤ºæ„ï¼Œç´«è‰²å’Œé’ç»¿åˆ†åˆ«ç¼–ç æ¿€æ´»ä¸æƒé‡ç»Ÿè®¡ï¼›ä¸‰æ­¥æµç¨‹ä»¥æ·¡ç´«ã€æ·¡é’å’Œæ·¡ç²‰åˆ†åŒºã€‚",
+      "reviewedAt": "2026-12-22T22:03:12.953601+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/permuquant_lowering_per-group_quantization_error_by_reordering_channels_for_diff/",
+    "sourceTitle": "PermuQuant: Lowering Per-Group Quantization Error by Reordering Channels for Diffusion Models",
+    "publishedImage": "assets/batch500/neurips2026-permuquant.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-permuquant-thumb.webp",
+    "publishedImageSHA256": "cf75dc9aca1b77ea39b61ada502c6fb434ed1fc812960db262dfc9f348820d11",
+    "publishedThumbnailSHA256": "8b3278859de7c19fb517312db0e75ba3f42fafb968e8dbe65d77ee5412add9af"
+  },
+  {
+    "id": "neurips2026-polestar",
+    "extraction": {
+      "id": "neurips2026-polestar",
+      "figure": "Figure 5",
+      "source_url": "https://arxiv.org/html/2607.14107v1/methodology_final.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "Polestar: Drift-Aware Cache Calibration and Token Commitment for Efficient Inference of Diffusion LLMs",
+      "paper": "https://arxiv.org/html/2607.14107v1",
+      "imageSHA256": "65fa7918c34d06147aa26d5d3f34a93ae6ed7444caedae83542023b876e4d170",
+      "originalSourceSHA256": "469f16aa40ca2f641c6d67a9db5c6deb3bda9c6de0141f789587eac45681817c",
+      "sourceRasterSHA256": "469f16aa40ca2f641c6d67a9db5c6deb3bda9c6de0141f789587eac45681817c",
+      "sourceRasterDimensions": [
+        1144,
+        526
+      ],
+      "crop": [
+        0,
+        0,
+        1144,
+        526
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2607.14107v1#S3.F5",
+      "colors": [
+        "#D9E7FB",
+        "#FF8000",
+        "#60A817",
+        "#DAECB8",
+        "#FFF1CC",
+        "#F5F5F5"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#D9E7FB",
+          "rgb": [
+            217,
+            231,
+            251
+          ],
+          "sampleXY": [
+            452,
+            78
+          ],
+          "sourceSampleXY": [
+            452,
+            78
+          ],
+          "exactSamples": 6105
+        },
+        {
+          "hex": "#FF8000",
+          "rgb": [
+            255,
+            128,
+            0
+          ],
+          "sampleXY": [
+            712,
+            78
+          ],
+          "sourceSampleXY": [
+            712,
+            78
+          ],
+          "exactSamples": 4475
+        },
+        {
+          "hex": "#60A817",
+          "rgb": [
+            96,
+            168,
+            23
+          ],
+          "sampleXY": [
+            437,
+            130
+          ],
+          "sourceSampleXY": [
+            437,
+            130
+          ],
+          "exactSamples": 549
+        },
+        {
+          "hex": "#DAECB8",
+          "rgb": [
+            218,
+            236,
+            184
+          ],
+          "sampleXY": [
+            572,
+            175
+          ],
+          "sourceSampleXY": [
+            572,
+            175
+          ],
+          "exactSamples": 9444
+        },
+        {
+          "hex": "#FFF1CC",
+          "rgb": [
+            255,
+            241,
+            204
+          ],
+          "sampleXY": [
+            499,
+            210
+          ],
+          "sourceSampleXY": [
+            499,
+            210
+          ],
+          "exactSamples": 3347
+        },
+        {
+          "hex": "#F5F5F5",
+          "rgb": [
+            245,
+            245,
+            245
+          ],
+          "sampleXY": [
+            569,
+            78
+          ],
+          "sourceSampleXY": [
+            569,
+            78
+          ],
+          "exactSamples": 67198
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2607.14107v1",
+      "attribution": "Lee, Mingyu; Ramachandran, Akshat; Kundu, Souvik; Krishna, Tushar",
+      "modifications": "ä¿ç•™å›¾ 5 ä¸­ç¼“å­˜æ›´æ–°ä¸ token æäº¤ä¸¤ä¸ªè®¡ç®—æ¨¡å—ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-polestar",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 5 ä¸­ç¼“å­˜æ›´æ–°ä¸ token æäº¤ä¸¤ä¸ªè®¡ç®—æ¨¡å—ã€‚",
+      "reviewedImageSHA256": "65fa7918c34d06147aa26d5d3f34a93ae6ed7444caedae83542023b876e4d170",
+      "reviewedPalette": [
+        "#D9E7FB",
+        "#FF8000",
+        "#60A817",
+        "#DAECB8",
+        "#FFF1CC",
+        "#F5F5F5"
+      ],
+      "paletteObservation": "æµ…è“ã€æ©™è‰²ä¸ç°è‰²åŒºåˆ†ç¼“å­˜å‰ç¼€ã€åç¼€å’Œå½“å‰å—ï¼›ç»¿è‰²ç‚¹åŠæµ…ç»¿æ¡†æç¤ºæ¼‚ç§»æ£€æŸ¥ï¼Œæ·¡é»„æ ‡å‡º KV æ¡ä»¶ã€‚",
+      "reviewedAt": "2026-12-22T22:03:16.399954+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/polestar_drift-aware_cache_calibration_and_token_commitment_for_efficient_infere/",
+    "sourceTitle": "Polestar: Drift-Aware Cache Calibration and Token Commitment for Efficient Inference of Diffusion LLMs",
+    "publishedImage": "assets/batch500/neurips2026-polestar.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-polestar-thumb.webp",
+    "publishedImageSHA256": "55b2413a3e0fa8293b872076264352c2f8ee1906a11f3dd95e707753b6198600",
+    "publishedThumbnailSHA256": "0f88b68f2800a310eb752b12b9cdce01e1a08f0bb4de2c1fa5d32990222d82ee"
+  },
+  {
+    "id": "neurips2026-hybrid-lora",
+    "extraction": {
+      "id": "neurips2026-hybrid-lora",
+      "figure": "Figure 1",
+      "source_url": "https://arxiv.org/html/2605.18822v1/img/overview.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "Hybrid-LoRA: Bridging Full Fine-Tuning and Low-Rank Adaptation for Post-Training",
+      "paper": "https://arxiv.org/html/2605.18822v1",
+      "imageSHA256": "721fc8ffa80ff14ba30ba460cd735abc2b6ca48704da3254f5384b1eb9667dbb",
+      "originalSourceSHA256": "8d24b5d3379ada7ea5535d2429ef4aac46af252689ba705f4caa66f60894f5f5",
+      "sourceRasterSHA256": "8d24b5d3379ada7ea5535d2429ef4aac46af252689ba705f4caa66f60894f5f5",
+      "sourceRasterDimensions": [
+        4800,
+        2619
+      ],
+      "crop": [
+        0,
+        0,
+        4800,
+        2619
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2605.18822v1#S3.F1",
+      "colors": [
+        "#F4B183",
+        "#A9D18E",
+        "#FFE699",
+        "#B4C7E7",
+        "#DEEDD2",
+        "#D7E4F4",
+        "#6A4F94"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#F4B183",
+          "rgb": [
+            244,
+            177,
+            131
+          ],
+          "sampleXY": [
+            380,
+            432
+          ],
+          "sourceSampleXY": [
+            380,
+            432
+          ],
+          "exactSamples": 1483225
+        },
+        {
+          "hex": "#A9D18E",
+          "rgb": [
+            169,
+            209,
+            142
+          ],
+          "sampleXY": [
+            646,
+            1571
+          ],
+          "sourceSampleXY": [
+            646,
+            1571
+          ],
+          "exactSamples": 223225
+        },
+        {
+          "hex": "#FFE699",
+          "rgb": [
+            255,
+            230,
+            153
+          ],
+          "sampleXY": [
+            2300,
+            432
+          ],
+          "sourceSampleXY": [
+            2300,
+            432
+          ],
+          "exactSamples": 393225
+        },
+        {
+          "hex": "#B4C7E7",
+          "rgb": [
+            180,
+            199,
+            231
+          ],
+          "sampleXY": [
+            1968,
+            432
+          ],
+          "sourceSampleXY": [
+            1968,
+            432
+          ],
+          "exactSamples": 473225
+        },
+        {
+          "hex": "#DEEDD2",
+          "rgb": [
+            222,
+            237,
+            210
+          ],
+          "sampleXY": [
+            3709,
+            1506
+          ],
+          "sourceSampleXY": [
+            3709,
+            1506
+          ],
+          "exactSamples": 309340
+        },
+        {
+          "hex": "#D7E4F4",
+          "rgb": [
+            215,
+            228,
+            244
+          ],
+          "sampleXY": [
+            3709,
+            2008
+          ],
+          "sourceSampleXY": [
+            3709,
+            2008
+          ],
+          "exactSamples": 300708
+        },
+        {
+          "hex": "#6A4F94",
+          "rgb": [
+            106,
+            79,
+            148
+          ],
+          "sampleXY": [
+            3709,
+            2423
+          ],
+          "sourceSampleXY": [
+            3709,
+            2423
+          ],
+          "exactSamples": 10811
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2605.18822v1",
+      "attribution": "Zhang, Chengqian; Zhu, Wei; Lee, Kyumin",
+      "modifications": "ä¿ç•™å›¾ 1 çš„æ¨¡å—åˆ†é…ã€è¯„åˆ†ä¸è®­ç»ƒæµç¨‹ï¼Œä¸ä½¿ç”¨åç»­å®éªŒçƒ­å›¾ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-hybrid-lora",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 1 çš„æ¨¡å—åˆ†é…ã€è¯„åˆ†ä¸è®­ç»ƒæµç¨‹ï¼Œä¸ä½¿ç”¨åç»­å®éªŒçƒ­å›¾ã€‚",
+      "reviewedImageSHA256": "721fc8ffa80ff14ba30ba460cd735abc2b6ca48704da3254f5384b1eb9667dbb",
+      "reviewedPalette": [
+        "#F4B183",
+        "#A9D18E",
+        "#FFE699",
+        "#B4C7E7",
+        "#DEEDD2",
+        "#D7E4F4",
+        "#6A4F94"
+      ],
+      "paletteObservation": "æ©™è‰²å’Œç»¿è‰²åŒºåˆ† LoRA ä¸å…¨é‡å¾®è°ƒæ¨¡å—ï¼Œé»„è“æ ¼è¡¨ç¤ºè¯„åˆ†æ—¶çš„éšæœºé›†åˆï¼›å³ä¾§æŒ‰æµ…ç»¿ã€æµ…è“ã€ç´«è‰²æ’åˆ—è¯„åˆ†ã€ç­›é€‰åŠé‡æ–°è®­ç»ƒæ­¥éª¤ã€‚",
+      "reviewedAt": "2026-12-22T22:03:17.919671+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/hybrid_lora_bridging_full_fine_tuning_and_low_rank_adaptation_for_post_training/",
+    "sourceTitle": "Hybrid-LoRA: Bridging Full Fine-Tuning and Low-Rank Adaptation for Post-Training",
+    "publishedImage": "assets/batch500/neurips2026-hybrid-lora.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-hybrid-lora-thumb.webp",
+    "publishedImageSHA256": "9432d0f186e0b996ec5c346268309a283843cb14ba39316826f2db22ec7f17eb",
+    "publishedThumbnailSHA256": "b4a2f64a5125abd3d2174c29ea718817cf3f5c71540a977d2f8a5f1d27016504"
+  },
+  {
+    "id": "neurips2026-sub-expert-peft",
+    "extraction": {
+      "id": "neurips2026-sub-expert-peft",
+      "figure": "Figure 2",
+      "source_url": "https://arxiv.org/html/2609.25655v1/figures/overview.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "From Experts to Sub-experts: Fine-grained Parameter-Efficient Fine-Tuning for MoE LLMs",
+      "paper": "https://arxiv.org/html/2609.25655v1",
+      "imageSHA256": "282892dbcc8333fff5705b9ee7de5c2045e6cd41299f40bfd02d2f784ef765a0",
+      "originalSourceSHA256": "6b1bd3738084202f40e68ac5d44b0162c1d3995f52d098b3dff5aa1f6d4f3b04",
+      "sourceRasterSHA256": "6b1bd3738084202f40e68ac5d44b0162c1d3995f52d098b3dff5aa1f6d4f3b04",
+      "sourceRasterDimensions": [
+        9537,
+        2827
+      ],
+      "crop": [
+        0,
+        0,
+        9537,
+        2827
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2609.25655v1#S1.F2",
+      "colors": [
+        "#4E95D9",
+        "#2B7C5E",
+        "#EF850D",
+        "#BCA9D7",
+        "#909091",
+        "#A6CAEC"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#4E95D9",
+          "rgb": [
+            78,
+            149,
+            217
+          ],
+          "sampleXY": [
+            1335,
+            1171
+          ],
+          "sourceSampleXY": [
+            1335,
+            1171
+          ],
+          "exactSamples": 175883
+        },
+        {
+          "hex": "#2B7C5E",
+          "rgb": [
+            43,
+            124,
+            94
+          ],
+          "sampleXY": [
+            2341,
+            685
+          ],
+          "sourceSampleXY": [
+            2341,
+            685
+          ],
+          "exactSamples": 130935
+        },
+        {
+          "hex": "#EF850D",
+          "rgb": [
+            239,
+            133,
+            13
+          ],
+          "sampleXY": [
+            2948,
+            1041
+          ],
+          "sourceSampleXY": [
+            2948,
+            1041
+          ],
+          "exactSamples": 131080
+        },
+        {
+          "hex": "#BCA9D7",
+          "rgb": [
+            188,
+            169,
+            215
+          ],
+          "sampleXY": [
+            3511,
+            789
+          ],
+          "sourceSampleXY": [
+            3511,
+            789
+          ],
+          "exactSamples": 130935
+        },
+        {
+          "hex": "#909091",
+          "rgb": [
+            144,
+            144,
+            145
+          ],
+          "sampleXY": [
+            4075,
+            850
+          ],
+          "sourceSampleXY": [
+            4075,
+            850
+          ],
+          "exactSamples": 68912
+        },
+        {
+          "hex": "#A6CAEC",
+          "rgb": [
+            166,
+            202,
+            236
+          ],
+          "sampleXY": [
+            7370,
+            659
+          ],
+          "sourceSampleXY": [
+            7370,
+            659
+          ],
+          "exactSamples": 646959
+        }
+      ],
+      "excluded": "ä¸ä»èƒŒæ™¯ç•™ç™½ã€æ–‡å­—ã€ç¤ºä¾‹ç…§ç‰‡ã€å£°è°±æˆ–ç»“æœå›¾å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2609.25655v1",
+      "attribution": "Tan, Zhentao; Liu, Chang; Liu, Yao; Wu, Yue; Ye, Jieping",
+      "modifications": "ä¿ç•™å›¾ 2 çš„è·¯ç”±ã€é€šé“åˆ†ç»„ä¸é˜ˆå€¼é€‰æ‹©ç¤ºæ„ï¼›åªå–æœºåˆ¶è‰²å—ï¼Œä¸ä»æ–‡å­—å–è‰²ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-sub-expert-peft",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 2 çš„è·¯ç”±ã€é€šé“åˆ†ç»„ä¸é˜ˆå€¼é€‰æ‹©ç¤ºæ„ï¼›åªå–æœºåˆ¶è‰²å—ï¼Œä¸ä»æ–‡å­—å–è‰²ã€‚",
+      "reviewedImageSHA256": "282892dbcc8333fff5705b9ee7de5c2045e6cd41299f40bfd02d2f784ef765a0",
+      "reviewedPalette": [
+        "#4E95D9",
+        "#2B7C5E",
+        "#EF850D",
+        "#BCA9D7",
+        "#909091",
+        "#A6CAEC"
+      ],
+      "paletteObservation": "è“è‰²è¡¨ç¤ºè·¯ç”±ä¸“å®¶ï¼Œç»¿è‰²ã€æ©™è‰²ã€ç´«è‰²ä¸ç°è‰²ç¼–ç ä¸åŒä¸“å®¶çš„é€šé“ç»„ï¼›æœ«ç«¯æµ…è“é«˜äº®é˜ˆå€¼ä»¥ä¸Šçš„å¯è®­ç»ƒå­ä¸“å®¶ã€‚",
+      "reviewedAt": "2026-12-22T22:03:20.956843+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/model_compression/from_experts_to_sub_experts_fine_grained_parameter_efficient_fine_tuning_for_moe/",
+    "sourceTitle": "From Experts to Sub-experts: Fine-grained Parameter-Efficient Fine-Tuning for MoE LLMs",
+    "publishedImage": "assets/batch500/neurips2026-sub-expert-peft.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-sub-expert-peft-thumb.webp",
+    "publishedImageSHA256": "c9a42b737e996bf8c4cab0ae63f139f4d19d6415437ea647108b8f1ee7c1bf26",
+    "publishedThumbnailSHA256": "e11369ea0ac04feae643bc5ded064dfd80d9a2c0eec6bc1c59bff839b8dc6ea0"
+  },
+  {
+    "id": "neurips2026-repercent",
+    "extraction": {
+      "id": "neurips2026-repercent",
+      "figure": "Figure 3",
+      "source_url": "https://arxiv.org/html/2606.05109v2/figures/model_overview.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "RePercENT: Scaling Disentangled Representation Learning Beyond Two Modalities",
+      "paper": "https://arxiv.org/html/2606.05109v2",
+      "imageSHA256": "e656c23bcf9be0579cadd13b8a3c6484a3ce86e14200bc3b5cfe7d88c1a9c6c3",
+      "originalSourceSHA256": "3ec95817e83c48d053c28557f9c4c13f8ba47a332ba5de5ba7d66a98c84c1741",
+      "sourceRasterSHA256": "3ec95817e83c48d053c28557f9c4c13f8ba47a332ba5de5ba7d66a98c84c1741",
+      "sourceRasterDimensions": [
+        3164,
+        1532
+      ],
+      "crop": [
+        1495,
+        0,
+        3164,
+        1330
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2606.05109v2#S3.F3",
+      "colors": [
+        "#D4E1F5",
+        "#F8CECC",
+        "#E9F0EB",
+        "#8CB973"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#D4E1F5",
+          "rgb": [
+            212,
+            225,
+            245
+          ],
+          "sampleXY": [
+            405,
+            700
+          ],
+          "sourceSampleXY": [
+            1900,
+            700
+          ],
+          "exactSamples": 187081
+        },
+        {
+          "hex": "#F8CECC",
+          "rgb": [
+            248,
+            206,
+            204
+          ],
+          "sampleXY": [
+            1135,
+            565
+          ],
+          "sourceSampleXY": [
+            2630,
+            565
+          ],
+          "exactSamples": 33024
+        },
+        {
+          "hex": "#E9F0EB",
+          "rgb": [
+            233,
+            240,
+            235
+          ],
+          "sampleXY": [
+            75,
+            435
+          ],
+          "sourceSampleXY": [
+            1570,
+            435
+          ],
+          "exactSamples": 9883
+        },
+        {
+          "hex": "#8CB973",
+          "rgb": [
+            140,
+            185,
+            115
+          ],
+          "sampleXY": [
+            40,
+            437
+          ],
+          "sourceSampleXY": [
+            1535,
+            437
+          ],
+          "exactSamples": 13116
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2606.05109v2",
+      "attribution": "Rizou, Vasiliki; Frossard, Pascal; Thanou, Dorina",
+      "modifications": "ä¿ç•™å›¾ 3 å³ä¾§è§£è€¦æ¨¡å—ï¼Œç§»é™¤å·¦ä¾§æ¨¡æ€ç¤ºä¾‹ä¸ç¼–ç å™¨å›¾åƒã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-repercent",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 3 å³ä¾§è§£è€¦æ¨¡å—ï¼Œç§»é™¤å·¦ä¾§æ¨¡æ€ç¤ºä¾‹ä¸ç¼–ç å™¨å›¾åƒã€‚",
+      "reviewedImageSHA256": "e656c23bcf9be0579cadd13b8a3c6484a3ce86e14200bc3b5cfe7d88c1a9c6c3",
+      "reviewedPalette": [
+        "#D4E1F5",
+        "#F8CECC",
+        "#E9F0EB",
+        "#8CB973"
+      ],
+      "paletteObservation": "æµ…è“è‰²çš„ä¸¤çº§æ³¨æ„åŠ›ä¸æ½œåœ¨ Transformer å½¢æˆç»Ÿä¸€çš„æ¨¡å—å±‚çº§ï¼Œæ·¡ç»¿èƒŒæ™¯æ¡†æ ‡è®°åˆ†ç»„è¯­ä¹‰å¤„ç†ï¼Œç²‰çº¢è‰²ç‰¹å¾æ¡çªå‡ºå„æ¨¡æ€çš„è¾“å…¥è¡¨ç¤ºã€‚",
+      "reviewedAt": "2026-12-23T22:01:04.359634+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/repercent_scaling_disentangled_representation_learning_beyond_two_modalities/",
+    "sourceTitle": "RePercENT: Scaling Disentangled Representation Learning Beyond Two Modalities",
+    "publishedImage": "assets/batch500/neurips2026-repercent.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-repercent-thumb.webp",
+    "publishedImageSHA256": "323d724fab0a926debc2249b6feacfa6f763521bc2242869aff2863ac50a52e9",
+    "publishedThumbnailSHA256": "7929bbc5d78b97a728c3702703fe51d6670bda085411dc3363fcf73ce12f4adf"
+  },
+  {
+    "id": "neurips2026-sieve",
+    "extraction": {
+      "id": "neurips2026-sieve",
+      "figure": "Figure 2",
+      "source_url": "https://arxiv.org/html/2610.21087v1/sieve-main-diagramv2.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning",
+      "paper": "https://arxiv.org/html/2610.21087v1",
+      "imageSHA256": "40b425c504332d9303cca8dea1962fc0ec4357780e4fbacc797eda67e39fd474",
+      "originalSourceSHA256": "10ad751ac0118e6bf49bbf3aeb3cccef1bd0cdf379ab80104f588d0ca4f532d6",
+      "sourceRasterSHA256": "10ad751ac0118e6bf49bbf3aeb3cccef1bd0cdf379ab80104f588d0ca4f532d6",
+      "sourceRasterDimensions": [
+        2042,
+        1026
+      ],
+      "crop": [
+        430,
+        411,
+        1620,
+        827
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2610.21087v1#S3.F2",
+      "colors": [
+        "#FA7B79",
+        "#9EBDF0",
+        "#F5D4D3",
+        "#E1EAF9"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#FA7B79",
+          "rgb": [
+            250,
+            123,
+            121
+          ],
+          "sampleXY": [
+            70,
+            133
+          ],
+          "sourceSampleXY": [
+            500,
+            544
+          ],
+          "exactSamples": 94125
+        },
+        {
+          "hex": "#9EBDF0",
+          "rgb": [
+            158,
+            189,
+            240
+          ],
+          "sampleXY": [
+            70,
+            299
+          ],
+          "sourceSampleXY": [
+            500,
+            710
+          ],
+          "exactSamples": 97103
+        },
+        {
+          "hex": "#F5D4D3",
+          "rgb": [
+            245,
+            212,
+            211
+          ],
+          "sampleXY": [
+            420,
+            64
+          ],
+          "sourceSampleXY": [
+            850,
+            475
+          ],
+          "exactSamples": 126945
+        },
+        {
+          "hex": "#E1EAF9",
+          "rgb": [
+            225,
+            234,
+            249
+          ],
+          "sampleXY": [
+            420,
+            359
+          ],
+          "sourceSampleXY": [
+            850,
+            770
+          ],
+          "exactSamples": 72041
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2610.21087v1",
+      "attribution": "Lee, Jongann; Park, Sun Woo; Choi, Yun Young",
+      "modifications": "ä»…ä¿ç•™å›¾ 2 çš„ç­‰å˜ç¼–ç å™¨ã€æ ‡é‡åµŒå…¥å’Œç­‰å˜è§£ç å™¨æ¨¡å—ï¼›æ’é™¤è¾“å…¥ã€è¾“å‡ºåŠåº•éƒ¨ç‚¹äº‘ç»“æœã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-sieve",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä»…ä¿ç•™å›¾ 2 çš„ç­‰å˜ç¼–ç å™¨ã€æ ‡é‡åµŒå…¥å’Œç­‰å˜è§£ç å™¨æ¨¡å—ï¼›æ’é™¤è¾“å…¥ã€è¾“å‡ºåŠåº•éƒ¨ç‚¹äº‘ç»“æœã€‚",
+      "reviewedImageSHA256": "40b425c504332d9303cca8dea1962fc0ec4357780e4fbacc797eda67e39fd474",
+      "reviewedPalette": [
+        "#FA7B79",
+        "#9EBDF0",
+        "#F5D4D3",
+        "#E1EAF9"
+      ],
+      "paletteObservation": "çº¢è‰²å‘é‡é€šè·¯ä¸è“è‰²æ ‡é‡é€šè·¯å½¢æˆä¸Šä¸‹å¯¹åº”ç»“æ„ï¼›æµ…çº¢ã€æµ…è“åŒºåŸŸèƒŒæ™¯å»¶ç»­åŒè‰²å…³ç³»ï¼Œä½¿è¢«ä¸¢å¼ƒçš„å‘é‡è·¯å¾„å’Œä¿ç•™çš„æ ‡é‡åµŒå…¥æ¸…æ™°åˆ†ç¦»ã€‚",
+      "reviewedAt": "2026-12-23T22:01:04.515980+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/sieve_overcoming_topological_obstruction_in_equivariant_self-supervised_learning/",
+    "sourceTitle": "SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning",
+    "publishedImage": "assets/batch500/neurips2026-sieve.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-sieve-thumb.webp",
+    "publishedImageSHA256": "531eac076daa456e48e762074130eb78eef95b4ec0a44f23d36b8095a8888fd6",
+    "publishedThumbnailSHA256": "002047eabe2e9e0d83fd9089cd158b3b082674a34351cf44804cb399a43c5155"
+  },
+  {
+    "id": "neurips2026-dit-long-skip",
+    "extraction": {
+      "id": "neurips2026-dit-long-skip",
+      "figure": "Figure 2",
+      "source_url": "https://arxiv.org/html/2610.13344v2/iclr2026/figures/lsc-dit-structure.jpg",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "Why DiT Models Underperform as Representation Learners without Long Skip Connections",
+      "paper": "https://arxiv.org/html/2610.13344v2",
+      "imageSHA256": "d828946c213534582c2d64b4e8541e2756b935436736fb9db7017a244cf9ba88",
+      "originalSourceSHA256": "423654077d5aff863c3b4ec0e536e1afa9c29db988492cf16fb0d5315ae8a880",
+      "sourceRasterSHA256": "423654077d5aff863c3b4ec0e536e1afa9c29db988492cf16fb0d5315ae8a880",
+      "sourceRasterDimensions": [
+        1421,
+        672
+      ],
+      "crop": [
+        0,
+        0,
+        1421,
+        672
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2610.13344v2#S4.F2",
+      "colors": [
+        "#E0EAF4",
+        "#FBE5D7",
+        "#EDEDED"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#E0EAF4",
+          "rgb": [
+            224,
+            234,
+            244
+          ],
+          "sampleXY": [
+            42,
+            62
+          ],
+          "sourceSampleXY": [
+            42,
+            62
+          ],
+          "exactSamples": 1369
+        },
+        {
+          "hex": "#FBE5D7",
+          "rgb": [
+            251,
+            229,
+            215
+          ],
+          "sampleXY": [
+            85,
+            62
+          ],
+          "sourceSampleXY": [
+            85,
+            62
+          ],
+          "exactSamples": 60952
+        },
+        {
+          "hex": "#EDEDED",
+          "rgb": [
+            237,
+            237,
+            237
+          ],
+          "sampleXY": [
+            750,
+            72
+          ],
+          "sourceSampleXY": [
+            750,
+            72
+          ],
+          "exactSamples": 10210
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2610.13344v2",
+      "attribution": "Meng, Benyuan; Zhang, Yiliang; Wu, Jin-Wen; Xu, Qianqian; Huang, Qingming; Huang, Longtao",
+      "modifications": "å›¾ 2 æ˜¯ä¸‰ç§æ¶æ„çš„å¯¹ç…§ç¤ºæ„ï¼Œå®Œæ•´ä¿ç•™ï¼Œæ— ç¤ºä¾‹å›¾åƒæˆ–æ€§èƒ½ç»“æœã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-dit-long-skip",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "å›¾ 2 æ˜¯ä¸‰ç§æ¶æ„çš„å¯¹ç…§ç¤ºæ„ï¼Œå®Œæ•´ä¿ç•™ï¼Œæ— ç¤ºä¾‹å›¾åƒæˆ–æ€§èƒ½ç»“æœã€‚",
+      "reviewedImageSHA256": "d828946c213534582c2d64b4e8541e2756b935436736fb9db7017a244cf9ba88",
+      "reviewedPalette": [
+        "#E0EAF4",
+        "#FBE5D7",
+        "#EDEDED"
+      ],
+      "paletteObservation": "æµ…è“å·ç§¯å±‚ä¸æµ…æ¡ƒè‰²åµŒå…¥ ViT å±‚å½¢æˆä¸¤ç§æ¨¡å—ç±»åˆ«ï¼›ä¸­æ€§çš„æµ…ç°å¡«è‰²åŒºåˆ†æ³¨æ„åŠ›åŠ FFN å­æ¨¡å—ï¼Œé»‘è‰²è™šçº¿ä¸å®çº¿æŠŠä¸åŒæ¶æ„çš„é•¿è·³è¿è¡¨è¾¾æ¸…æ¥šã€‚",
+      "reviewedAt": "2026-12-23T22:01:04.706520+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/why_dit_models_underperform_as_representation_learners_without_long_skip_connect/",
+    "sourceTitle": "Why DiT Models Underperform as Representation Learners without Long Skip Connections",
+    "publishedImage": "assets/batch500/neurips2026-dit-long-skip.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-dit-long-skip-thumb.webp",
+    "publishedImageSHA256": "62ec414e6d22b34a79641f280af94c553d5d4083ab893855bdeb83e08c40a78d",
+    "publishedThumbnailSHA256": "e99fba6eabd43b3847ed3739afd52764f334ab0a4c83d06dd83450ceae8a5225"
+  },
+  {
+    "id": "neurips2026-hril",
+    "extraction": {
+      "id": "neurips2026-hril",
+      "figure": "Figure 2",
+      "source_url": "https://arxiv.org/html/2610.12393v2/flow_chart.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "HRIL: Learning Multimodal Synergy via Higher-Order Tensor Modeling",
+      "paper": "https://arxiv.org/html/2610.12393v2",
+      "imageSHA256": "f9f7b7377d322d0c2048809408ced28d1ab7f7ad7683c6370a8eac10762be07e",
+      "originalSourceSHA256": "e315717f813e76f6601934f20fcc7e8db231a9399109e677ebee3569de451cdf",
+      "sourceRasterSHA256": "e315717f813e76f6601934f20fcc7e8db231a9399109e677ebee3569de451cdf",
+      "sourceRasterDimensions": [
+        1044,
+        677
+      ],
+      "crop": [
+        0,
+        0,
+        1044,
+        470
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2610.12393v2#S3.F2",
+      "colors": [
+        "#ABBFE4",
+        "#EC7D31",
+        "#FFCB2F",
+        "#C4B3FC",
+        "#D9D9D9"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#ABBFE4",
+          "rgb": [
+            171,
+            191,
+            228
+          ],
+          "sampleXY": [
+            392,
+            66
+          ],
+          "sourceSampleXY": [
+            392,
+            66
+          ],
+          "exactSamples": 1956
+        },
+        {
+          "hex": "#EC7D31",
+          "rgb": [
+            236,
+            125,
+            49
+          ],
+          "sampleXY": [
+            382,
+            88
+          ],
+          "sourceSampleXY": [
+            382,
+            88
+          ],
+          "exactSamples": 550
+        },
+        {
+          "hex": "#FFCB2F",
+          "rgb": [
+            255,
+            203,
+            47
+          ],
+          "sampleXY": [
+            395,
+            148
+          ],
+          "sourceSampleXY": [
+            395,
+            148
+          ],
+          "exactSamples": 260
+        },
+        {
+          "hex": "#C4B3FC",
+          "rgb": [
+            196,
+            179,
+            252
+          ],
+          "sampleXY": [
+            815,
+            54
+          ],
+          "sourceSampleXY": [
+            815,
+            54
+          ],
+          "exactSamples": 400
+        },
+        {
+          "hex": "#D9D9D9",
+          "rgb": [
+            217,
+            217,
+            217
+          ],
+          "sampleXY": [
+            635,
+            75
+          ],
+          "sourceSampleXY": [
+            635,
+            75
+          ],
+          "exactSamples": 11619
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2610.12393v2",
+      "attribution": "Dai, Qun; Wen, Liangjian; Duan, Jiang; Dai, Yong; Wang, Dongkai; Wang, Maolin; Wang, Mingjie; Liu, Jianzhuang; Yan, He; Kang, Zhao",
+      "modifications": "ä¿ç•™å›¾ 2 ä¸Šæ–¹èåˆã€å¯¹é½åŠå¼ é‡åˆ†è§£è¿‡ç¨‹ï¼Œè£é™¤ä¸‹æ–¹èƒ½é‡é›†ä¸­ç¤ºæ„ä¸è‰²æ¡ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-hril",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä¿ç•™å›¾ 2 ä¸Šæ–¹èåˆã€å¯¹é½åŠå¼ é‡åˆ†è§£è¿‡ç¨‹ï¼Œè£é™¤ä¸‹æ–¹èƒ½é‡é›†ä¸­ç¤ºæ„ä¸è‰²æ¡ã€‚",
+      "reviewedImageSHA256": "f9f7b7377d322d0c2048809408ced28d1ab7f7ad7683c6370a8eac10762be07e",
+      "reviewedPalette": [
+        "#ABBFE4",
+        "#EC7D31",
+        "#FFCB2F",
+        "#C4B3FC",
+        "#D9D9D9"
+      ],
+      "paletteObservation": "è“ã€æ©™ä¸é‡‘é»„ token åˆ†åˆ«è¡¨ç¤ºä¸åŒæ¨¡æ€ï¼Œæµ…ç´«è¡¨ç¤ºèåˆè¡¨å¾ï¼›ä¸­æ€§ç° Transformer èåˆå—è¿æ¥è¾“å…¥ï¼Œå¹¶åœ¨ä¸‹æ–¹å¼ é‡åˆ†è§£æ”¯è·¯ä¿ç•™æ¨¡æ€é…è‰²ã€‚",
+      "reviewedAt": "2026-12-23T22:01:04.814369+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/hril_learning_multimodal_synergy_via_higher_order_tensor_modeling/",
+    "sourceTitle": "HRIL: Learning Multimodal Synergy via Higher-Order Tensor Modeling",
+    "publishedImage": "assets/batch500/neurips2026-hril.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-hril-thumb.webp",
+    "publishedImageSHA256": "be9d4956accb6b0cd242089bc0664649aa72fb4262873fa21bb0dd853f5aa8c8",
+    "publishedThumbnailSHA256": "01264673bc683c77b10aa335ee0d99f14b522d057ff5ed6950876a48d4a16d4e"
+  },
+  {
+    "id": "neurips2026-interleaved-head-attention",
+    "extraction": {
+      "id": "neurips2026-interleaved-head-attention",
+      "figure": "Figure 1",
+      "source_url": "https://arxiv.org/html/2602.21371v1/figures/IHA.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "Interleaved Head Attention",
+      "paper": "https://arxiv.org/html/2602.21371v1",
+      "imageSHA256": "afc3001b3f4a86a5fda1cb492f83831cb049a8baad37b7079b992a2e4e71b94a",
+      "originalSourceSHA256": "3ee6f426a1b2db3d7e28cac4b65011196973c85e179c1db9085ff29b57160220",
+      "sourceRasterSHA256": "3ee6f426a1b2db3d7e28cac4b65011196973c85e179c1db9085ff29b57160220",
+      "sourceRasterDimensions": [
+        2866,
+        1266
+      ],
+      "crop": [
+        0,
+        0,
+        2866,
+        1266
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2602.21371v1#S4.F1",
+      "colors": [
+        "#EECDCD",
+        "#AAC1F0",
+        "#ECB576",
+        "#A9C3C8",
+        "#CCCCCC"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#EECDCD",
+          "rgb": [
+            238,
+            205,
+            205
+          ],
+          "sampleXY": [
+            622,
+            500
+          ],
+          "sourceSampleXY": [
+            622,
+            500
+          ],
+          "exactSamples": 79666
+        },
+        {
+          "hex": "#AAC1F0",
+          "rgb": [
+            170,
+            193,
+            240
+          ],
+          "sampleXY": [
+            697,
+            575
+          ],
+          "sourceSampleXY": [
+            697,
+            575
+          ],
+          "exactSamples": 91656
+        },
+        {
+          "hex": "#ECB576",
+          "rgb": [
+            236,
+            181,
+            118
+          ],
+          "sampleXY": [
+            770,
+            680
+          ],
+          "sourceSampleXY": [
+            770,
+            680
+          ],
+          "exactSamples": 79560
+        },
+        {
+          "hex": "#A9C3C8",
+          "rgb": [
+            169,
+            195,
+            200
+          ],
+          "sampleXY": [
+            1940,
+            430
+          ],
+          "sourceSampleXY": [
+            1940,
+            430
+          ],
+          "exactSamples": 250494
+        },
+        {
+          "hex": "#CCCCCC",
+          "rgb": [
+            204,
+            204,
+            204
+          ],
+          "sampleXY": [
+            140,
+            650
+          ],
+          "sourceSampleXY": [
+            140,
+            650
+          ],
+          "exactSamples": 29120
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2602.21371v1",
+      "attribution": "Duvvuri, Sai Surya; Ekbote, Chanakya; Bansal, Rachit; Tiwari, Rishabh; Khatri, Devvrit; Brandfonbrener, David; Liang, Paul; Dhillon, Inderjit; Zaheer, Manzil",
+      "modifications": "åŸå›¾ä¸ºè®¡ç®—æ¶æ„ï¼Œä¿ç•™å®Œæ•´çš„ä¼ª token ç”Ÿæˆã€äº¤ç»‡ä¸æ»‘åŠ¨çª—å£ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-interleaved-head-attention",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "åŸå›¾ä¸ºè®¡ç®—æ¶æ„ï¼Œä¿ç•™å®Œæ•´çš„ä¼ª token ç”Ÿæˆã€äº¤ç»‡ä¸æ»‘åŠ¨çª—å£ã€‚",
+      "reviewedImageSHA256": "afc3001b3f4a86a5fda1cb492f83831cb049a8baad37b7079b992a2e4e71b94a",
+      "reviewedPalette": [
+        "#EECDCD",
+        "#AAC1F0",
+        "#ECB576",
+        "#A9C3C8",
+        "#CCCCCC"
+      ],
+      "paletteObservation": "æµ…ç²‰ã€æµ…è“å’Œæš–æ©™æ ‡è®°å„ç»„ä¼ª tokenï¼Œäº¤ç»‡åä»ä¿æŒé¢œè‰²æ˜ å°„ï¼›æ²‰ç¨³è“ç»¿è‰²æ‰¿è½½æ»‘åŠ¨çª—å£ä¸å› æœæ©ç ï¼Œç°è‰²åŸå§‹è¾“å…¥æä¾›ä¸­æ€§èµ·ç‚¹ã€‚",
+      "reviewedAt": "2026-12-23T22:01:05.375242+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/interleaved_head_attention/",
+    "sourceTitle": "Interleaved Head Attention",
+    "publishedImage": "assets/batch500/neurips2026-interleaved-head-attention.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-interleaved-head-attention-thumb.webp",
+    "publishedImageSHA256": "15d431d5c107623c65fdc2dc82e653c7cead4a54bc28c64eb7ff5b30c2362d6a",
+    "publishedThumbnailSHA256": "ba3bcd0fafca8ef3344024f47bce21b757fad64ef87aeb9d2cf356fba42aac5e"
+  },
+  {
+    "id": "neurips2026-seed-self-speculative",
+    "extraction": {
+      "id": "neurips2026-seed-self-speculative",
+      "figure": "Figure 1",
+      "source_url": "https://arxiv.org/html/2609.36590v1/figures/DualDecoding.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "SEED: Self-Speculative Decoding via Implicit Encoder-Decoder",
+      "paper": "https://arxiv.org/html/2609.36590v1",
+      "imageSHA256": "1c6c0178566328df415330a12e0068dcf8e26522184c83a7c6706a40e6be8f8e",
+      "originalSourceSHA256": "76ad69d004b313da2101886f4f4a9bd7bef6ccf233540e0ba983608a289395ed",
+      "sourceRasterSHA256": "76ad69d004b313da2101886f4f4a9bd7bef6ccf233540e0ba983608a289395ed",
+      "sourceRasterDimensions": [
+        7416,
+        3848
+      ],
+      "crop": [
+        2205,
+        0,
+        4250,
+        3390
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2609.36590v1#S1.F1",
+      "colors": [
+        "#EEF6EE",
+        "#F8CECC",
+        "#DAE8FC",
+        "#FFF2CC"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#EEF6EE",
+          "rgb": [
+            238,
+            246,
+            238
+          ],
+          "sampleXY": [
+            145,
+            900
+          ],
+          "sourceSampleXY": [
+            2350,
+            900
+          ],
+          "exactSamples": 5337307
+        },
+        {
+          "hex": "#F8CECC",
+          "rgb": [
+            248,
+            206,
+            204
+          ],
+          "sampleXY": [
+            255,
+            880
+          ],
+          "sourceSampleXY": [
+            2460,
+            880
+          ],
+          "exactSamples": 312064
+        },
+        {
+          "hex": "#DAE8FC",
+          "rgb": [
+            218,
+            232,
+            252
+          ],
+          "sampleXY": [
+            505,
+            890
+          ],
+          "sourceSampleXY": [
+            2710,
+            890
+          ],
+          "exactSamples": 190562
+        },
+        {
+          "hex": "#FFF2CC",
+          "rgb": [
+            255,
+            242,
+            204
+          ],
+          "sampleXY": [
+            455,
+            2920
+          ],
+          "sourceSampleXY": [
+            2660,
+            2920
+          ],
+          "exactSamples": 215296
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2609.36590v1",
+      "attribution": "Lin, Hankun; Pynadath, Patrick; Zhang, Ruqi",
+      "modifications": "ä»…ä¿ç•™å›¾ 1 ä¸­å¤® SEED è‰ç¨¿æ¶æ„ï¼›è£å»ç›¸é‚»æ—©é€€/MTP å¯¹æ¯”åŠåº•éƒ¨ååæ•°å€¼ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-seed-self-speculative",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "ä»…ä¿ç•™å›¾ 1 ä¸­å¤® SEED è‰ç¨¿æ¶æ„ï¼›è£å»ç›¸é‚»æ—©é€€/MTP å¯¹æ¯”åŠåº•éƒ¨ååæ•°å€¼ã€‚",
+      "reviewedImageSHA256": "1c6c0178566328df415330a12e0068dcf8e26522184c83a7c6706a40e6be8f8e",
+      "reviewedPalette": [
+        "#EEF6EE",
+        "#F8CECC",
+        "#DAE8FC",
+        "#FFF2CC"
+      ],
+      "paletteObservation": "æ·¡ç»¿åº•è‰²ç»Ÿä¸€ SEED åˆ†æ”¯ï¼Œæµ…ç²‰çªå‡ºå®é™…å‚ä¸è‰ç¨¿ç”Ÿæˆçš„ä¸¤å±‚ï¼Œæµ…è“ç¼“å­˜ä¸æŸ¥è¯¢æ–¹å—å’Œæ·¡é»„ token åˆ’åˆ†ä¿¡æ¯ç±»å‹ï¼Œæœªä½¿ç”¨å±‚ä»¥ç™½è‰²æè¾¹è¡¨ç¤ºã€‚",
+      "reviewedAt": "2026-12-23T22:01:07.290723+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/seed_self-speculative_decoding_via_implicit_encoder-decoder/",
+    "sourceTitle": "SEED: Self-Speculative Decoding via Implicit Encoder-Decoder",
+    "publishedImage": "assets/batch500/neurips2026-seed-self-speculative.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-seed-self-speculative-thumb.webp",
+    "publishedImageSHA256": "cbb4e4b112455de2e7cd292dac1929672464d25df2eb653d9dfcca0a44114911",
+    "publishedThumbnailSHA256": "5c2f0052ffc9620e5de35eeb19e9e42d7dfc91d1aa25062dc056df79bcbb6dc0"
+  },
+  {
+    "id": "neurips2026-patchkv",
+    "extraction": {
+      "id": "neurips2026-patchkv",
+      "figure": "Figure 1",
+      "source_url": "https://arxiv.org/html/2609.39329v4/fig1_main.png",
+      "sourceType": "versioned_author_arxiv_figure",
+      "sourceTitle": "PatchKV: Weight-Space Compensation of KV Cache",
+      "paper": "https://arxiv.org/html/2609.39329v4",
+      "imageSHA256": "c8deac3dc6dc5391f5f2b360ac53db567e65a06f33abecf2e16d521238325942",
+      "originalSourceSHA256": "ac242f7bf50a64590295f103b38b8de2b91fb9fb310b7c008afcf0d76e55ac46",
+      "sourceRasterSHA256": "ac242f7bf50a64590295f103b38b8de2b91fb9fb310b7c008afcf0d76e55ac46",
+      "sourceRasterDimensions": [
+        1004,
+        280
+      ],
+      "crop": [
+        0,
+        0,
+        1004,
+        280
+      ],
+      "coordinateBasis": "Original author raster over white; zero-based x right, y down; half-open crop.",
+      "figureAnchor": "https://arxiv.org/html/2609.39329v4#S2.F1",
+      "colors": [
+        "#5B9E6A",
+        "#E9F6FF",
+        "#F5EFF7"
+      ],
+      "colorEvidence": [
+        {
+          "hex": "#5B9E6A",
+          "rgb": [
+            91,
+            158,
+            106
+          ],
+          "sampleXY": [
+            160,
+            112
+          ],
+          "sourceSampleXY": [
+            160,
+            112
+          ],
+          "exactSamples": 6940
+        },
+        {
+          "hex": "#E9F6FF",
+          "rgb": [
+            233,
+            246,
+            255
+          ],
+          "sampleXY": [
+            910,
+            122
+          ],
+          "sourceSampleXY": [
+            910,
+            122
+          ],
+          "exactSamples": 2237
+        },
+        {
+          "hex": "#F5EFF7",
+          "rgb": [
+            245,
+            239,
+            247
+          ],
+          "sampleXY": [
+            938,
+            190
+          ],
+          "sourceSampleXY": [
+            938,
+            190
+          ],
+          "exactSamples": 3028
+        }
+      ],
+      "excluded": "æœªä»ç…§ç‰‡ã€ç»“æœå›¾ã€çƒ­å›¾ã€æ–‡å­—ã€ç™½èƒŒæ™¯æˆ–æ— æ„ä¹‰è¾¹ç¼˜å–è‰²ã€‚",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "https://arxiv.org/abs/2609.39329v4",
+      "attribution": "Lee, Chanryeol; Lee, Chanhyuk; Choi, Yeonwoo; Kim, Donggyun; Hong, Seunghoon",
+      "modifications": "å›¾ 1 å¯¹ç…§æ ‡å‡†ç¼“å­˜å‹ç¼©å’Œå‚æ•°è¡¥å¿è®¡ç®—ï¼Œä¿ç•™å®Œæ•´æœºåˆ¶ï¼›åˆ†å¸ƒç¤ºæ„ä¸å‚ä¸è‰²æ ·æå–ã€‚ æœªé‡ç»˜ã€‚ï¼›ç½‘é¡µç‰ˆæœ¬ä»¥ç™½åº•åˆæˆé€æ˜åŒºï¼ˆå¦‚æœ‰ï¼‰ã€ç­‰æ¯”ç¼©æ”¾å¹¶è½¬å­˜ WebPã€‚"
+    },
+    "review": {
+      "id": "neurips2026-patchkv",
+      "verdict": "accepted",
+      "reviewer": "Colour Atlas visual review",
+      "reason": "å›¾ 1 å¯¹ç…§æ ‡å‡†ç¼“å­˜å‹ç¼©å’Œå‚æ•°è¡¥å¿è®¡ç®—ï¼Œä¿ç•™å®Œæ•´æœºåˆ¶ï¼›åˆ†å¸ƒç¤ºæ„ä¸å‚ä¸è‰²æ ·æå–ã€‚",
+      "reviewedImageSHA256": "c8deac3dc6dc5391f5f2b360ac53db567e65a06f33abecf2e16d521238325942",
+      "reviewedPalette": [
+        "#5B9E6A",
+        "#E9F6FF",
+        "#F5EFF7"
+      ],
+      "paletteObservation": "ç»¿è‰²ç½‘æ ¼ç»Ÿä¸€åŸå§‹å’Œå‹ç¼©ç¼“å­˜çš„è¡¨ç¤ºï¼Œæµ…è“ MLP ä¸æµ…ç´«æ³¨æ„åŠ›æ¨¡å—åŒºåˆ†å‚æ•°è¡¥å¿çš„ä½œç”¨ä½ç½®ï¼›ä¿ç•™ç®€æ´çš„ç°è‰²è¿æ¥ä¸ç™½è‰²èƒŒæ™¯ã€‚",
+      "reviewedAt": "2026-12-23T22:01:07.391594+00:00"
+    },
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/patchkv_weight_space_compensation_of_kv_cache/",
+    "sourceTitle": "PatchKV: Weight-Space Compensation of KV Cache",
+    "publishedImage": "assets/batch500/neurips2026-patchkv.webp",
+    "publishedThumbnail": "assets/batch500/neurips2026-patchkv-thumb.webp",
+    "publishedImageSHA256": "4a7eaa2879fa8a79efbfbf4db07730ed67ee1a56d0c91977edb0b987e82e6d3c",
+    "publishedThumbnailSHA256": "57933497bf1a759b5ce23901723354017783a195464bb32d84efa17e09d2987c"
+  }
+]PK      #x]‡TÃ](g  (g  3           ¶    dist/assets/batch500/cvpr26-007634981f16-thumb.webpPK      #x]Z…LÖ’Ò ’Ò -           ¶yg  dist/assets/batch500/cvpr26-007634981f16.webpPK      +x]ÎÎºß  ºß  3           ¶V: dist/assets/batch500/cvpr26-00eb7bb1d5a4-thumb.webpPK      +x]åâ4€è† è† -           ¶a dist/assets/batch500/cvpr26-00eb7bb1d5a4.webpPK      x]³1±€Ï  €Ï  3           ¶”¡ dist/assets/batch500/cvpr26-012c5a980a26-thumb.webpPK      x]¹ı3RüV üV -           ¶eq dist/assets/batch500/cvpr26-012c5a980a26.webpPK      !x]g“Z9¨ˆ  ¨ˆ  3           ¶¬È
+ dist/assets/batch500/cvpr26-0149a608aab5-thumb.webpPK      !x]@$rº  º  -           ¶¥Q dist/assets/batch500/cvpr26-0149a608aab5.webpPK      .x]Âv]´Ò  Ò  3           ¶ªr dist/assets/batch500/cvpr26-019a4588e625-thumb.webpPK      .x]Í–.Ãf f -           ¶E dist/assets/batch500/cvpr26-019a4588e625.webpPK      ,x]¯ÃVè  Vè  3           ¶Ê` dist/assets/batch500/cvpr26-01fe36bdbc65-thumb.webpPK      ,x]Ğ& & -           ¶qI dist/assets/batch500/cvpr26-01fe36bdbc65.webpPK      .x]×´@³ØV  ØV  3           ¶âN dist/assets/batch500/cvpr26-026e9ce381a4-thumb.webpPK      .x]bÊ®‡ ®‡ -           ¶¦ dist/assets/batch500/cvpr26-026e9ce381a4.webpPK      -x]f\[Ü–  Ü–  3           ¶. dist/assets/batch500/cvpr26-02d1726ffca2-thumb.webpPK      -x]ëà´¹ I  I -           ¶1Å dist/assets/batch500/cvpr26-02d1726ffca2.webpPK      ,x]Qİ¯ƒ`’  `’  3           ¶| dist/assets/batch500/cvpr26-02f31ba21092-thumb.webpPK      ,x] MD¾I ¾I -           ¶-¡ dist/assets/batch500/cvpr26-02f31ba21092.webpPK      -x]¶wR_  3           ¶6ë dist/assets/batch500/cvpr26-037d066a3554-thumb.webpPK      -x]fW	™Ş­ Ş­ -           ¶ù dist/assets/batch500/cvpr26-037d066a3554.webpPK      x]”&/œ‡  œ‡  3           ¶Æ§# dist/assets/batch500/cvpr26-049aa6754f0a-thumb.webpPK      x]÷ÊV¼1 ¼1 -           ¶³/$ dist/assets/batch500/cvpr26-049aa6754f0a.webpPK      'x]§w/Æ“  Æ“  3           ¶ºa& dist/assets/batch500/cvpr26-0504248b2058-thumb.webpPK      'x]ö"Ä® ® -           ¶Ñõ& dist/assets/batch500/cvpr26-0504248b2058.webpPK      +x]À©bÎ  bÎ  3           ¶Ê* dist/assets/batch500/cvpr26-060c04254278-thumb.webpPK      +x]hæİv v -           ¶}Ú* dist/assets/batch500/cvpr26-060c04254278.webpPK      0x]½ğï¸´  ¸´  3           ¶æP. dist/assets/batch500/cvpr26-06a89971f07e-thumb.webpPK      0x]0z½èD èD -           ¶ï/ dist/assets/batch500/cvpr26-06a89971f07e.webpPK      x]SI_ÎN ÎN 3           ¶"K2 dist/assets/batch500/cvpr26-075d09a1720d-thumb.webpPK      x]›1\¾0 0 -           ¶Aš3 dist/assets/batch500/cvpr26-075d09a1720d.webpPK      .x]¸f0º¡  º¡  3           ¶¼¸8 dist/assets/batch500/cvpr26-0807c732f0af-thumb.webpPK      .x]å*ŒS€™ €™ -           ¶ÇZ9 dist/assets/batch500/cvpr26-0807c732f0af.webpPK      'x]ƒCô2¬  2¬  3           ¶’ô; dist/assets/batch500/cvpr26-08a118cbd5f0-thumb.webpPK      'x]!_/ıàİ àİ -           ¶¡< dist/assets/batch500/cvpr26-08a118cbd5f0.webpPK       x]Ldblñ  lñ  3           ¶@? dist/assets/batch500/cvpr26-095a954bb798-thumb.webpPK       x]l‚bô„¢ „¢ -           ¶ıp@ dist/assets/batch500/cvpr26-095a954bb798.webpPK      x]…úÔÊìõ  ìõ  3           ¶ÌD dist/assets/batch500/cvpr26-09c51ea3c27f-thumb.webpPK      x]‰%xà à -           ¶	
+E dist/assets/batch500/cvpr26-09c51ea3c27f.webpPK      /x]e¡ùìÔ  ìÔ  3           ¶4I dist/assets/batch500/cvpr26-0a7a73066f49-thumb.webpPK      /x]¯C¯6b€ b€ -           ¶qìI dist/assets/batch500/cvpr26-0a7a73066f49.webpPK      x]R‹»Ë      3           ¶mM dist/assets/batch500/cvpr26-0b549016dabb-thumb.webpPK      x]Œ·™?Ò Ò -           ¶ƒN dist/assets/batch500/cvpr26-0b549016dabb.webpPK      x]jÙc>ê ê 3           ¶ÔßP dist/assets/batch500/cvpr26-0c304e2d8595-thumb.webpPK      x]aÖ|–rÉ rÉ -           ¶ãQ dist/assets/batch500/cvpr26-0c304e2d8595.webpPK      .x]§å÷ê¨  ê¨  3           ¶Ì¬U dist/assets/batch500/cvpr26-0cb4d2c901ce-thumb.webpPK      .x]na}ù ù -           ¶VV dist/assets/batch500/cvpr26-0cb4d2c901ce.webpPK      x]T>…èè  èè  3           ¶âOY dist/assets/batch500/cvpr26-0d0a87d97d8b-thumb.webpPK      x]»h¿ğê ğê -           ¶9Z dist/assets/batch500/cvpr26-0d0a87d97d8b.webpPK      x]’ÊPø<l  <l  3           ¶V$_ dist/assets/batch500/cvpr26-0d8864a9a331-thumb.webpPK      x]#æ‚ æ‚ -           ¶ã_ dist/assets/batch500/cvpr26-0d8864a9a331.webpPK      2x]Æa2Ï  Ï  3           ¶b dist/assets/batch500/cvpr26-0e2af1000c47-thumb.webpPK      2x]xÓW,JÉ JÉ -           ¶õãb dist/assets/batch500/cvpr26-0e2af1000c47.webpPK      $x]Fm`Œÿ  Œÿ  3           ¶Š­f dist/assets/batch500/cvpr26-0e6c4ec28bcc-thumb.webpPK      $x]§LÙı: : -           ¶g­g dist/assets/batch500/cvpr26-0e6c4ec28bcc.webpPK      x]/^‹º¼æ  ¼æ  3           ¶Bèk dist/assets/batch500/cvpr26-0eeda616869a-thumb.webpPK      x]dµ5O6Î 6Î -           ¶OÏl dist/assets/batch500/cvpr26-0eeda616869a.webpPK      $x]10‰K¬–  ¬–  3           ¶Ğp dist/assets/batch500/cvpr26-109bdde64e1a-thumb.webpPK      $x]ÃHÅü¥ ü¥ -           ¶Í4q dist/assets/batch500/cvpr26-109bdde64e1a.webpPK      x]bŞPŞ  PŞ  3           ¶Ûs dist/assets/batch500/cvpr26-10d78425e77b-thumb.webpPK      x]‘AñIó ó -           ¶µ¹t dist/assets/batch500/cvpr26-10d78425e77b.webpPK      -x]Ÿ”ğ§I I 3           ¶­x dist/assets/batch500/cvpr26-12ef139d213b-thumb.webpPK      ,x]Ü·2¦ 2¦ -           ¶ÿöy dist/assets/batch500/cvpr26-12ef139d213b.webpPK      $x]¿{ ÷F  F  3           ¶| dist/assets/batch500/cvpr26-12f3e5dc4089-thumb.webpPK      $x]yNÁª‹ ª‹ -           ¶.€ dist/assets/batch500/cvpr26-12f3e5dc4089.webpPK      'x]ó4ô‚  ô‚  3           ¶º‚ dist/assets/batch500/cvpr26-131b4822e578-thumb.webpPK      'x]ô†a0	 0	 -           ¶M=ƒ dist/assets/batch500/cvpr26-131b4822e578.webpPK      x]Öõ\4y  4y  3           ¶ÈF… dist/assets/batch500/cvpr26-13267aa935be-thumb.webpPK      x]§÷0©8& 8& -           ¶MÀ… dist/assets/batch500/cvpr26-13267aa935be.webpPK      x]&5šÔµ  Ôµ  3           ¶Ğæ‡ dist/assets/batch500/cvpr26-1335e10695d0-thumb.webpPK      x]6ŠSG  -           ¶õœˆ dist/assets/batch500/cvpr26-1335e10695d0.webpPK      -x]d‚ÂUÒ}  Ò}  3           ¶Zº‹ dist/assets/batch500/cvpr26-13c7412914db-thumb.webpPK      -x]¿UĞú ú -           ¶}8Œ dist/assets/batch500/cvpr26-13c7412914db.webpPK      1x]¢¹£şšÙ  šÙ  3           ¶â2 dist/assets/batch500/cvpr26-1478c23d0a8e-thumb.webpPK      1x]UeüJ J -           ¶Í dist/assets/batch500/cvpr26-1478c23d0a8e.webpPK      +x]j¯°Œ  °Œ  3           ¶b“ dist/assets/batch500/cvpr26-14a19cd61f21-thumb.webpPK      +x]o&ìªŞ Ş -           ¶cœ“ dist/assets/batch500/cvpr26-14a19cd61f21.webpPK      -x]¡“Mº  º  3           ¶Œ¶• dist/assets/batch500/cvpr26-14d90c7593df-thumb.webpPK      -x]çqâeó ó -           ¶ñp– dist/assets/batch500/cvpr26-14d90c7593df.webpPK      x]î÷OÂ“  Â“  3           ¶@d™ dist/assets/batch500/cvpr26-158d83fad6cc-thumb.webpPK      x]i­Øªx ªx -           ¶Sø™ dist/assets/batch500/cvpr26-158d83fad6cc.webpPK      #x]|—Êf|»  |»  3           ¶Hqœ dist/assets/batch500/cvpr26-1593abeea0ef-thumb.webpPK      #x]ËÕü™Z Z -           ¶- dist/assets/batch500/cvpr26-1593abeea0ef.webpPK      x]Ÿ7)*  *  3           ¶º¼  dist/assets/batch500/cvpr26-15c4255ca1cd-thumb.webpPK      x]Qpv¦) ¦) -           ¶5<¡ dist/assets/batch500/cvpr26-15c4255ca1cd.webpPK      +x]ÃÜWRš  Rš  3           ¶&f£ dist/assets/batch500/cvpr26-15c4670cc385-thumb.webpPK      +x]‚vÁ`2f 2f -           ¶É ¤ dist/assets/batch500/cvpr26-15c4670cc385.webpPK      -x]†z$4´  4´  3           ¶Fg¦ dist/assets/batch500/cvpr26-168cce64dcb5-thumb.webpPK      -x]‡§Ö”p* p* -           ¶Ë§ dist/assets/batch500/cvpr26-168cce64dcb5.webpPK      *x]ı!&úŒ  úŒ  3           ¶†Fª dist/assets/batch500/cvpr26-1712ea5e13b9-thumb.webpPK      *x]§.z2v v -           ¶ÑÓª dist/assets/batch500/cvpr26-1712ea5e13b9.webpPK      /x]s®)P¡  P¡  3           ¶’Ú­ dist/assets/batch500/cvpr26-172d9118c07b-thumb.webpPK      /x]ìSxT xT -           ¶3|® dist/assets/batch500/cvpr26-172d9118c07b.webpPK      *x]H7·ÁV›  V›  3           ¶öĞ° dist/assets/batch500/cvpr26-1988e0d2ae47-thumb.webpPK      *x]ÔÊ!FdÄ dÄ -           ¶l± dist/assets/batch500/cvpr26-1988e0d2ae47.webpPK      0x]‚òš(. (. 3           ¶L1´ dist/assets/batch500/cvpr26-19e23299de36-thumb.webpPK      0x]Jì>|>k >k -           ¶Å_µ dist/assets/batch500/cvpr26-19e23299de36.webpPK      x]kÏ„b  „b  3           ¶NË¹ dist/assets/batch500/cvpr26-1a387cef2851-thumb.webpPK      x]œ°uq q -           ¶#.º dist/assets/batch500/cvpr26-1a387cef2851.webpPK      ,x]Øñİê€  ê€  3           ¶~Ÿ» dist/assets/batch500/cvpr26-1a6e7cc4d002-thumb.webpPK      ,x]6•üÔx Ôx -           ¶¹ ¼ dist/assets/batch500/cvpr26-1a6e7cc4d002.webpPK       x]*¡ŞO  ŞO  3           ¶Ø™¾ dist/assets/batch500/cvpr26-1a7341ca033f-thumb.webpPK       x]Yw¹jk jk -           ¶ê¾ dist/assets/batch500/cvpr26-1a7341ca033f.webpPK      (x]øÖp" " 3           ¶¼UÀ dist/assets/batch500/cvpr26-1a881b9b0739-thumb.webpPK      (x]á´š2Ò0 Ò0 -           ¶/gÁ dist/assets/batch500/cvpr26-1a881b9b0739.webpPK      )x]%MJS¶&  ¶&  3           ¶L˜Æ dist/assets/batch500/cvpr26-1a950fc3b25c-thumb.webpPK      )x]ï–„–  „–  -           ¶S¿Æ dist/assets/batch500/cvpr26-1a950fc3b25c.webpPK      0x]×	 t¬  t¬  3           ¶"VÇ dist/assets/batch500/cvpr26-1b73a9b4b1d6-thumb.webpPK      0x]»óìCF• F• -           ¶çÈ dist/assets/batch500/cvpr26-1b73a9b4b1d6.webpPK      /x]hõ?nj  nj  3           ¶x˜Ê dist/assets/batch500/cvpr26-1c1093f1533e-thumb.webpPK      /x]øF±	¦Û ¦Û -           ¶7Ë dist/assets/batch500/cvpr26-1c1093f1533e.webpPK      $x]-»õ¥Ì«  Ì«  3           ¶(ßÌ dist/assets/batch500/cvpr26-1c63aca33ec5-thumb.webpPK      $x]Æd«èª èª -           ¶E‹Í dist/assets/batch500/cvpr26-1c63aca33ec5.webpPK      x]åıFX’¢  ’¢  3           ¶x6Ò dist/assets/batch500/cvpr26-1c8f9dfc87b1-thumb.webpPK      x]|Ö¾E6C 6C -           ¶[ÙÒ dist/assets/batch500/cvpr26-1c8f9dfc87b1.webpPK      0x]-!ı8à à 3           ¶ÜÖ dist/assets/batch500/cvpr26-1ca358ade5c3-thumb.webpPK      0x]F…£†Ó †Ó -           ¶!× dist/assets/batch500/cvpr26-1ca358ade5c3.webpPK      2x]…éIF’†  ’†  3           ¶ŞôÛ dist/assets/batch500/cvpr26-1cd81cb6ad7e-thumb.webpPK      2x]-Ï”xÖR ÖR -           ¶Á{Ü dist/assets/batch500/cvpr26-1cd81cb6ad7e.webpPK      x]ƒq$Ê  Ê  3           ¶âÎŞ dist/assets/batch500/cvpr26-1cf488782e68-thumb.webpPK      x]ÈØbæÇ æÇ -           ¶ıNß dist/assets/batch500/cvpr26-1cf488782e68.webpPK      $x]GD»zŒÔ  ŒÔ  3           ¶.á dist/assets/batch500/cvpr26-1d107d5e79ed-thumb.webpPK      #x]–30¼Ø ¼Ø -           ¶ìá dist/assets/batch500/cvpr26-1d107d5e79ed.webpPK       x]¥|qpJI  JI  3           ¶Åå dist/assets/batch500/cvpr26-1d2bb6c123d7-thumb.webpPK       x]:
+W¨zU zU -           ¶­æ dist/assets/batch500/cvpr26-1d2bb6c123d7.webpPK      .x]àJÊŠê‹  ê‹  3           ¶rdç dist/assets/batch500/cvpr26-1d98b2e85ddc-thumb.webpPK      -x]aeïÑO O -           ¶­ğç dist/assets/batch500/cvpr26-1d98b2e85ddc.webpPK      $x]ÏæÊjj  jj  3           ¶@ê dist/assets/batch500/cvpr26-1dc14aa82c1e-thumb.webpPK      $x]=×_lÜ lÜ -           ¶Çªê dist/assets/batch500/cvpr26-1dc14aa82c1e.webpPK      +x] èoâc âc 3           ¶~‡ì dist/assets/batch500/cvpr26-1dcdd17fd0e5-thumb.webpPK      *x]ğ¬k¯‚) ‚) -           ¶±ëí dist/assets/batch500/cvpr26-1dcdd17fd0e5.webpPK      1x]÷dój$Æ  $Æ  3           ¶~õ dist/assets/batch500/cvpr26-1dd370640c76-thumb.webpPK      1x]½Z’fÍ fÍ -           ¶óÛõ dist/assets/batch500/cvpr26-1dd370640c76.webpPK      2x]J8SØ„ñ  „ñ  3           ¶¤©ù dist/assets/batch500/cvpr26-1e0cbff393d9-thumb.webpPK      2x]%ÌÊiÄ Ä -           ¶y›ú dist/assets/batch500/cvpr26-1e0cbff393d9.webpPK      .x]¹ı¼ê‰  ê‰  3           ¶ˆ¹ı dist/assets/batch500/cvpr26-1e365f915c58-thumb.webpPK      .x]:Œÿ›- - -           ¶ÃCş dist/assets/batch500/cvpr26-1e365f915c58.webpPK      +x]ÿÂ¶6^q  ^q  3           ¶q dist/assets/batch500/cvpr26-1ea04bf4eca6-thumb.webpPK      +x]åá’ ’ -           ¶Íâ dist/assets/batch500/cvpr26-1ea04bf4eca6.webpPK       x]V·Ñ
+ú†  ú†  3           ¶ªsdist/assets/batch500/cvpr26-205347eab4d5-thumb.webpPK       x]şáa¢ ¢ -           ¶õúdist/assets/batch500/cvpr26-205347eab4d5.webpPK      (x]°	ZLæù  æù  3           ¶âdist/assets/batch500/cvpr26-207d723a76c6-thumb.webpPK      'x]¦Ó˜BH BH -           ¶dist/assets/batch500/cvpr26-207d723a76c6.webpPK      x]ğ‰ˆÉ8 8 3           ¶¦O
+dist/assets/batch500/cvpr26-20912739a575-thumb.webpPK      x]VG|º |º -           ¶/ldist/assets/batch500/cvpr26-20912739a575.webpPK      &x]ûÑË@Š  @Š  3           ¶ö&dist/assets/batch500/cvpr26-209f68000ee7-thumb.webpPK      &x]¡¿(p: p: -           ¶‡±dist/assets/batch500/cvpr26-209f68000ee7.webpPK      ,x]Ç†­ØÖ  ØÖ  3           ¶Bìdist/assets/batch500/cvpr26-20b27f0954d8-thumb.webpPK      ,x]Š:~ˆ  ˆ  -           ¶kÃdist/assets/batch500/cvpr26-20b27f0954d8.webpPK      /x]‰*¯Â¨  Â¨  3           ¶>ädist/assets/batch500/cvpr26-222a25fb76cd-thumb.webpPK      /x]Ù¤ò­r r -           ¶Qdist/assets/batch500/cvpr26-222a25fb76cd.webpPK      +x]#m"jjŒ  jŒ  3           ¶Ÿdist/assets/batch500/cvpr26-225d0338321d-thumb.webpPK      +x]LO¤¶¦I ¦I -           ¶É+dist/assets/batch500/cvpr26-225d0338321d.webpPK      'x]ûtG›LN  LN  3           ¶ºu dist/assets/batch500/cvpr26-22ac7b885f73-thumb.webpPK      &x]6íd’$ ’$ -           ¶WÄ dist/assets/batch500/cvpr26-22ac7b885f73.webpPK      -x]±`{6 6 3           ¶4é!dist/assets/batch500/cvpr26-232637e80ec7-thumb.webpPK      -x]lx²Œ Œ -           ¶»ö"dist/assets/batch500/cvpr26-232637e80ec7.webpPK      x]Å3ÖØÀ  ØÀ  3           ¶’'dist/assets/batch500/cvpr26-234c2237c5fa-thumb.webpPK      x]õïs2Õ 2Õ -           ¶»Ñ'dist/assets/batch500/cvpr26-234c2237c5fa.webpPK      )x]µq” P   P  3           ¶8§+dist/assets/batch500/cvpr26-241ede22b746-thumb.webpPK      )x]Euû1 1 -           ¶©÷+dist/assets/batch500/cvpr26-241ede22b746.webpPK      2x]Áp.Õ$w  $w  3           ¶ )-dist/assets/batch500/cvpr26-24e27694179c-thumb.webpPK      2x]y´¸®
+ 
+ -           ¶u -dist/assets/batch500/cvpr26-24e27694179c.webpPK      %x]¦†OXÒa  Òa  3           ¶Ê¥/dist/assets/batch500/cvpr26-250927cf6443-thumb.webpPK      %x]B–éu  -           ¶í0dist/assets/batch500/cvpr26-250927cf6443.webpPK      x]—ìBdì7 ì7 3           ¶L–1dist/assets/batch500/cvpr26-25a55a055f64-thumb.webpPK      x]î`JµÒ¨ Ò¨ -           ¶‰Î2dist/assets/batch500/cvpr26-25a55a055f64.webpPK      &x]¿Ûœ¼  ¼  3           ¶¦w8dist/assets/batch500/cvpr26-26db60a1cc4c-thumb.webpPK      &x]Í„`•B) B) -           ¶49dist/assets/batch500/cvpr26-26db60a1cc4c.webpPK      &x]d‰C.Ô›  Ô›  3           ¶ ]<dist/assets/batch500/cvpr26-275b5aac9b8d-thumb.webpPK      &x]›OÉ\´ \´ -           ¶Åù<dist/assets/batch500/cvpr26-275b5aac9b8d.webpPK      "x]óßbà à 3           ¶l®?dist/assets/batch500/cvpr26-27a48830b75e-thumb.webpPK      !x]×Ø˜~ ˜~ -           ¶µ@dist/assets/batch500/cvpr26-27a48830b75e.webpPK      x]ÿíõÆœ  Æœ  3           ¶€4Edist/assets/batch500/cvpr26-28167c45a93c-thumb.webpPK      x]‘¬<¼Z ¼Z -           ¶—ÑEdist/assets/batch500/cvpr26-28167c45a93c.webpPK      !x]ÆÕyÚˆ  Úˆ  3           ¶,Hdist/assets/batch500/cvpr26-2a383d9bb0aa-thumb.webpPK      !x]$cøãLN LN -           ¶ÉµHdist/assets/batch500/cvpr26-2a383d9bb0aa.webpPK      *x]«R“DÉ  DÉ  3           ¶`Kdist/assets/batch500/cvpr26-2a56553b753f-thumb.webpPK      *x]šıÿË`ñ `ñ -           ¶õÍKdist/assets/batch500/cvpr26-2a56553b753f.webpPK      x]±“Ñ”ú  ”ú  3           ¶ ¿Odist/assets/batch500/cvpr26-2a755e70d512-thumb.webpPK      x]Oğó]ğ: ğ: -           ¶…ºPdist/assets/batch500/cvpr26-2a755e70d512.webpPK      %x]ÿ¦?zr  zr  3           ¶ÀõTdist/assets/batch500/cvpr26-2b208a25d78f-thumb.webpPK      %x]NN‹"Ã "Ã -           ¶‹hUdist/assets/batch500/cvpr26-2b208a25d78f.webpPK      &x]ÉæÍÔ†y  †y  3           ¶ø+Wdist/assets/batch500/cvpr26-2bd8e988ac34-thumb.webpPK      %x]W†Ä. . -           ¶Ï¥Wdist/assets/batch500/cvpr26-2bd8e988ac34.webpPK      -x]—¬²ÚœÅ  œÅ  3           ¶H¹Ydist/assets/batch500/cvpr26-2c7c74e9d685-thumb.webpPK      -x]€™üÌ; Ì; -           ¶5Zdist/assets/batch500/cvpr26-2c7c74e9d685.webpPK      ,x].Gğ¥  ğ¥  3           ¶L»]dist/assets/batch500/cvpr26-2cc8924ed710-thumb.webpPK      ,x]Msüü¶ ¶ -           ¶a^dist/assets/batch500/cvpr26-2cc8924ed710.webpPK      x]3¹Æ¡>7  >7  3           ¶~adist/assets/batch500/cvpr26-2d8180c1eca6-thumb.webpPK      x]ç„.lé  lé  -           ¶¶adist/assets/batch500/cvpr26-2d8180c1eca6.webpPK      x]Ãµ¢-,–  ,–  3           ¶ÔŸbdist/assets/batch500/cvpr26-2e064de47d12-thumb.webpPK      x]:p¬ƒ ¬ƒ -           ¶Q6cdist/assets/batch500/cvpr26-2e064de47d12.webpPK      ,x]³]ôğ˜I  ˜I  3           ¶Hºedist/assets/batch500/cvpr26-2e0c637f6217-thumb.webpPK      ,x]„"4æ æ -           ¶1fdist/assets/batch500/cvpr26-2e0c637f6217.webpPK      /x]8"³JXF XF 3           ¶bgdist/assets/batch500/cvpr26-2ea546b2fc99-thumb.webpPK      /x]ÕGšÀ–| –| -           ¶fhdist/assets/batch500/cvpr26-2ea546b2fc99.webpPK      x] ˆ@…r@  r@  3           ¶ìâmdist/assets/batch500/cvpr26-2f02639969db-thumb.webpPK      x]<	ë´ ´ -           ¶¯#ndist/assets/batch500/cvpr26-2f02639969db.webpPK      -x]»(0°ŠU  ŠU  3           ¶®%odist/assets/batch500/cvpr26-30299012460c-thumb.webpPK      -x]C´¦K K -           ¶‰{odist/assets/batch500/cvpr26-30299012460c.webpPK      "x]võüÜ’Ê  ’Ê  3           ¶àÆpdist/assets/batch500/cvpr26-310fbc7d6623-thumb.webpPK      "x]Âsg¢_ ¢_ -           ¶Ã‘qdist/assets/batch500/cvpr26-310fbc7d6623.webpPK      +x]¬ÍÔ²²µ  ²µ  3           ¶°ñtdist/assets/batch500/cvpr26-31a5d996d652-thumb.webpPK      +x]ŠÑ¹  -           ¶³§udist/assets/batch500/cvpr26-31a5d996d652.webpPK      )x]§Xlà(¹  (¹  3           ¶ ®xdist/assets/batch500/cvpr26-31c90e297f48-thumb.webpPK      )x]5<"£j j -           ¶ygydist/assets/batch500/cvpr26-31c90e297f48.webpPK      x]!·ô|Í  |Í  3           ¶.z|dist/assets/batch500/cvpr26-32cd1072b7ab-thumb.webpPK      x]iÌK†³ †³ -           ¶ûG}dist/assets/batch500/cvpr26-32cd1072b7ab.webpPK      'x]@ÍoÄù  Äù  3           ¶Ìû€dist/assets/batch500/cvpr26-335745f618b4-thumb.webpPK      &x]!÷<Jİ Jİ -           ¶áõdist/assets/batch500/cvpr26-335745f618b4.webpPK      "x]ÇuzXw  Xw  3           ¶vÓ†dist/assets/batch500/cvpr26-33b0906d47a2-thumb.webpPK      "x]Í1(á (á -           ¶K‡dist/assets/batch500/cvpr26-33b0906d47a2.webpPK      )x]æôÀ%<  <  3           ¶’,‰dist/assets/batch500/cvpr26-33e17c020c51-thumb.webpPK      )x]±¼ª{ { -           ¶½‰dist/assets/batch500/cvpr26-33e17c020c51.webpPK      (x]>(Ñ1
+ 
+ 3           ¶z8Œdist/assets/batch500/cvpr26-349fc0b1fa65-thumb.webpPK      (x]ç ğ ğ -           ¶ÕWdist/assets/batch500/cvpr26-349fc0b1fa65.webpPK      .x]jÎ‰úFÅ  FÅ  3           ¶¾H“dist/assets/batch500/cvpr26-34b8df2546c3-thumb.webpPK      .x]Çæ[$Ì] Ì] -           ¶U”dist/assets/batch500/cvpr26-34b8df2546c3.webpPK      x]Î¢N  ¢N  3           ¶ll—dist/assets/batch500/cvpr26-34bf647d890d-thumb.webpPK      x]O­ã)>) >) -           ¶_»—dist/assets/batch500/cvpr26-34bf647d890d.webpPK      (x]Ñ—e.j .j 3           ¶èä˜dist/assets/batch500/cvpr26-34eed49d4a9c-thumb.webpPK      (x]Ãè¬¦¹ ¦¹ -           ¶gOšdist/assets/batch500/cvpr26-34eed49d4a9c.webpPK      x]hÓw¬Y  ¬Y  3           ¶X	¡dist/assets/batch500/cvpr26-3598682443ce-thumb.webpPK      x]UI^{PE PE -           ¶Uc¡dist/assets/batch500/cvpr26-3598682443ce.webpPK      !x]—>pëô  ô  3           ¶ğ¨¢dist/assets/batch500/cvpr26-35a165ca9381-thumb.webpPK      !x]CW"DdH dH -           ¶O£dist/assets/batch500/cvpr26-35a165ca9381.webpPK      0x]B²ª†  †  3           ¶şå§dist/assets/batch500/cvpr26-367677618c87-thumb.webpPK      0x]ûŞSİ2 2 -           ¶Õg¨dist/assets/batch500/cvpr26-367677618c87.webpPK      x]P[Ì›  Ì›  3           ¶&šªdist/assets/batch500/cvpr26-368e4831d5e5-thumb.webpPK      x]‘[/
+K 
+K -           ¶C6«dist/assets/batch500/cvpr26-368e4831d5e5.webpPK      "x][_qÄ
+d  
+d  3           ¶˜­dist/assets/batch500/cvpr26-373ae1c03255-thumb.webpPK      "x]ÚQV”ã ”ã -           ¶óå­dist/assets/batch500/cvpr26-373ae1c03255.webpPK      x]:Ë~¶  ~¶  3           ¶ÒÉ¯dist/assets/batch500/cvpr26-37d6f8108a1e-thumb.webpPK      x]L®7€l l -           ¶¡€°dist/assets/batch500/cvpr26-37d6f8108a1e.webpPK      *x]<ÄPm­  ­  3           ¶X…³dist/assets/batch500/cvpr26-37d7d7409cdf-thumb.webpPK      )x]!òÅ*İ *İ -           ¶µ2´dist/assets/batch500/cvpr26-37d7d7409cdf.webpPK      /x]3ÎZj  j  3           ¶*·dist/assets/batch500/cvpr26-3924b216b7ca-thumb.webpPK      /x]]è»vÔò Ôò -           ¶‹z·dist/assets/batch500/cvpr26-3924b216b7ca.webpPK      x]§®Ch¨  ¨  3           ¶ªm¹dist/assets/batch500/cvpr26-394165b01217-thumb.webpPK      x]v2x ?  ? -           ¶ºdist/assets/batch500/cvpr26-394165b01217.webpPK      x]ËIôtì›  ì›  3           ¶ V½dist/assets/batch500/cvpr26-39c79b6b46e1-thumb.webpPK      x]
+şeÖ® Ö® -           ¶=ò½dist/assets/batch500/cvpr26-39c79b6b46e1.webpPK      0x]w—LÜ¼«  ¼«  3           ¶^¡Àdist/assets/batch500/cvpr26-3b8a2ebbec82-thumb.webpPK      0x]”ôe e -           ¶kMÁdist/assets/batch500/cvpr26-3b8a2ebbec82.webpPK      .x]‚›ÈÌú  Ìú  3           ¶Ğ²Ädist/assets/batch500/cvpr26-3bae575a5f87-thumb.webpPK      .x]½)ÒRƒ Rƒ -           ¶í­Ådist/assets/batch500/cvpr26-3bae575a5f87.webpPK      'x]›¦eH¨¤  ¨¤  3           ¶Š1Êdist/assets/batch500/cvpr26-3be6829c795e-thumb.webpPK      'x]WÃùÆ’ Æ’ -           ¶ƒÖÊdist/assets/batch500/cvpr26-3be6829c795e.webpPK      ,x]w§Q{ş¶  ş¶  3           ¶”iÍdist/assets/batch500/cvpr26-3c61659b6899-thumb.webpPK      ,x]ƒç™MD\ D\ -           ¶ã Îdist/assets/batch500/cvpr26-3c61659b6899.webpPK      #x]‰"‚î‰  î‰  3           ¶r}Ñdist/assets/batch500/cvpr26-3c6d527675bf-thumb.webpPK      #x]aÂ8P 8P -           ¶±Òdist/assets/batch500/cvpr26-3c6d527675bf.webpPK      %x]r*½oS  S  3           ¶4XÔdist/assets/batch500/cvpr26-3c7af9c23700-thumb.webpPK      %x]Ú†«Êc Êc -           ¶¬Ôdist/assets/batch500/cvpr26-3c7af9c23700.webpPK      x]*¶É!ÖY  ÖY  3           ¶*Ödist/assets/batch500/cvpr26-3d2e27c0b4b3-thumb.webpPK      x]Xïúàu àu -           ¶QjÖdist/assets/batch500/cvpr26-3d2e27c0b4b3.webpPK      x]Ï×où  ù  3           ¶|à×dist/assets/batch500/cvpr26-3db875f45686-thumb.webpPK      x]òxŠøµ µ -           ¶]ÚØdist/assets/batch500/cvpr26-3db875f45686.webpPK      /x]_òI×Ô  Ô  3           ¶¾İdist/assets/batch500/cvpr26-3eeb66c65a04-thumb.webpPK      /x]ó=OŠôA ôA -           ¶ã-Şdist/assets/batch500/cvpr26-3eeb66c65a04.webpPK      x]öğ…À À 3           ¶"pàdist/assets/batch500/cvpr26-400a09233dc6-thumb.webpPK      x]°Dë±× × -           ¶3ádist/assets/batch500/cvpr26-400a09233dc6.webpPK      x]vMO¨„Ï  „Ï  3           ¶Œdædist/assets/batch500/cvpr26-4035dbfa0af0-thumb.webpPK      x]µ’cF2Ë 2Ë -           ¶a4çdist/assets/batch500/cvpr26-4035dbfa0af0.webpPK      %x]ÖjsªLË  LË  3           ¶Şÿêdist/assets/batch500/cvpr26-419f0feea1b2-thumb.webpPK      %x]õÉLÆØ ÆØ -           ¶{Ëëdist/assets/batch500/cvpr26-419f0feea1b2.webpPK      x]Gªå|Œ[  Œ[  3           ¶Œ¤ïdist/assets/batch500/cvpr26-41ffb66d6727-thumb.webpPK      x]±Bî¸Ï ¸Ï -           ¶i ğdist/assets/batch500/cvpr26-41ffb66d6727.webpPK      &x]dÑ´Ì,­  ,­  3           ¶lĞñdist/assets/batch500/cvpr26-4212e70ee43f-thumb.webpPK      &x]»K¸<HÌ HÌ -           ¶é}òdist/assets/batch500/cvpr26-4212e70ee43f.webpPK      -x]Ëóf<£  <£  3           ¶|Jõdist/assets/batch500/cvpr26-42590a5a0128-thumb.webpPK      -x]%·ïÌä Ìä -           ¶	îõdist/assets/batch500/cvpr26-42590a5a0128.webpPK      (x]LŞ_0‰  0‰  3           ¶ Óødist/assets/batch500/cvpr26-427424aaf035-thumb.webpPK      (x]gEó®b ®b -           ¶¡\ùdist/assets/batch500/cvpr26-427424aaf035.webpPK      "x]ù\è  \è  3           ¶š¿ûdist/assets/batch500/cvpr26-42b7a58ef007-thumb.webpPK      "x]êøµ¹ŒÏ ŒÏ -           ¶G¨üdist/assets/batch500/cvpr26-42b7a58ef007.webpPK      (x]œàüˆ˜  ˆ˜  3           ¶x dist/assets/batch500/cvpr26-433c6807f4ab-thumb.webpPK      (x]ûx•ú’ ’ -           ¶÷dist/assets/batch500/cvpr26-433c6807f4ab.webpPK      .x]×€Ûì  ì  3           ¶Ôdist/assets/batch500/cvpr26-43843d1cc730-thumb.webpPK      .x]ÆiD¹ƒ ƒ -           ¶ dist/assets/batch500/cvpr26-43843d1cc730.webpPK      x] ÔO¤Š  ¤Š  3           ¶n#	dist/assets/batch500/cvpr26-43b8537ab0bf-thumb.webpPK      x]±Şå  -           ¶c®	dist/assets/batch500/cvpr26-43b8537ab0bf.webpPK      +x]Ï½Õp p 3           ¶>Çdist/assets/batch500/cvpr26-43bf4279a03a-thumb.webpPK      +x]8¤N‚ N‚ -           ¶ÿÈdist/assets/batch500/cvpr26-43bf4279a03a.webpPK      x]:…–j³  j³  3           ¶˜Kdist/assets/batch500/cvpr26-43cfd93909f7-thumb.webpPK      x]O™şÆ. Æ. -           ¶Sÿdist/assets/batch500/cvpr26-43cfd93909f7.webpPK      x]ØÚpÒª  Òª  3           ¶d.dist/assets/batch500/cvpr26-43fa0ae3ca25-thumb.webpPK      x]ø8t î  î -           ¶‡Ùdist/assets/batch500/cvpr26-43fa0ae3ca25.webpPK      $x]ø‡Æè¦K  ¦K  3           ¶ÒÇdist/assets/batch500/cvpr26-440df6608cb3-thumb.webpPK      $x]º-¶ÒL ÒL -           ¶Édist/assets/batch500/cvpr26-440df6608cb3.webpPK      'x]F¦lüš  üš  3           ¶æ`dist/assets/batch500/cvpr26-44c2c6812b92-thumb.webpPK      'x]„#•T,g ,g -           ¶3üdist/assets/batch500/cvpr26-44c2c6812b92.webpPK      -x] Â—  —  3           ¶ªcdist/assets/batch500/cvpr26-451069e29476-thumb.webpPK      -x]J{€xÔŠ ÔŠ -           ¶‹ûdist/assets/batch500/cvpr26-451069e29476.webpPK      x]n†ï,O  ,O  3           ¶ª† dist/assets/batch500/cvpr26-4576aaa90a87-thumb.webpPK      x]YXR XR -           ¶'Ö dist/assets/batch500/cvpr26-4576aaa90a87.webpPK      )x]ñI^N  N  3           ¶Ê("dist/assets/batch500/cvpr26-4626c66f7653-thumb.webpPK      )x]²UWÊ|* |* -           ¶©w"dist/assets/batch500/cvpr26-4626c66f7653.webpPK      .x]«ÙSàŠ  Š  3           ¶p¢#dist/assets/batch500/cvpr26-4734f966f25f-thumb.webpPK      .x]\-5B B -           ¶Û,$dist/assets/batch500/cvpr26-4734f966f25f.webpPK      0x]^ú	$Ä³  Ä³  3           ¶¶o&dist/assets/batch500/cvpr26-489eb835cac1-thumb.webpPK      0x].˜Æ¾ Æ¾ -           ¶Ë#'dist/assets/batch500/cvpr26-489eb835cac1.webpPK      0x],§lóş•  ş•  3           ¶Üâ)dist/assets/batch500/cvpr26-48ccafb4f03b-thumb.webpPK      0x]M¥9¾§ ¾§ -           ¶+y*dist/assets/batch500/cvpr26-48ccafb4f03b.webpPK      x]Å5¼Ä    3           ¶4!-dist/assets/batch500/cvpr26-493d3088b3c0-thumb.webpPK      x]‚Æ'z€D €D -           ¶‡®-dist/assets/batch500/cvpr26-493d3088b3c0.webpPK      )x]Û,‹&ò1  ò1  3           ¶Ró/dist/assets/batch500/cvpr26-49a0837e22f6-thumb.webpPK      )x]~:Ò_Ì§  Ì§  -           ¶•%0dist/assets/batch500/cvpr26-49a0837e22f6.webpPK      x]GÌ©S<^ <^ 3           ¶¬Í0dist/assets/batch500/cvpr26-49af5ca4edac-thumb.webpPK      x]ãIÙ®â ®â -           ¶9,2dist/assets/batch500/cvpr26-49af5ca4edac.webpPK      x]è˜•  •  3           ¶28dist/assets/batch500/cvpr26-49d5f49c6e87-thumb.webpPK      x]†‰›ú¹ ú¹ -           ¶¥8dist/assets/batch500/cvpr26-49d5f49c6e87.webpPK      +x][1ÚÜ·  Ü·  3           ¶V_;dist/assets/batch500/cvpr26-4a70c4ff8e94-thumb.webpPK      +x]×&|¾Z ¾Z -           ¶ƒ<dist/assets/batch500/cvpr26-4a70c4ff8e94.webpPK      1x]:q³ÉĞ@  Ğ@  3           ¶Œr?dist/assets/batch500/cvpr26-4ad66d604a44-thumb.webpPK      1x] ß_
+â, â, -           ¶­³?dist/assets/batch500/cvpr26-4ad66d604a44.webpPK      1x]¸<
+"`  "`  3           ¶Úà@dist/assets/batch500/cvpr26-4b00bfe5ac3d-thumb.webpPK      1x]C¤çşÒ¨ Ò¨ -           ¶MAAdist/assets/batch500/cvpr26-4b00bfe5ac3d.webpPK      0x]{øñ™€]  €]  3           ¶jêBdist/assets/batch500/cvpr26-4b02d2952577-thumb.webpPK      0x]ˆèŠBş\ ş\ -           ¶;HCdist/assets/batch500/cvpr26-4b02d2952577.webpPK      x]şYÆS¬ú  ¬ú  3           ¶„¥Ddist/assets/batch500/cvpr26-4b4d9d7de469-thumb.webpPK      x]™I'ç¦ ¦ -           ¶ Edist/assets/batch500/cvpr26-4b4d9d7de469.webpPK      x]”úÁ’rĞ  rĞ  3           ¶jGIdist/assets/batch500/cvpr26-4d245653b8a1-thumb.webpPK      x]­Rşøò ò -           ¶-Jdist/assets/batch500/cvpr26-4d245653b8a1.webpPK      *x]Íˆ®/ä›  ä›  3           ¶j8Mdist/assets/batch500/cvpr26-4f0af0b9dac6-thumb.webpPK      *x]ü<§•°" °" -           ¶ŸÔMdist/assets/batch500/cvpr26-4f0af0b9dac6.webpPK      x]Åş¢`"¹  "¹  3           ¶š÷Pdist/assets/batch500/cvpr26-4fb7842028b8-thumb.webpPK      x]HûìLm Lm -           ¶±Qdist/assets/batch500/cvpr26-4fb7842028b8.webpPK      +x]–äyh…  h…  3           ¶¤Udist/assets/batch500/cvpr26-4ff37da86a0d-thumb.webpPK      +x]\ì‚U  -           ¶]¤Udist/assets/batch500/cvpr26-4ff37da86a0d.webpPK      #x]§ªÙ¡  ¡  3           ¶º¿Wdist/assets/batch500/cvpr26-50124351f6cc-thumb.webpPK      #x]çm)ê\È \È -           ¶aXdist/assets/batch500/cvpr26-50124351f6cc.webpPK      'x]ù]”4€  €  3           ¶¸)[dist/assets/batch500/cvpr26-51e90f31b99e-thumb.webpPK      'x]¼†G‘Êª Êª -           ¶‰¹[dist/assets/batch500/cvpr26-51e90f31b99e.webpPK      *x]løåûšp  šp  3           ¶d^dist/assets/batch500/cvpr26-5230df413e45-thumb.webpPK      *x]¨ñGÔü Ôü -           ¶‰Õ^dist/assets/batch500/cvpr26-5230df413e45.webpPK      'x]üı"<æu  æu  3           ¶¨Ò`dist/assets/batch500/cvpr26-52e7a2b5cee9-thumb.webpPK      'x]ll!ª”µ ”µ -           ¶ßHadist/assets/batch500/cvpr26-52e7a2b5cee9.webpPK      2x]¸§Ö£X©  X©  3           ¶¾şbdist/assets/batch500/cvpr26-53000bf30a17-thumb.webpPK      2x]ÚÊJL€Ï €Ï -           ¶g¨cdist/assets/batch500/cvpr26-53000bf30a17.webpPK      *x] \v¬®Ú  ®Ú  3           ¶2xfdist/assets/batch500/cvpr26-53a0cac3c3b2-thumb.webpPK      *x]…œçxÄã Äã -           ¶1Sgdist/assets/batch500/cvpr26-53a0cac3c3b2.webpPK      /x]9–Œb¦”  ¦”  3           ¶@7kdist/assets/batch500/cvpr26-5436669de71b-thumb.webpPK      /x]µ›º|Xb Xb -           ¶7Ìkdist/assets/batch500/cvpr26-5436669de71b.webpPK      /x][pñ > > 3           ¶Ú.ndist/assets/batch500/cvpr26-5485c3ca5b7f-thumb.webpPK      /x]-Î"¢k ¢k -           ¶iLodist/assets/batch500/cvpr26-5485c3ca5b7f.webpPK      /x]CSóF
+˜  
+˜  3           ¶V¸sdist/assets/batch500/cvpr26-5565fdc69604-thumb.webpPK      /x]Ü?cwZÊ ZÊ -           ¶±Ptdist/assets/batch500/cvpr26-5565fdc69604.webpPK      #x]ì>6L…  L…  3           ¶Vwdist/assets/batch500/cvpr26-556bc3d417cb-thumb.webpPK      #x]O4kBU U -           ¶ó wdist/assets/batch500/cvpr26-556bc3d417cb.webpPK      +x]Á<LÁ(u  (u  3           ¶Zöydist/assets/batch500/cvpr26-564995a33f23-thumb.webpPK      +x]02¤Îà Îà -           ¶Ókzdist/assets/batch500/cvpr26-564995a33f23.webpPK      x]ğ‚F„î=  î=  3           ¶ìL|dist/assets/batch500/cvpr26-57bf90406796-thumb.webpPK      x]CÜaJXû  Xû  -           ¶+‹|dist/assets/batch500/cvpr26-57bf90406796.webpPK      -x]†•ŞüzŠ  zŠ  3           ¶Î†}dist/assets/batch500/cvpr26-5a2a6bc794a7-thumb.webpPK      -x]\ÿ~Ğô Ğô -           ¶™~dist/assets/batch500/cvpr26-5a2a6bc794a7.webpPK      -x]Æ4úµè  è  3           ¶´€dist/assets/batch500/cvpr26-5a751c35fa6d-thumb.webpPK      -x]Úm,Ğ¬ ¬ -           ¶í”€dist/assets/batch500/cvpr26-5a751c35fa6d.webpPK      'x]Iõ.‚2—  2—  3           ¶ä3ƒdist/assets/batch500/cvpr26-5abebc94e8cf-thumb.webpPK      'x]†T”’> ’> -           ¶gËƒdist/assets/batch500/cvpr26-5abebc94e8cf.webpPK      x]éàî°|?  |?  3           ¶D
+†dist/assets/batch500/cvpr26-5b89de7d9f73-thumb.webpPK      x]‹ÎA¶– – -           ¶J†dist/assets/batch500/cvpr26-5b89de7d9f73.webpPK      1x]Ÿ{¢*§  *§  3           ¶òY‡dist/assets/batch500/cvpr26-5b95897fe97c-thumb.webpPK      1x]¦Nl  -           ¶mˆdist/assets/batch500/cvpr26-5b95897fe97c.webpPK      ,x]ïtèYj…  j…  3           ¶Ò‹dist/assets/batch500/cvpr26-5c2be8c01a75-thumb.webpPK      ,x]²'¸p™ p™ -           ¶¢‹dist/assets/batch500/cvpr26-5c2be8c01a75.webpPK      )x]ÔÄƒ+X£  X£  3           ¶H<dist/assets/batch500/cvpr26-5c3a0e7fc6f6-thumb.webpPK      )x]!UXèÜz Üz -           ¶ñßdist/assets/batch500/cvpr26-5c3a0e7fc6f6.webpPK      0x]Oµ7Nl  Nl  3           ¶[‘dist/assets/batch500/cvpr26-5d5c8a714fab-thumb.webpPK      0x]÷Ó…  -           ¶·Ç‘dist/assets/batch500/cvpr26-5d5c8a714fab.webpPK       x]²B®¼  ¼  3           ¶ã“dist/assets/batch500/cvpr26-5ec3352cdd6f-thumb.webpPK       x]‰G¬»2 2 -           ¶‰Ÿ”dist/assets/batch500/cvpr26-5ec3352cdd6f.webpPK      .x]´›A¨›  ¨›  3           ¶¿˜dist/assets/batch500/cvpr26-5f733d7a874b-thumb.webpPK      .x]¸Ğ(>® >® -           ¶ÿZ™dist/assets/batch500/cvpr26-5f733d7a874b.webpPK      /x]NéI¨Ã  ¨Ã  3           ¶ˆ	œdist/assets/batch500/cvpr26-6013448ea870-thumb.webpPK      /x]¿ZŒN N -           ¶Íœdist/assets/batch500/cvpr26-6013448ea870.webpPK      &x]w¶†âµ  âµ  3           ¶ŞŸdist/assets/batch500/cvpr26-6026657c6912-thumb.webpPK      &x]á²0°# °# -           ¶M” dist/assets/batch500/cvpr26-6026657c6912.webpPK      !x]á›á¿ìœ  ìœ  3           ¶H¸£dist/assets/batch500/cvpr26-60c50560d3b4-thumb.webpPK      !x]å­ŸGªâ ªâ -           ¶…U¤dist/assets/batch500/cvpr26-60c50560d3b4.webpPK      1x]¯%JP<O  <O  3           ¶z8§dist/assets/batch500/cvpr26-6179b93e2578-thumb.webpPK      1x]tØ*@Q @Q -           ¶ˆ§dist/assets/batch500/cvpr26-6179b93e2578.webpPK      x]¯3MˆîÒ  îÒ  3           ¶’Ù¨dist/assets/batch500/cvpr26-61d5c60d0d48-thumb.webpPK      x]õáú¹ ú¹ -           ¶Ñ¬©dist/assets/batch500/cvpr26-61d5c60d0d48.webpPK      1x]Ò›‚¹¤  ¤  3           ¶g­dist/assets/batch500/cvpr26-6318db9111e4-thumb.webpPK      1x]ÆòddpŒ pŒ -           ¶®dist/assets/batch500/cvpr26-6318db9111e4.webpPK      x]İ ¢œV¡  V¡  3           ¶:˜°dist/assets/batch500/cvpr26-6467d66ece7b-thumb.webpPK      x]}Vhº• º• -           ¶á9±dist/assets/batch500/cvpr26-6467d66ece7b.webpPK      !x],½2< S   S  3           ¶æÏ´dist/assets/batch500/cvpr26-65bd691cfda5-thumb.webpPK      !x]èë† † -           ¶W#µdist/assets/batch500/cvpr26-65bd691cfda5.webpPK      !x]v–ìG°¯  °¯  3           ¶¶©¶dist/assets/batch500/cvpr26-66405392b057-thumb.webpPK      !x]:o—l l -           ¶·Y·dist/assets/batch500/cvpr26-66405392b057.webpPK      )x]¢Í pİ  pİ  3           ¶nsºdist/assets/batch500/cvpr26-665ae48e32c7-thumb.webpPK      )x].1s1d• d• -           ¶/Q»dist/assets/batch500/cvpr26-665ae48e32c7.webpPK      !x]|‘q;–Ò  –Ò  3           ¶Şæ¿dist/assets/batch500/cvpr26-67779b0743cd-thumb.webpPK      !x]İÑ¸Jˆ ˆ -           ¶Å¹Àdist/assets/batch500/cvpr26-67779b0743cd.webpPK      "x]ÄÇæ«â‡  â‡  3           ¶˜ÓÃdist/assets/batch500/cvpr26-677bd80da11e-thumb.webpPK      "x]Òy¶Ö¸ Ö¸ -           ¶Ë[Ädist/assets/batch500/cvpr26-677bd80da11e.webpPK      2x]IùMé  é  3           ¶ìÇdist/assets/batch500/cvpr26-67bde04ef222-thumb.webpPK      2x]G08£ 8£ -           ¶QşÇdist/assets/batch500/cvpr26-67bde04ef222.webpPK      ,x]<€xtP  tP  3           ¶Ô¡Ìdist/assets/batch500/cvpr26-67e996897c81-thumb.webpPK      ,x]³Y’"F "F -           ¶™òÌdist/assets/batch500/cvpr26-67e996897c81.webpPK      x]¯¬¸¿‚I  ‚I  3           ¶9Îdist/assets/batch500/cvpr26-67ec47d2299b-thumb.webpPK      x]8ö¶¸|C |C -           ¶Ù‚Îdist/assets/batch500/cvpr26-67ec47d2299b.webpPK      x]_M'\Ø£  Ø£  3           ¶ ÆÏdist/assets/batch500/cvpr26-6811a6da9cbd-thumb.webpPK      x]“ê½BQ BQ -           ¶ÉjĞdist/assets/batch500/cvpr26-6811a6da9cbd.webpPK      "x]
+2t˜Û  ˜Û  3           ¶V¼Òdist/assets/batch500/cvpr26-682f11327cc7-thumb.webpPK      "x]ƒÜ18. 8. -           ¶?˜Ódist/assets/batch500/cvpr26-682f11327cc7.webpPK      x]ŒšåáfŒ  fŒ  3           ¶ÂÆ×dist/assets/batch500/cvpr26-69164d3a735a-thumb.webpPK      x]Z—8eº• º• -           ¶ySØdist/assets/batch500/cvpr26-69164d3a735a.webpPK      0x]üŸ¼	Pl  Pl  3           ¶~éÚdist/assets/batch500/cvpr26-69493b65d84b-thumb.webpPK      0x]XóìÖ ìÖ -           ¶VÛdist/assets/batch500/cvpr26-69493b65d84b.webpPK      /x]ZƒÁhª  hª  3           ¶V-İdist/assets/batch500/cvpr26-69593e5e8543-thumb.webpPK      /x]ÄÔÊô Êô -           ¶Øİdist/assets/batch500/cvpr26-69593e5e8543.webpPK      x](6ÜìË  ìË  3           ¶$Íàdist/assets/batch500/cvpr26-698a63d9e249-thumb.webpPK      x]Î”v– – -           ¶a™ádist/assets/batch500/cvpr26-698a63d9e249.webpPK      #x]Ó©Sù(P  (P  3           ¶Ê/ådist/assets/batch500/cvpr26-69bac53e6c04-thumb.webpPK      #x]£¼ƒàlF lF -           ¶C€ådist/assets/batch500/cvpr26-69bac53e6c04.webpPK      $x]P;ƒ²b®  b®  3           ¶úÆædist/assets/batch500/cvpr26-6a06c09e1795-thumb.webpPK      $x]’8åe¬+ ¬+ -           ¶­uçdist/assets/batch500/cvpr26-6a06c09e1795.webpPK      *x]; ²'ì¦  ì¦  3           ¶¤¡êdist/assets/batch500/cvpr26-6a26f9031035-thumb.webpPK      *x]£Ü¡ ¡ -           ¶áHëdist/assets/batch500/cvpr26-6a26f9031035.webpPK      +x]ˆOüBa  Ba  3           ¶2êídist/assets/batch500/cvpr26-6a27b2c3b53a-thumb.webpPK      *x]±
+ç}‚’ ‚’ -           ¶ÅKîdist/assets/batch500/cvpr26-6a27b2c3b53a.webpPK      1x]–•¬f/  f/  3           ¶’Şïdist/assets/batch500/cvpr26-6a4ad449dc7c-thumb.webpPK      1x]øì†ø¬  ø¬  -           ¶Iğdist/assets/batch500/cvpr26-6a4ad449dc7c.webpPK      $x]x4&#í  í  3           ¶Œ»ğdist/assets/batch500/cvpr26-6af405e858e2-thumb.webpPK      $x]§…)!¨  ¨  -           ¶ß¨ñdist/assets/batch500/cvpr26-6af405e858e2.webpPK      +x]ïGÇ…  …  3           ¶ÒÉödist/assets/batch500/cvpr26-6b298fff6b7c-thumb.webpPK      +x]ı\Nøb3 b3 -           ¶7O÷dist/assets/batch500/cvpr26-6b298fff6b7c.webpPK      /x]K:’k  ’k  3           ¶ä‚ùdist/assets/batch500/cvpr26-6bbe0e5659d2-thumb.webpPK      /x]$±Lô Lô -           ¶Çîùdist/assets/batch500/cvpr26-6bbe0e5659d2.webpPK      -x]V&µĞˆ  Ğˆ  3           ¶^ãûdist/assets/batch500/cvpr26-6bef19e46717-thumb.webpPK      -x]rÕíøX X -           ¶lüdist/assets/batch500/cvpr26-6bef19e46717.webpPK      *x]˜wÅx,Y  ,Y  3           ¶"nşdist/assets/batch500/cvpr26-6bf9c2d2ac3a-thumb.webpPK      *x]l¥Ÿq q -           ¶ŸÇşdist/assets/batch500/cvpr26-6bf9c2d2ac3a.webpPK      &x]Wã©|y  |y  3           ¶ø8 dist/assets/batch500/cvpr26-6bfc25df877e-thumb.webpPK      &x]Gõ; ; -           ¶Å² dist/assets/batch500/cvpr26-6bfc25df877e.webpPK      x]­Í¡g
+m  
+m  3           ¶îdist/assets/batch500/cvpr26-6c24b02f982c-thumb.webpPK      x]Yï(ĞÔÍ ÔÍ -           ¶m[dist/assets/batch500/cvpr26-6c24b02f982c.webpPK       x]äfU@`S  `S  3           ¶Œ)dist/assets/batch500/cvpr26-6c75b61496a6-thumb.webpPK       x]»šı¨nı nı -           ¶=}dist/assets/batch500/cvpr26-6c75b61496a6.webpPK      "x]M/ÉÚ’  ’  3           ¶özdist/assets/batch500/cvpr26-6d09d5d9d5db-thumb.webpPK      "x]SO#°Pë Pë -           ¶Mdist/assets/batch500/cvpr26-6d09d5d9d5db.webpPK      .x]E|„  „  3           ¶èø
+dist/assets/batch500/cvpr26-6d40dbcf1bcf-thumb.webpPK      .x]nrÌÆ´. ´. -           ¶S}dist/assets/batch500/cvpr26-6d40dbcf1bcf.webpPK      &x]ğç°È]  È]  3           ¶R¬dist/assets/batch500/cvpr26-6e1ba863b730-thumb.webpPK      &x]¢yd£… … -           ¶k
+dist/assets/batch500/cvpr26-6e1ba863b730.webpPK      0x]eÄûøy  øy  3           ¶¼dist/assets/batch500/cvpr26-6ef18dea559c-thumb.webpPK      0x]p¡`B´! ´! -           ¶
+dist/assets/batch500/cvpr26-6ef18dea559c.webpPK      x]Ã¡ÕZ&z  &z  3           ¶,dist/assets/batch500/cvpr26-6f25cf512105-thumb.webpPK      x];ÚY²àˆ àˆ -           ¶{¦dist/assets/batch500/cvpr26-6f25cf512105.webpPK      %x]Ò=¥@^b  ^b  3           ¶¦/dist/assets/batch500/cvpr26-70a7a08b1271-thumb.webpPK      %x]X°Öï Öï -           ¶U’dist/assets/batch500/cvpr26-70a7a08b1271.webpPK      x]îÖ}Ği  Ği  3           ¶v‚dist/assets/batch500/cvpr26-70d491ef68be-thumb.webpPK      x]¯ãò’ì ’ì -           ¶—ìdist/assets/batch500/cvpr26-70d491ef68be.webpPK      1x]Ò´ÆÜŸ  ÜŸ  3           ¶tÙdist/assets/batch500/cvpr26-71348b558d5b-thumb.webpPK      1x]Ùéö ö -           ¶¡ydist/assets/batch500/cvpr26-71348b558d5b.webpPK      -x]7¨Jd$.  $.  3           ¶úodist/assets/batch500/cvpr26-7232227d566f-thumb.webpPK      -x]Ó|ªö
+ ö
+ -           ¶odist/assets/batch500/cvpr26-7232227d566f.webpPK      *x]¸*ı
+ 
+ 3           ¶°©dist/assets/batch500/cvpr26-7375f3292505-thumb.webpPK      *x]j]î î -           ¶‘´dist/assets/batch500/cvpr26-7375f3292505.webpPK      +x]sÆƒh‰  h‰  3           ¶j£$dist/assets/batch500/cvpr26-75f992815df2-thumb.webpPK      +x]×ëŒ¨" " -           ¶#-%dist/assets/batch500/cvpr26-75f992815df2.webpPK      %x]T}¾|€  €  3           ¶1)dist/assets/batch500/cvpr26-76972ae468e5-thumb.webpPK      %x]Ã@olNs Ns -           ¶ó±)dist/assets/batch500/cvpr26-76972ae468e5.webpPK      'x]½À^˜ğ½  ğ½  3           ¶Œ%,dist/assets/batch500/cvpr26-7754cc1697b0-thumb.webpPK      'x]†PŠ·0Ş 0Ş -           ¶Íã,dist/assets/batch500/cvpr26-7754cc1697b0.webpPK      "x]·
+Á¶Îv  Îv  3           ¶HÂ1dist/assets/batch500/cvpr26-7808bb7112a3-thumb.webpPK      "x]²5öS†n †n -           ¶g92dist/assets/batch500/cvpr26-7808bb7112a3.webpPK      #x]Ğü ÜÎx  Îx  3           ¶8¨4dist/assets/batch500/cvpr26-785e18562233-thumb.webpPK      #x]cÂŠZøì øì -           ¶W!5dist/assets/batch500/cvpr26-785e18562233.webpPK      2x]ûùu`â  `â  3           ¶š7dist/assets/batch500/cvpr26-7866e46c85b8-thumb.webpPK      2x]Ò+Èµô ô -           ¶Kñ7dist/assets/batch500/cvpr26-7866e46c85b8.webpPK      (x]4xPV  V  3           ¶Š;dist/assets/batch500/cvpr26-78a82b51c59a-thumb.webpPK      (x]Ä±îl îl -           ¶kX;dist/assets/batch500/cvpr26-78a82b51c59a.webpPK      !x]¥¸?ùr†  r†  3           ¶¤Å<dist/assets/batch500/cvpr26-78bf1ca2e4c9-thumb.webpPK      !x]¨£ÑşÃ şÃ -           ¶gL=dist/assets/batch500/cvpr26-78bf1ca2e4c9.webpPK       x]ıâù¾  ¾  3           ¶°@dist/assets/batch500/cvpr26-78c1aec29762-thumb.webpPK       x]¼‹•lü¸ ü¸ -           ¶¿Ÿ@dist/assets/batch500/cvpr26-78c1aec29762.webpPK      .x]íQëy  y  3           ¶YCdist/assets/batch500/cvpr26-79adcf1e1f51-thumb.webpPK      .x]Á6’Ä´© ´© -           ¶sÒCdist/assets/batch500/cvpr26-79adcf1e1f51.webpPK      .x]L¤2GN³  N³  3           ¶r|Edist/assets/batch500/cvpr26-79d305073b32-thumb.webpPK      .x] tûÚê Úê -           ¶0Fdist/assets/batch500/cvpr26-79d305073b32.webpPK      x]˜äsÍt§  t§  3           ¶6Idist/assets/batch500/cvpr26-79d6fb3eb6c7-thumb.webpPK      x]ìƒ@– – -           ¶ûÂIdist/assets/batch500/cvpr26-79d6fb3eb6c7.webpPK      .x]á½ï§JV  JV  3           ¶ZYLdist/assets/batch500/cvpr26-7a355f548721-thumb.webpPK      .x]PX.¤‰ ¤‰ -           ¶õ¯Ldist/assets/batch500/cvpr26-7a355f548721.webpPK      0x]™v‚ ^n  ^n  3           ¶ä9Ndist/assets/batch500/cvpr26-7a639e3944eb-thumb.webpPK      0x]Ò&X¯\ô \ô -           ¶“¨Ndist/assets/batch500/cvpr26-7a639e3944eb.webpPK      x]·ˆœ  œ  3           ¶:Pdist/assets/batch500/cvpr26-7b3f387a7ee9-thumb.webpPK      x]S(èŸ/ / -           ¶£9Qdist/assets/batch500/cvpr26-7b3f387a7ee9.webpPK      -x]&i}¢ÌI  ÌI  3           ¶~iTdist/assets/batch500/cvpr26-7b8053f6aa52-thumb.webpPK      -x]}œš¦' ¦' -           ¶›³Tdist/assets/batch500/cvpr26-7b8053f6aa52.webpPK      (x]5+ıLD  LD  3           ¶ŒÛUdist/assets/batch500/cvpr26-7c7f0990a589-thumb.webpPK      (x]‚ëÁ3 3 -           ¶) Vdist/assets/batch500/cvpr26-7c7f0990a589.webpPK      'x]Òà‡Ö   Ö   3           ¶xSWdist/assets/batch500/cvpr26-7de1566b0503-thumb.webpPK      'x]ÅÃL†ØĞ ØĞ -           ¶ŸôWdist/assets/batch500/cvpr26-7de1566b0503.webpPK       x]'£óv  v  3           ¶ÂÅZdist/assets/batch500/cvpr26-7f0c9e1af58c-thumb.webpPK       x]Œåğ9Ü³ Ü³ -           ¶‰V[dist/assets/batch500/cvpr26-7f0c9e1af58c.webpPK      1x]I|¸Ğ*‚  *‚  3           ¶°
+^dist/assets/batch500/cvpr26-7ff5563c2796-thumb.webpPK      1x]ãsË„d1 d1 -           ¶+^dist/assets/batch500/cvpr26-7ff5563c2796.webpPK      x]Œ`ãdZ  dZ  3           ¶Ú¾`dist/assets/batch500/cvpr26-80e593bdfab3-thumb.webpPK      x] e½¬´ƒ ´ƒ -           ¶adist/assets/batch500/cvpr26-80e593bdfab3.webpPK      x]÷ßìàl_  l_  3           ¶bdist/assets/batch500/cvpr26-842330e55bb1-thumb.webpPK      x]yÒXôü ü -           ¶Kıbdist/assets/batch500/cvpr26-842330e55bb1.webpPK      x]qÚ.¯ğ[  ğ[  3           ¶’ddist/assets/batch500/cvpr26-847dfff86d6e-thumb.webpPK      x]0Ó: ‘  ‘ -           ¶Óéddist/assets/batch500/cvpr26-847dfff86d6e.webpPK      1x]˜‘¬î²  î²  3           ¶>{fdist/assets/batch500/cvpr26-849669162d68-thumb.webpPK      1x]ÂŒÒ­ Ò­ -           ¶}.gdist/assets/batch500/cvpr26-849669162d68.webpPK      +x]íÜR)x‹  x‹  3           ¶šÜidist/assets/batch500/cvpr26-84e10abfd3a5-thumb.webpPK      +x]])A´è è -           ¶chjdist/assets/batch500/cvpr26-84e10abfd3a5.webpPK      x]GCÕ‚t  ‚t  3           ¶–zldist/assets/batch500/cvpr26-850affbb1d68-thumb.webpPK      x]Ç A$ $ -           ¶iïldist/assets/batch500/cvpr26-850affbb1d68.webpPK      x]ê}xĞ„  Ğ„  3           ¶Äodist/assets/batch500/cvpr26-85a4ec0fbb0a-thumb.webpPK      x]Ì;¾ğ¤> ¤> -           ¶å˜odist/assets/batch500/cvpr26-85a4ec0fbb0a.webpPK      (x]q†}ï¤•  ¤•  3           ¶Ô×qdist/assets/batch500/cvpr26-85c9dcefda19-thumb.webpPK      (x]„×U^ ^ -           ¶Émrdist/assets/batch500/cvpr26-85c9dcefda19.webpPK      &x]0Jë  Jë  3           ¶rítdist/assets/batch500/cvpr26-865212112047-thumb.webpPK      &x]Ù)]F F -           ¶Ùudist/assets/batch500/cvpr26-865212112047.webpPK      x]zÙ£xŒ‹  Œ‹  3           ¶nzdist/assets/batch500/cvpr26-86f3935fca29-thumb.webpPK      x]#Û')? ? -           ¶K«zdist/assets/batch500/cvpr26-86f3935fca29.webpPK      ,x]×	™bğ  bğ  3           ¶¦ê|dist/assets/batch500/cvpr26-87b19059d492-thumb.webpPK      ,x]‚ó–
+¢D ¢D -           ¶YÛ}dist/assets/batch500/cvpr26-87b19059d492.webpPK      (x]Û¯onq  nq  3           ¶F ‚dist/assets/batch500/cvpr26-87f7a3236a5a-thumb.webpPK      (x]·œ¢Ù2ù 2ù -           ¶’‚dist/assets/batch500/cvpr26-87f7a3236a5a.webpPK      "x],@Ã Pæ  Pæ  3           ¶‚‹„dist/assets/batch500/cvpr26-88ba983c72d3-thumb.webpPK      "x]ŸáúR÷ R÷ -           ¶#r…dist/assets/batch500/cvpr26-88ba983c72d3.webpPK       x]#A°_ò°  ò°  3           ¶Ài‰dist/assets/batch500/cvpr26-88c10965b77c-thumb.webpPK       x]–g°tæ} æ} -           ¶Šdist/assets/batch500/cvpr26-88c10965b77c.webpPK      ,x]éÌ—ÚÚÔ  ÚÔ  3           ¶4™dist/assets/batch500/cvpr26-8a56c7261d5e-thumb.webpPK      ,x]“/Á Á -           ¶_ndist/assets/batch500/cvpr26-8a56c7261d5e.webpPK      /x]Ğÿ*§  *§  3           ¶²/’dist/assets/batch500/cvpr26-8a73e9d0f981-thumb.webpPK      /x]E¿4#ø> ø> -           ¶-×’dist/assets/batch500/cvpr26-8a73e9d0f981.webpPK      0x]<"Ÿ!<U  <U  3           ¶p–dist/assets/batch500/cvpr26-8a84f192ab5a-thumb.webpPK      0x]Ô'Iğö| ö| -           ¶ık–dist/assets/batch500/cvpr26-8a84f192ab5a.webpPK      /x]¶Ş‚â‘  â‘  3           ¶>é—dist/assets/batch500/cvpr26-8aeaa7895bc0-thumb.webpPK      /x]¨£7V! V! -           ¶q{˜dist/assets/batch500/cvpr26-8aeaa7895bc0.webpPK      0x]]©]Àø…  ø…  3           ¶šdist/assets/batch500/cvpr26-8b5e65aebaef-thumb.webpPK      0x]Ä—í“‚b ‚b -           ¶[#›dist/assets/batch500/cvpr26-8b5e65aebaef.webpPK      "x]L¦
+6‚g  ‚g  3           ¶(†dist/assets/batch500/cvpr26-8b97d819428d-thumb.webpPK      "x]8F	H H -           ¶ûídist/assets/batch500/cvpr26-8b97d819428d.webpPK      *x]r¾ûr,V  ,V  3           ¶şŸdist/assets/batch500/cvpr26-8bd02a7f3262-thumb.webpPK      )x]‹~ÕĞRX RX -           ¶U dist/assets/batch500/cvpr26-8bd02a7f3262.webpPK      x]&“ìŠ»  Š»  3           ¶¨­¢dist/assets/batch500/cvpr26-8d5c48d6b0be-thumb.webpPK      x]Åâ¤Ââö âö -           ¶ƒi£dist/assets/batch500/cvpr26-8d5c48d6b0be.webpPK      x]­Q‚‚  ‚  3           ¶°`¦dist/assets/batch500/cvpr26-8ea2ffc84c58-thumb.webpPK      x]2ÅI¼òÓ òÓ -           ¶	ã¦dist/assets/batch500/cvpr26-8ea2ffc84c58.webpPK      1x]r îŞ Ş 3           ¶F·¨dist/assets/batch500/cvpr26-90394b3a2848-thumb.webpPK      1x]>àÒ¨V ¨V -           ¶u¼©dist/assets/batch500/cvpr26-90394b3a2848.webpPK       x]€¡N‹  N‹  3           ¶h®dist/assets/batch500/cvpr26-906c5def4df2-thumb.webpPK       x]\Šsà3 à3 -           ¶Ÿ®dist/assets/batch500/cvpr26-906c5def4df2.webpPK      *x]Öİ™Y
+œ  
+œ  3           ¶2Ó°dist/assets/batch500/cvpr26-907397b82bb6-thumb.webpPK      *x]ç¥Éş² ş² -           ¶o±dist/assets/batch500/cvpr26-907397b82bb6.webpPK      (x]¤<M¬¯  ¬¯  3           ¶Ö"´dist/assets/batch500/cvpr26-91683cb28955-thumb.webpPK      (x]$X†:Û :Û -           ¶ÓÒ´dist/assets/batch500/cvpr26-91683cb28955.webpPK      1x]´ì¼€”  €”  3           ¶X®·dist/assets/batch500/cvpr26-9192fe98fbcf-thumb.webpPK      1x]k7•9* * -           ¶)C¸dist/assets/batch500/cvpr26-9192fe98fbcf.webpPK      0x]ë ı`v~  v~  3           ¶Yºdist/assets/batch500/cvpr26-91972935fd1b-thumb.webpPK      0x]Ú±^0 0 -           ¶eØºdist/assets/batch500/cvpr26-91972935fd1b.webpPK      2x]wú¦  ¦  3           ¶àå¼dist/assets/batch500/cvpr26-92ed1b1b161a-thumb.webpPK      2x]Ğ®­è† è† -           ¶×u½dist/assets/batch500/cvpr26-92ed1b1b161a.webpPK      &x]9BU‚Lô  Lô  3           ¶
+ı¿dist/assets/batch500/cvpr26-947aae7962db-thumb.webpPK      &x]àÄTÂ"y "y -           ¶§ñÀdist/assets/batch500/cvpr26-947aae7962db.webpPK      /x]\.|ãŞ•  Ş•  3           ¶kÅdist/assets/batch500/cvpr26-952d14d71751-thumb.webpPK      /x]Fúî:º :º -           ¶CÆdist/assets/batch500/cvpr26-952d14d71751.webpPK      #x]‹³’õ  ’õ  3           ¶È»Èdist/assets/batch500/cvpr26-954b3bd75778-thumb.webpPK      #x]gJŸ’"ç "ç -           ¶«±Édist/assets/batch500/cvpr26-954b3bd75778.webpPK      'x]ù$<”è  ”è  3           ¶™Ídist/assets/batch500/cvpr26-95b84dc89028-thumb.webpPK      'x]Õ®µ&x x -           ¶ıÎdist/assets/batch500/cvpr26-95b84dc89028.webpPK      -x]N”• |  |  3           ¶À›Òdist/assets/batch500/cvpr26-95e8b1fcac6d-thumb.webpPK      -x]æ•û$K $K -           ¶+Ódist/assets/batch500/cvpr26-95e8b1fcac6d.webpPK      1x]r®Ü6) 6) 3           ¶üvÕdist/assets/batch500/cvpr26-962230e3616e-thumb.webpPK      1x]$ü–NF NF -           ¶ƒ Ödist/assets/batch500/cvpr26-962230e3616e.webpPK      -x]Ä‰¹¸  ¸  3           ¶çİdist/assets/batch500/cvpr26-96929a085c81-thumb.webpPK      -x]b¡[ì¼Ä ¼Ä -           ¶‡ŸŞdist/assets/batch500/cvpr26-96929a085c81.webpPK      )x]—„+œ œ 3           ¶dádist/assets/batch500/cvpr26-96ab571fc136-thumb.webpPK      )x]®RıœÊ œÊ -           ¶{iâdist/assets/batch500/cvpr26-96ab571fc136.webpPK      x]´2dZš  Zš  3           ¶b4çdist/assets/batch500/cvpr26-96ac66b9a82d-thumb.webpPK      x]zc=‹‚› ‚› -           ¶Ïçdist/assets/batch500/cvpr26-96ac66b9a82d.webpPK      %x]1ğ²Ø`  Ø`  3           ¶Újêdist/assets/batch500/cvpr26-975f144a9915-thumb.webpPK      %x]'ƒ‚1h h -           ¶Ìêdist/assets/batch500/cvpr26-975f144a9915.webpPK      x]ãŠ6Y¤  ¤  3           ¶¶[ìdist/assets/batch500/cvpr26-989273cd4de6-thumb.webpPK      x]ò»»Rå Rå -           ¶«Ûìdist/assets/batch500/cvpr26-989273cd4de6.webpPK      +x]›}f  f  3           ¶HÁîdist/assets/batch500/cvpr26-990d948a5279-thumb.webpPK      +x]½KWN4Â 4Â -           ¶µ'ïdist/assets/batch500/cvpr26-990d948a5279.webpPK      .x]zÉ¨ªèš  èš  3           ¶4êğdist/assets/batch500/cvpr26-997a086be6bd-thumb.webpPK      .x]M°ft† t† -           ¶m…ñdist/assets/batch500/cvpr26-997a086be6bd.webpPK      (x]ZåJŒ  JŒ  3           ¶,ôdist/assets/batch500/cvpr26-9a627dac998a-thumb.webpPK      (x]•î¦½p  p  -           ¶Ç˜ôdist/assets/batch500/cvpr26-9a627dac998a.webpPK      x]{¬ÎŞÓ  ŞÓ  3           ¶‚9÷dist/assets/batch500/cvpr26-9a6760264fd3-thumb.webpPK      x][,Àèğ èğ -           ¶±ødist/assets/batch500/cvpr26-9a6760264fd3.webpPK      1x]—jØXW  XW  3           ¶äşûdist/assets/batch500/cvpr26-9a92dc4541fb-thumb.webpPK      1x]Q9¤Öj Öj -           ¶Vüdist/assets/batch500/cvpr26-9a92dc4541fb.webpPK      2x]†’Àtˆ  tˆ  3           ¶®Áıdist/assets/batch500/cvpr26-9aa1dd7b3325-thumb.webpPK      1x]bÑ)w´Ç ´Ç -           ¶sJşdist/assets/batch500/cvpr26-9aa1dd7b3325.webpPK      .x]Î\OÿÜq  Üq  3           ¶rdist/assets/batch500/cvpr26-9c440e7288fc-thumb.webpPK      .x]*î)°ğ °ğ -           ¶Ÿ„dist/assets/batch500/cvpr26-9c440e7288fc.webpPK       x]ƒˆ<K <K 3           ¶šudist/assets/batch500/cvpr26-9c6e84aab298-thumb.webpPK       x]íÀñ<° ° -           ¶'Ádist/assets/batch500/cvpr26-9c6e84aab298.webpPK      x]·Á>'Ì  Ì  3           ¶zq	dist/assets/batch500/cvpr26-9d7158bc0c46-thumb.webpPK      x]r¦^¹ ^¹ -           ¶i>
+dist/assets/batch500/cvpr26-9d7158bc0c46.webpPK      0x]ÔphâÍ  âÍ  3           ¶ødist/assets/batch500/cvpr26-9dde68999553-thumb.webpPK      0x]ß è(_ (_ -           ¶EÆdist/assets/batch500/cvpr26-9dde68999553.webpPK       x]&ĞÚ3[  [  3           ¶¸%dist/assets/batch500/cvpr26-9de841890322-thumb.webpPK       x]¥FÙú¡ ú¡ -           ¶dist/assets/batch500/cvpr26-9de841890322.webpPK      x]F%ÏÆi  Æi  3           ¶V#dist/assets/batch500/cvpr26-9df6ab5b4e35-thumb.webpPK      x]óñèŠJÔ JÔ -           ¶mdist/assets/batch500/cvpr26-9df6ab5b4e35.webpPK      x]ãf<ã  ã  3           ¶bdist/assets/batch500/cvpr26-9e774cfdf617-thumb.webpPK      x]lsüšø0 ø0 -           ¶[Edist/assets/batch500/cvpr26-9e774cfdf617.webpPK      x]n–ÀÕ  ÀÕ  3           ¶vdist/assets/batch500/cvpr26-9eccaa5463a2-thumb.webpPK      x]İ§’' ' -           ¶¯Ldist/assets/batch500/cvpr26-9eccaa5463a2.webpPK      2x]1fFZ4§  4§  3           ¶Štdist/assets/batch500/cvpr26-9fd958c485d5-thumb.webpPK      2x]YÁ 'à• à• -           ¶ dist/assets/batch500/cvpr26-9fd958c485d5.webpPK      x]ïUÂ÷~¹  ~¹  3           ¶:²"dist/assets/batch500/cvpr26-a00d235da5ab-thumb.webpPK      x]+ILMø| ø| -           ¶	l#dist/assets/batch500/cvpr26-a00d235da5ab.webpPK      (x]˜Îâ© h   h  3           ¶Lé'dist/assets/batch500/cvpr26-a050f9a17601-thumb.webpPK      'x]†"«QÈ¸ È¸ -           ¶Q(dist/assets/batch500/cvpr26-a050f9a17601.webpPK      2x]Ô,²rf–  f–  3           ¶°
+*dist/assets/batch500/cvpr26-a094f14afa13-thumb.webpPK      2x]@Ú^@ ^@ -           ¶g¡*dist/assets/batch500/cvpr26-a094f14afa13.webpPK      !x]5íÃÒ*H *H 3           ¶â,dist/assets/batch500/cvpr26-a0dcedeb7414-thumb.webpPK      !x]&¶Ä]®; ®; -           ¶‹*.dist/assets/batch500/cvpr26-a0dcedeb7414.webpPK      +x]‚¶´æK  K  3           ¶„f3dist/assets/batch500/cvpr26-a15984549b52-thumb.webpPK      +x]˜q9vJ vJ -           ¶ã±3dist/assets/batch500/cvpr26-a15984549b52.webpPK      .x]5j˜`I  `I  3           ¶¤ü4dist/assets/batch500/cvpr26-a168064ee0df-thumb.webpPK      .x]Í~ëŸº8 º8 -           ¶UF5dist/assets/batch500/cvpr26-a168064ee0df.webpPK      #x]÷Ìş˜ğí  ğí  3           ¶Z6dist/assets/batch500/cvpr26-a1d8763adb3d-thumb.webpPK      #x]×+¬0] 0] -           ¶›m7dist/assets/batch500/cvpr26-a1d8763adb3d.webpPK      $x]ñ!-”p  ”p  3           ¶Ë;dist/assets/batch500/cvpr26-a252b05be72a-thumb.webpPK      $x]Y­Ó¶í ¶í -           ¶û;<dist/assets/batch500/cvpr26-a252b05be72a.webpPK      "x]gğÄúhª  hª  3           ¶ü)>dist/assets/batch500/cvpr26-a4394c3b27db-thumb.webpPK      !x]è 7ş§ ş§ -           ¶µÔ>dist/assets/batch500/cvpr26-a4394c3b27db.webpPK      x]ñlÊ0 ·   ·  3           ¶ş|Adist/assets/batch500/cvpr26-a5b6c0df70c0-thumb.webpPK      x]Zˆ
++h h -           ¶o4Bdist/assets/batch500/cvpr26-a5b6c0df70c0.webpPK      #x]oˆkê Õ   Õ  3           ¶"¶Edist/assets/batch500/cvpr26-a5e5fab245bb-thumb.webpPK      #x]Xh¼Ä ¼Ä -           ¶ŒFdist/assets/batch500/cvpr26-a5e5fab245bb.webpPK      .x]ÇÒë(~  (~  3           ¶QJdist/assets/batch500/cvpr26-a6c486890ed8-thumb.webpPK      .x]Å¢© È, È, -           ¶“ÏJdist/assets/batch500/cvpr26-a6c486890ed8.webpPK      x]ËHÙ6ºa  ºa  3           ¶¦üLdist/assets/batch500/cvpr26-a784dba26741-thumb.webpPK      x]í0• 0• -           ¶±^Mdist/assets/batch500/cvpr26-a784dba26741.webpPK      .x]ßèàá°¹  °¹  3           ¶,ôNdist/assets/batch500/cvpr26-a8344d4aeecc-thumb.webpPK      .x]f¼_6Vš Vš -           ¶-®Odist/assets/batch500/cvpr26-a8344d4aeecc.webpPK      x];ı¶.
+U  
+U  3           ¶ÎHRdist/assets/batch500/cvpr26-a83d242b7f0f-thumb.webpPK      x]‹}Ld d -           ¶)Rdist/assets/batch500/cvpr26-a83d242b7f0f.webpPK      .x]`EÁÖ—  Ö—  3           ¶ŒTdist/assets/batch500/cvpr26-a94717d42984-thumb.webpPK      .x]Ïº3¸¬ ¸¬ -           ¶³šTdist/assets/batch500/cvpr26-a94717d42984.webpPK      )x]¬‘{6°  6°  3           ¶¶GWdist/assets/batch500/cvpr26-a9bd63a6e6e5-thumb.webpPK      (x]â’!B! ! -           ¶=øWdist/assets/batch500/cvpr26-a9bd63a6e6e5.webpPK      +x]uØ.·  .·  3           ¶[dist/assets/batch500/cvpr26-aa88e57b00b0-thumb.webpPK      *x]kÜ‘œ6Ø 6Ø -           ¶Ñ[dist/assets/batch500/cvpr26-aa88e57b00b0.webpPK      #x]P²Q¨Ñ  ¨Ñ  3           ¶©^dist/assets/batch500/cvpr26-ab3bb2a310d7-thumb.webpPK      "x]bôšz z -           ¶‡{_dist/assets/batch500/cvpr26-ab3bb2a310d7.webpPK      x]tšl˜Š  ˜Š  3           ¶L€ddist/assets/batch500/cvpr26-ad9822ad74b4-thumb.webpPK      x]¡Ê,P$O $O -           ¶5edist/assets/batch500/cvpr26-ad9822ad74b4.webpPK      ,x]lbD^ğù  ğù  3           ¶¤Zgdist/assets/batch500/cvpr26-ae04fb6588fb-thumb.webpPK      ,x]…È• • -           ¶åThdist/assets/batch500/cvpr26-ae04fb6588fb.webpPK      x]|!¿Òq  Òq  3           ¶@êldist/assets/batch500/cvpr26-ae1043d2f9b2-thumb.webpPK      x]^Guò ò -           ¶c\mdist/assets/batch500/cvpr26-ae1043d2f9b2.webpPK      x]İÊä4Ÿ  4Ÿ  3           ¶ÆNodist/assets/batch500/cvpr26-ae35c254256b-thumb.webpPK      x]ı´®ğ‚d ‚d -           ¶Kîodist/assets/batch500/cvpr26-ae35c254256b.webpPK      %x]»tó„°  „°  3           ¶Srdist/assets/batch500/cvpr26-aecc73847409-thumb.webpPK      %x]M€gUòĞ òĞ -           ¶ísdist/assets/batch500/cvpr26-aecc73847409.webpPK      $x],¢4mşc  şc  3           ¶*Õudist/assets/batch500/cvpr26-aeea7d8a07a3-thumb.webpPK      $x]¿Œ.  .  -           ¶y9vdist/assets/batch500/cvpr26-aeea7d8a07a3.webpPK      /x]ª~ë¦Å  Å  3           ¶ò9xdist/assets/batch500/cvpr26-af3f64427640-thumb.webpPK      /x](•ÆÏú ú -           ¶Wÿxdist/assets/batch500/cvpr26-af3f64427640.webpPK      0x]—û Y   Y  3           ¶œ}dist/assets/batch500/cvpr26-afb5e3261991-thumb.webpPK      0x]–<6B Q  Q -           ¶í\}dist/assets/batch500/cvpr26-afb5e3261991.webpPK      2x]Ü´&q*h  *h  3           ¶X®~dist/assets/batch500/cvpr26-b016a2019e72-thumb.webpPK      2x]ƒëêÆÜ¬ Ü¬ -           ¶Ódist/assets/batch500/cvpr26-b016a2019e72.webpPK      1x]ã.N 
+Ş  
+Ş  3           ¶úÃ€dist/assets/batch500/cvpr26-b0d547755873-thumb.webpPK      1x]Jô"1 "1 -           ¶U¢dist/assets/batch500/cvpr26-b0d547755873.webpPK      )x]xæ6œºØ  ºØ  3           ¶ÂÓ…dist/assets/batch500/cvpr26-b0fd826d2955-thumb.webpPK      )x]+Áo£˜r ˜r -           ¶Í¬†dist/assets/batch500/cvpr26-b0fd826d2955.webpPK      x]z„ß ó   ó  3           ¶°Šdist/assets/batch500/cvpr26-b1102ebea31d-thumb.webpPK      x]÷ ÃÑÀï Àï -           ¶¡‹dist/assets/batch500/cvpr26-b1102ebea31d.webpPK      x]Ì<ºP  ºP  3           ¶¬dist/assets/batch500/cvpr26-b22b8ebbef8b-thumb.webpPK      x]ÏÃ`Ô² Ô² -           ¶·Tdist/assets/batch500/cvpr26-b22b8ebbef8b.webpPK      x]·Û¬³d±  d±  3           ¶Ö‘dist/assets/batch500/cvpr26-b23f1056f96f-thumb.webpPK      x]Šˆö ö -           ¶‹¹‘dist/assets/batch500/cvpr26-b23f1056f96f.webpPK      x]fk|C–µ  –µ  3           ¶â¯”dist/assets/batch500/cvpr26-b296ead011e5-thumb.webpPK      x]¾­<¾&§ &§ -           ¶Ée•dist/assets/batch500/cvpr26-b296ead011e5.webpPK      x]d9Bg  Bg  3           ¶:˜dist/assets/batch500/cvpr26-b2a3d2473a31-thumb.webpPK      x]¦§˜¶ ˜¶ -           ¶Ít˜dist/assets/batch500/cvpr26-b2a3d2473a31.webpPK      x]Gµ`•z z 3           ¶°+šdist/assets/batch500/cvpr26-b2c1fd9ed2e2-thumb.webpPK      x]$3¼Bu Bu -           ¶{º›dist/assets/batch500/cvpr26-b2c1fd9ed2e2.webpPK      /x]-š¡~š  ~š  3           ¶0£dist/assets/batch500/cvpr26-b37f62edae63-thumb.webpPK      /x]útïÎ¾ Î¾ -           ¶×Ê£dist/assets/batch500/cvpr26-b37f62edae63.webpPK      x]éö–y  y  3           ¶ğ‰¦dist/assets/batch500/cvpr26-b3cc3c31f75c-thumb.webpPK      x]îœ‰_ _ -           ¶G§dist/assets/batch500/cvpr26-b3cc3c31f75c.webpPK      %x]¨0o5p›  p›  3           ¶šb©dist/assets/batch500/cvpr26-b493f9afdd21-thumb.webpPK      %x]k<¢ó<9 <9 -           ¶[ş©dist/assets/batch500/cvpr26-b493f9afdd21.webpPK      &x]%eu€¸  €¸  3           ¶â7¬dist/assets/batch500/cvpr26-b4d451f90cba-thumb.webpPK      &x]—F0Ô 0Ô -           ¶³ğ¬dist/assets/batch500/cvpr26-b4d451f90cba.webpPK      x]RşY  Y  3           ¶.Å¯dist/assets/batch500/cvpr26-b5306d50d9d8-thumb.webpPK      x]‰0LÓ´{ ´{ -           ¶‘°dist/assets/batch500/cvpr26-b5306d50d9d8.webpPK      /x]˜Ÿnlr  lr  3           ¶š±dist/assets/batch500/cvpr26-b57d08931c8d-thumb.webpPK      .x]ò9°ÆÊH ÊH -           ¶M²dist/assets/batch500/cvpr26-b57d08931c8d.webpPK      2x]˜’şo¸t  ¸t  3           ¶bV´dist/assets/batch500/cvpr26-b5aa8a5c570c-thumb.webpPK      2x]‚ab† † -           ¶kË´dist/assets/batch500/cvpr26-b5aa8a5c570c.webpPK      &x]|¬ÒÉ
+¯  
+¯  3           ¶<Ş¶dist/assets/batch500/cvpr26-b6a93f622c16-thumb.webpPK      &x]æ+•
+fs fs -           ¶—·dist/assets/batch500/cvpr26-b6a93f622c16.webpPK      *x]ò?Ğşá  şá  3           ¶Hºdist/assets/batch500/cvpr26-b7c784d9580e-thumb.webpPK      *x]™Ç3p! p! -           ¶—ãºdist/assets/batch500/cvpr26-b7c784d9580e.webpPK      x]gÍmi  i  3           ¶R¿dist/assets/batch500/cvpr26-b7cb49908491-thumb.webpPK      x]‹¶W…|n |n -           ¶¹n¿dist/assets/batch500/cvpr26-b7cb49908491.webpPK      !x]3Ö  Ö  3           ¶€İÀdist/assets/batch500/cvpr26-b7e7b6c445f4-thumb.webpPK      !x]Px
+Gœö œö -           ¶Ù³Ádist/assets/batch500/cvpr26-b7e7b6c445f4.webpPK      2x]nf‰s  s  3           ¶ÀªÅdist/assets/batch500/cvpr26-b8005e13b284-thumb.webpPK      2x]ŸU½â  -           ¶ŸÆdist/assets/batch500/cvpr26-b8005e13b284.webpPK      (x]cı«w  w  3           ¶ö;Èdist/assets/batch500/cvpr26-b84940826e10-thumb.webpPK      (x]5—}Zï Zï -           ¶Y³Èdist/assets/batch500/cvpr26-b84940826e10.webpPK      x]‰6æW  æW  3           ¶ş¢Êdist/assets/batch500/cvpr26-b8641c7e423b-thumb.webpPK      x]÷Úâ² ² -           ¶5ûÊdist/assets/batch500/cvpr26-b8641c7e423b.webpPK      $x]’‚èFÎG ÎG 3           ¶®Ìdist/assets/batch500/cvpr26-b8938cfa2b31-thumb.webpPK      $x]T&@L1 1 -           ¶/öÍdist/assets/batch500/cvpr26-b8938cfa2b31.webpPK      !x]ázÈ’  È’  3           ¶€'Ôdist/assets/batch500/cvpr26-b8a522d60607-thumb.webpPK      !x]°”î~ ~ -           ¶™ºÔdist/assets/batch500/cvpr26-b8a522d60607.webpPK      %x]I¸0m¾i  ¾i  3           ¶ô8×dist/assets/batch500/cvpr26-b976c4e327fd-thumb.webpPK      %x]k$ïl–á –á -           ¶£×dist/assets/batch500/cvpr26-b976c4e327fd.webpPK      !x]ĞÄMÂi  Âi  3           ¶ä„Ùdist/assets/batch500/cvpr26-baddce209f69-thumb.webpPK      !x]-Ö…\¢ \¢ -           ¶÷îÙdist/assets/batch500/cvpr26-baddce209f69.webpPK      (x]ˆ°¶<¨g  ¨g  3           ¶‘Ûdist/assets/batch500/cvpr26-baf5994b7a7c-thumb.webpPK      (x]¯¨\‚Ï ‚Ï -           ¶—ùÛdist/assets/batch500/cvpr26-baf5994b7a7c.webpPK      x]Vİ.dÎ«  Î«  3           ¶dÉİdist/assets/batch500/cvpr26-bb0f072c8cd4-thumb.webpPK      x]— #Êæ¶ æ¶ -           ¶ƒuŞdist/assets/batch500/cvpr26-bb0f072c8cd4.webpPK      &x]÷)ÍŒÂe  Âe  3           ¶´,ádist/assets/batch500/cvpr26-bbc81a21750a-thumb.webpPK      &x]m½ÊÉ. . -           ¶Ç’ádist/assets/batch500/cvpr26-bbc81a21750a.webpPK      x]ªf¯ğJ7  J7  3           ¶ Áãdist/assets/batch500/cvpr26-be1f0c175e94-thumb.webpPK      x]ü¨ƒØ.æ  .æ  -           ¶;ùãdist/assets/batch500/cvpr26-be1f0c175e94.webpPK      x]å8¦@·  @·  3           ¶´ßädist/assets/batch500/cvpr26-bf8daf9a666b-thumb.webpPK      x]%HÁÅ*c *c -           ¶E—ådist/assets/batch500/cvpr26-bf8daf9a666b.webpPK      )x]Ë,¬W  ¬W  3           ¶ºúèdist/assets/batch500/cvpr26-c0332ed608da-thumb.webpPK      )x]Ï+x x -           ¶·Rédist/assets/batch500/cvpr26-c0332ed608da.webpPK      .x]Ê’Øô±  ô±  3           ¶Ëêdist/assets/batch500/cvpr26-c1da1b4292f8-thumb.webpPK      .x]C(øjl» l» -           ¶Y}ëdist/assets/batch500/cvpr26-c1da1b4292f8.webpPK      x]Ï‹¿—6˜  6˜  3           ¶9îdist/assets/batch500/cvpr26-c21222befc56-thumb.webpPK      x].Ñ¨H ¨H -           ¶—Ñîdist/assets/batch500/cvpr26-c21222befc56.webpPK      0x]\ø—p˜ ˜ 3           ¶Šñdist/assets/batch500/cvpr26-c21617f2d876-thumb.webpPK      0x]_ŒK¬ˆ. ˆ. -           ¶sòdist/assets/batch500/cvpr26-c21617f2d876.webpPK      x]ke§šÔ°  Ô°  3           ¶FL÷dist/assets/batch500/cvpr26-c239fde3ea4b-thumb.webpPK      x]ÂáL‰Ì’ Ì’ -           ¶kı÷dist/assets/batch500/cvpr26-c239fde3ea4b.webpPK      2x]^æA,¦ë  ¦ë  3           ¶‚údist/assets/batch500/cvpr26-c241eb5a89d8-thumb.webpPK      2x]=îN‚3 ‚3 -           ¶y|ûdist/assets/batch500/cvpr26-c241eb5a89d8.webpPK      %x]B¾±ªP]  P]  3           ¶F° dist/assets/batch500/cvpr26-c302d6fdc731-thumb.webpPK      %x]ö‹ÿü(C (C -           ¶çdist/assets/batch500/cvpr26-c302d6fdc731.webpPK      "x]xÍ¯€€  €€  3           ¶ZQdist/assets/batch500/cvpr26-c32ea0a1f107-thumb.webpPK      "x]¨¬´Rõ Rõ -           ¶+Òdist/assets/batch500/cvpr26-c32ea0a1f107.webpPK      'x]"#@?x   x   3           ¶ÈÇdist/assets/batch500/cvpr26-c33faf74c548-thumb.webpPK      'x]­q×Œ²s ²s -           ¶‘hdist/assets/batch500/cvpr26-c33faf74c548.webpPK      x]6Ú‘C¼  ¼  3           ¶Üdist/assets/batch500/cvpr26-c41352d11ab1-thumb.webpPK      x]2’G‘
+ 
+ -           ¶›ldist/assets/batch500/cvpr26-c41352d11ab1.webpPK      /x]|NÆT›  T›  3           ¶tw
+dist/assets/batch500/cvpr26-c48ceca9041b-thumb.webpPK      /x]²¢ì
+  -           ¶dist/assets/batch500/cvpr26-c48ceca9041b.webpPK      .x]È¾d  3           ¶j#dist/assets/batch500/cvpr26-c4ec0e5d08f5-thumb.webpPK      .x]ÒD[m¸V ¸V -           ¶½2dist/assets/batch500/cvpr26-c4ec0e5d08f5.webpPK      x]s’cÄDY  DY  3           ¶À‰dist/assets/batch500/cvpr26-c58926db1673-thumb.webpPK      x])µ¹ø~ ø~ -           ¶Uãdist/assets/batch500/cvpr26-c58926db1673.webpPK      /x]¸`Pj0p  0p  3           ¶˜bdist/assets/batch500/cvpr26-c5b987030a57-thumb.webpPK      /x]‚Á-¬Øµ Øµ -           ¶Ódist/assets/batch500/cvpr26-c5b987030a57.webpPK      x]ÛXR7  R7  3           ¶<‰dist/assets/batch500/cvpr26-c6b54c86d8be-thumb.webpPK      x]rÛoŞö  Şö  -           ¶ßÀdist/assets/batch500/cvpr26-c6b54c86d8be.webpPK      *x]@<n¼¾¼  ¾¼  3           ¶¸dist/assets/batch500/cvpr26-c6ccaf16ee21-thumb.webpPK      *x]dä•l! ! -           ¶udist/assets/batch500/cvpr26-c6ccaf16ee21.webpPK      #x]îò^+(s  (s  3           ¶€–dist/assets/batch500/cvpr26-c6cfe97a1e7e-thumb.webpPK      #x]Hä6å 6å -           ¶ù	dist/assets/batch500/cvpr26-c6cfe97a1e7e.webpPK      .x]»Ü~lu  lu  3           ¶zïdist/assets/batch500/cvpr26-c7f48ad738ed-thumb.webpPK      .x]Lï®Òhç hç -           ¶7e dist/assets/batch500/cvpr26-c7f48ad738ed.webpPK      2x]çØ§ğo  ğo  3           ¶êL"dist/assets/batch500/cvpr26-c831519372ab-thumb.webpPK      2x]ïVxFœD œD -           ¶+½"dist/assets/batch500/cvpr26-c831519372ab.webpPK      /x]ÃÒ=¡  ¡  3           ¶%dist/assets/batch500/cvpr26-c86d74ba5de6-thumb.webpPK      /x]ÿ¶éZ¢æ ¢æ -           ¶ñ£%dist/assets/batch500/cvpr26-c86d74ba5de6.webpPK      "x]ßäà±  ±  3           ¶ŞŠ(dist/assets/batch500/cvpr26-c8bfc1f8862a-thumb.webpPK      "x]ñÆ™k  -           ¶Í<)dist/assets/batch500/cvpr26-c8bfc1f8862a.webpPK       x]µ¶­L½  ½  3           ¶¦Í,dist/assets/batch500/cvpr26-c8d106e6847e-thumb.webpPK       x]»–§»æ æ -           ¶‹-dist/assets/batch500/cvpr26-c8d106e6847e.webpPK      %x]¢DaÌÏ  ÌÏ  3           ¶<—1dist/assets/batch500/cvpr26-c938efc4e1a1-thumb.webpPK      %x]d7™°Hï Hï -           ¶Yg2dist/assets/batch500/cvpr26-c938efc4e1a1.webpPK      ,x]>·Lq.r  .r  3           ¶ìV6dist/assets/batch500/cvpr26-c945970940e7-thumb.webpPK      ,x]¯ğzåÔÙ ÔÙ -           ¶kÉ6dist/assets/batch500/cvpr26-c945970940e7.webpPK      2x]½£$œ  $œ  3           ¶Š£8dist/assets/batch500/cvpr26-c9b63031ea10-thumb.webpPK      2x]ZqìRî• î• -           ¶ÿ?9dist/assets/batch500/cvpr26-c9b63031ea10.webpPK      x]p‰åx¨  ¨  3           ¶8Ö;dist/assets/batch500/cvpr26-c9ccce1cbb6e-thumb.webpPK      x]!ÅéNô Nô -           ¶~<dist/assets/batch500/cvpr26-c9ccce1cbb6e.webpPK      /x]/PEk  k  3           ¶6s?dist/assets/batch500/cvpr26-c9d9b9d64fc6-thumb.webpPK      /x]Â[˜V³ V³ -           ¶Ş?dist/assets/batch500/cvpr26-c9d9b9d64fc6.webpPK      ,x]…éöøO  O  3           ¶>’Adist/assets/batch500/cvpr26-cab402462c4f-thumb.webpPK      ,x]ù]õ×pk pk -           ¶—áAdist/assets/batch500/cvpr26-cab402462c4f.webpPK      0x]™İ1õÔÃ  ÔÃ  3           ¶RMCdist/assets/batch500/cvpr26-cad19a2921a3-thumb.webpPK      0x]±Å‚@àµ àµ -           ¶wDdist/assets/batch500/cvpr26-cad19a2921a3.webpPK      x]ß+]¯  ¯  3           ¶¢ÇGdist/assets/batch500/cvpr26-cbcd50c488ab-thumb.webpPK      x]ĞİIÁ´ ´ -           ¶wHdist/assets/batch500/cvpr26-cbcd50c488ab.webpPK      x]îô8~w  ~w  3           ¶€‡Kdist/assets/batch500/cvpr26-cc2b72e34948-thumb.webpPK      x]˜ÿ5, , -           ¶OÿKdist/assets/batch500/cvpr26-cc2b72e34948.webpPK      x]ÿ·×šJ  šJ  3           ¶ÆNdist/assets/batch500/cvpr26-cc3d6f737359-thumb.webpPK      x]am¶R ¶R -           ¶±cNdist/assets/batch500/cvpr26-cc3d6f737359.webpPK      x]%'‰ø}  ø}  3           ¶²¶Odist/assets/batch500/cvpr26-cd5e52ff20a6-thumb.webpPK      x]<vz6T 6T -           ¶û4Pdist/assets/batch500/cvpr26-cd5e52ff20a6.webpPK      %x]²W¾NZ  Z  3           ¶|‰Rdist/assets/batch500/cvpr26-cdce0ce72ae4-thumb.webpPK      %x]%«àH H -           ¶'Sdist/assets/batch500/cvpr26-cdce0ce72ae4.webpPK      'x]YbìÂ  Â  3           ¶ˆ`Udist/assets/batch500/cvpr26-cde653b0c1e6-thumb.webpPK      'x]E=¸FHø Hø -           ¶›Vdist/assets/batch500/cvpr26-cde653b0c1e6.webpPK      #x]€G²|n  n  3           ¶.z]dist/assets/batch500/cvpr26-ce28fadf34fa-thumb.webpPK      #x]\
+´ZÌ ZÌ -           ¶é]dist/assets/batch500/cvpr26-ce28fadf34fa.webpPK      x]…â˜M  ˜M  3           ¶´µ_dist/assets/batch500/cvpr26-ce76673e1ffa-thumb.webpPK      x]ÅÏåßjN jN -           ¶`dist/assets/batch500/cvpr26-ce76673e1ffa.webpPK      .x]ŒH¾˜]  ˜]  3           ¶RRadist/assets/batch500/cvpr26-cef56aa0e544-thumb.webpPK      .x]X{$×¢ ¢ -           ¶;°adist/assets/batch500/cvpr26-cef56aa0e544.webpPK      #x]ÖXCœÖ  œÖ  3           ¶(Ocdist/assets/batch500/cvpr26-cff0f1f54833-thumb.webpPK      #x]e¤jDÌ DÌ -           ¶&ddist/assets/batch500/cvpr26-cff0f1f54833.webpPK      (x]9*±BM  BM  3           ¶¤ògdist/assets/batch500/cvpr26-d0d8cea34e61-thumb.webpPK      (x]k¸‹
+Ìƒ Ìƒ -           ¶7@hdist/assets/batch500/cvpr26-d0d8cea34e61.webpPK      x]~4{  4{  3           ¶NÄidist/assets/batch500/cvpr26-d177475d1027-thumb.webpPK      x]\gé„
+ 
+ -           ¶Ó?jdist/assets/batch500/cvpr26-d177475d1027.webpPK      1x]R›¶š  š  3           ¶([ldist/assets/batch500/cvpr26-d2595ef5f219-thumb.webpPK      1x],–ğ˜a ˜a -           ¶õldist/assets/batch500/cvpr26-d2595ef5f219.webpPK      0x]×¨A  ¨A  3           ¶rWodist/assets/batch500/cvpr26-d46ac60024ce-thumb.webpPK      /x]kóŸ°". ". -           ¶k™odist/assets/batch500/cvpr26-d46ac60024ce.webpPK      -x]Aêõ†  †  3           ¶ØÇpdist/assets/batch500/cvpr26-d537b82049f0-thumb.webpPK      -x](P»×üñ üñ -           ¶/Nqdist/assets/batch500/cvpr26-d537b82049f0.webpPK      #x]0É¡ó˜–  ˜–  3           ¶v@sdist/assets/batch500/cvpr26-d60c32bb5b82-thumb.webpPK      #x]–“Â Â -           ¶_×sdist/assets/batch500/cvpr26-d60c32bb5b82.webpPK      0x]9«`Š`Œ  `Œ  3           ¶¾™xdist/assets/batch500/cvpr26-d628f86d9aae-thumb.webpPK      0x]ë„	+(x (x -           ¶o&ydist/assets/batch500/cvpr26-d628f86d9aae.webpPK      *x]ªqÎÿ  ÿ  3           ¶â{dist/assets/batch500/cvpr26-d6bcc8b920e9-thumb.webpPK      )x]åªGŸF5 F5 -           ¶C|dist/assets/batch500/cvpr26-d6bcc8b920e9.webpPK      x]”ZØ”n  ”n  3           ¶ÔÓ€dist/assets/batch500/cvpr26-d7185fbb7459-thumb.webpPK      x]~Ñ;"šç šç -           ¶¹Bdist/assets/batch500/cvpr26-d7185fbb7459.webpPK      %x]¶®m*b  *b  3           ¶*ƒdist/assets/batch500/cvpr26-d7917ce73ebb-thumb.webpPK      %x]õƒ»­Òy Òy -           ¶ƒdist/assets/batch500/cvpr26-d7917ce73ebb.webpPK      -x]n¿¦  ¦  3           ¶6…dist/assets/batch500/cvpr26-d7b17ec33d08-thumb.webpPK      -x]@_zy(¨ (¨ -           ¶-–…dist/assets/batch500/cvpr26-d7b17ec33d08.webpPK      &x]Mğ–(–  (–  3           ¶ >ˆdist/assets/batch500/cvpr26-d820e138f804-thumb.webpPK      &x]€‰_MRÊ RÊ -           ¶Õˆdist/assets/batch500/cvpr26-d820e138f804.webpPK      2x]õÏ£·ğ=  ğ=  3           ¶¶Ÿ‹dist/assets/batch500/cvpr26-d89c1607b1ea-thumb.webpPK      2x]–Èº4š š -           ¶÷İ‹dist/assets/batch500/cvpr26-d89c1607b1ea.webpPK      x]× 4Y  4Y  3           ¶ÜüŒdist/assets/batch500/cvpr26-d96bb38aa5dc-thumb.webpPK      x]…„×Òäz äz -           ¶aVdist/assets/batch500/cvpr26-d96bb38aa5dc.webpPK      &x]Ê_VC  VC  3           ¶Ñdist/assets/batch500/cvpr26-da068d9ab742-thumb.webpPK      &x]í½5[Ğ Ğ -           ¶7dist/assets/batch500/cvpr26-da068d9ab742.webpPK      /x]Z«äÂ  Â  3           ¶R5dist/assets/batch500/cvpr26-da3c08ad5dd0-thumb.webpPK      .x]ë­ã›œ œ -           ¶¿÷dist/assets/batch500/cvpr26-da3c08ad5dd0.webpPK      %x]ÕÔãÌi  Ìi  3           ¶¦”dist/assets/batch500/cvpr26-da99374fd16d-thumb.webpPK      %x],÷¿ÙZÂ ZÂ -           ¶Ã}”dist/assets/batch500/cvpr26-da99374fd16d.webpPK      ,x]AãÕ‡2k  2k  3           ¶h@–dist/assets/batch500/cvpr26-dad5c152dade-thumb.webpPK      ,x]%Ã+vô	 ô	 -           ¶ë«–dist/assets/batch500/cvpr26-dad5c152dade.webpPK      x]dÂ{(V“  V“  3           ¶*¶˜dist/assets/batch500/cvpr26-db26f6872307-thumb.webpPK      x]ğgÀw w -           ¶ÑI™dist/assets/batch500/cvpr26-db26f6872307.webpPK      ,x]•–XÒZ  ÒZ  3           ¶2Á›dist/assets/batch500/cvpr26-dbbebab808fb-thumb.webpPK      +x]x0v> > -           ¶Uœdist/assets/batch500/cvpr26-dbbebab808fb.webpPK      0x]RFÆÖ  Ö  3           ¶¢Zdist/assets/batch500/cvpr26-dd0c975a50c1-thumb.webpPK      0x]cÄ`8± ± -           ¶ÿ0dist/assets/batch500/cvpr26-dd0c975a50c1.webpPK      %x]ÔWufŠ[  Š[  3           ¶Lâ¡dist/assets/batch500/cvpr26-de1202c2c885-thumb.webpPK      %x]é)ÀòJ òJ -           ¶'>¢dist/assets/batch500/cvpr26-de1202c2c885.webpPK      'x]×&×øÜh Üh 3           ¶d‰£dist/assets/batch500/cvpr26-de135fad9fb0-thumb.webpPK      'x]±" uô ô -           ¶‘ò¤dist/assets/batch500/cvpr26-de135fad9fb0.webpPK       x]6Š3ØH  ØH  3           ¶Ğ¬dist/assets/batch500/cvpr26-de7314a96bba-thumb.webpPK       x]
+ºÈ6 È6 -           ¶ùV¬dist/assets/batch500/cvpr26-de7314a96bba.webpPK      x]Ë¹6›~„  ~„  3           ¶­dist/assets/batch500/cvpr26-de9ac3627ea8-thumb.webpPK      x]]Q'? ? -           ¶Û®dist/assets/batch500/cvpr26-de9ac3627ea8.webpPK      x]gHIi4Ì  4Ì  3           ¶ÄR°dist/assets/batch500/cvpr26-deaf8ceabab0-thumb.webpPK      x]—”¶ª ª -           ¶I±dist/assets/batch500/cvpr26-deaf8ceabab0.webpPK      !x]ˆ÷YÁZ¾  Z¾  3           ¶>­µdist/assets/batch500/cvpr26-df6857a05d7b-thumb.webpPK      !x]Ÿy¨ ¨ -           ¶ék¶dist/assets/batch500/cvpr26-df6857a05d7b.webpPK       x]6P¿4İ  4İ  3           ¶Ünºdist/assets/batch500/cvpr26-e023b87103b6-thumb.webpPK       x]êü e  e -           ¶aL»dist/assets/batch500/cvpr26-e023b87103b6.webpPK      )x]{g±<^…  ^…  3           ¶L²¿dist/assets/batch500/cvpr26-e214245fb80c-thumb.webpPK      )x]U‚ßr r -           ¶û7Àdist/assets/batch500/cvpr26-e214245fb80c.webpPK      %x]0ü„b½  b½  3           ¶¸@Âdist/assets/batch500/cvpr26-e344901a9b30-thumb.webpPK      %x]P›´F F -           ¶kşÂdist/assets/batch500/cvpr26-e344901a9b30.webpPK      x]¹´ÏŞm  Şm  3           ¶ÈDÆdist/assets/batch500/cvpr26-e3985579af11-thumb.webpPK      x])MºN’ N’ -           ¶÷²Ædist/assets/batch500/cvpr26-e3985579af11.webpPK      0x]á]»ºã  ºã  3           ¶EÈdist/assets/batch500/cvpr26-e43be5bb8f8e-thumb.webpPK      0x]1:Kç ç -           ¶›)Édist/assets/batch500/cvpr26-e43be5bb8f8e.webpPK      2x]È¢/ùÎç  Îç  3           ¶òÍdist/assets/batch500/cvpr26-e55b4aab488b-thumb.webpPK      1x]éGÑ@« @« -           ¶ùÍdist/assets/batch500/cvpr26-e55b4aab488b.webpPK       x]™
+¶Ø…  Ø…  3           ¶œ¤Ñdist/assets/batch500/cvpr26-e5774ad580ed-thumb.webpPK       x]–¹CÇæÉ æÉ -           ¶Å*Òdist/assets/batch500/cvpr26-e5774ad580ed.webpPK      x]J›ú¹k  k  3           ¶öôÔdist/assets/batch500/cvpr26-e606904d547a-thumb.webpPK      x]ŸØqâ â -           ¶S`Õdist/assets/batch500/cvpr26-e606904d547a.webpPK       x]$¡pûX‚  X‚  3           ¶€q×dist/assets/batch500/cvpr26-e6358799eee5-thumb.webpPK       x]AÃœÎ¬, ¬, -           ¶)ô×dist/assets/batch500/cvpr26-e6358799eee5.webpPK      $x]_Á|·ÈÎ  ÈÎ  3           ¶ !Ûdist/assets/batch500/cvpr26-e65aa1c25c0c-thumb.webpPK      $x]jE#¨Ø ¨Ø -           ¶9ğÛdist/assets/batch500/cvpr26-e65aa1c25c0c.webpPK      x]GL"²–†  –†  3           ¶,ÉŞdist/assets/batch500/cvpr26-e65aefda57f7-thumb.webpPK      x]Öôå§H H -           ¶Pßdist/assets/batch500/cvpr26-e65aefda57f7.webpPK      "x]±Ùïï*x  *x  3           ¶¦oádist/assets/batch500/cvpr26-e702d10cbc58-thumb.webpPK      "x]×x<8å 8å -           ¶!èádist/assets/batch500/cvpr26-e702d10cbc58.webpPK      0x]M'èQÒ£  Ò£  3           ¶¤Íãdist/assets/batch500/cvpr26-e707837df5dd-thumb.webpPK      0x]‹½ì”] ”] -           ¶Çqädist/assets/batch500/cvpr26-e707837df5dd.webpPK      0x]Ö=bzlÌ  lÌ  3           ¶¦Ïçdist/assets/batch500/cvpr26-e786cd7d3e08-thumb.webpPK      0x]Ğ†Dv` ` -           ¶cœèdist/assets/batch500/cvpr26-e786cd7d3e08.webpPK      #x]±Ó¢†-  †-  3           ¶»ìdist/assets/batch500/cvpr26-e7c2ea113b93-thumb.webpPK      #x]PâcƒÀ  À  -           ¶åèìdist/assets/batch500/cvpr26-e7c2ea113b93.webpPK      'x]«å¸¦Üs  Üs  3           ¶>©ídist/assets/batch500/cvpr26-e8a27f165d12-thumb.webpPK      'x]x7‰…<¸ <¸ -           ¶kîdist/assets/batch500/cvpr26-e8a27f165d12.webpPK      "x]øÖü  ü  3           ¶òÕğdist/assets/batch500/cvpr26-e8bfb8fc7fbe-thumb.webpPK      "x]zX?èÇ èÇ -           ¶_Òñdist/assets/batch500/cvpr26-e8bfb8fc7fbe.webpPK      $x]Ş÷t“ÚR  ÚR  3           ¶’šödist/assets/batch500/cvpr26-e9728a39a150-thumb.webpPK      $x]|´ª ª -           ¶½íödist/assets/batch500/cvpr26-e9728a39a150.webpPK      1x]NÜ¿Øà…  à…  3           ¶²ûødist/assets/batch500/cvpr26-e9bac4cdd69f-thumb.webpPK      1x]ÄÊrR' R' -           ¶ãùdist/assets/batch500/cvpr26-e9bac4cdd69f.webpPK      -x]í—U"‚T  ‚T  3           ¶€©ûdist/assets/batch500/cvpr26-ea1fc99408de-thumb.webpPK      -x]…fv»*ª *ª -           ¶Sşûdist/assets/batch500/cvpr26-ea1fc99408de.webpPK      $x]ò^Íİä ä 3           ¶È¨ıdist/assets/batch500/cvpr26-ea41af742ace-thumb.webpPK      $x]Õ^¬†„ „ -           ¶ı®şdist/assets/batch500/cvpr26-ea41af742ace.webpPK      /x]z¤ÃìÌ½  Ì½  3           ¶P3dist/assets/batch500/cvpr26-ea49debd7197-thumb.webpPK      /x]¼Úğ< ğ< -           ¶mñdist/assets/batch500/cvpr26-ea49debd7197.webpPK      1x]0  0  3           ¶¨.dist/assets/batch500/cvpr26-eafc8b277095-thumb.webpPK      1x]·Ÿ~9 ~9 -           ¶)¼dist/assets/batch500/cvpr26-eafc8b277095.webpPK      )x]tiŒØ–Z  –Z  3           ¶òõ	dist/assets/batch500/cvpr26-eb82f8fd3126-thumb.webpPK      (x]ëş‹P¶Ë ¶Ë -           ¶ÙP
+dist/assets/batch500/cvpr26-eb82f8fd3126.webpPK      $x]MaÍ%    3           ¶Údist/assets/batch500/cvpr26-ec1fee62af5c-thumb.webpPK      $x]OBö‚  ‚  -           ¶»œdist/assets/batch500/cvpr26-ec1fee62af5c.webpPK      -x]4¡Kr¿  r¿  3           ¶ˆ½dist/assets/batch500/cvpr26-ed65705fa462-thumb.webpPK      -x]ğ:
+½¶Ø ¶Ø -           ¶K}dist/assets/batch500/cvpr26-ed65705fa462.webpPK      x]™!T‘Ìç  Ìç  3           ¶LVdist/assets/batch500/cvpr26-edb421ae8ced-thumb.webpPK      x]Éà£¿  -           ¶i>dist/assets/batch500/cvpr26-edb421ae8ced.webpPK      x]¬zUi€Ó  €Ó  3           ¶RDdist/assets/batch500/cvpr26-ee0a5e32ba44-thumb.webpPK      x]Hgƒ1¼Ç ¼Ç -           ¶#dist/assets/batch500/cvpr26-ee0a5e32ba44.webpPK      +x]îøŸn¹  ¹  3           ¶*àdist/assets/batch500/cvpr26-ee881689d0f2-thumb.webpPK      +x]_Gë{~ì ~ì -           ¶}™dist/assets/batch500/cvpr26-ee881689d0f2.webpPK      /x]eÚôÎˆˆ  ˆˆ  3           ¶F† dist/assets/batch500/cvpr26-ef116d950c84-thumb.webpPK      /x]µû*_ _ -           ¶!dist/assets/batch500/cvpr26-ef116d950c84.webpPK      /x]ƒ+ Ø|Å  |Å  3           ¶pn#dist/assets/batch500/cvpr26-ef1daa058df2-thumb.webpPK      /x]?.’Q˜e ˜e -           ¶=4$dist/assets/batch500/cvpr26-ef1daa058df2.webpPK      x]öŸ7k~, ~, 3           ¶ š'dist/assets/batch500/cvpr26-efa95a6a0477-thumb.webpPK      x]¨Š&y &y -           ¶ïÆ(dist/assets/batch500/cvpr26-efa95a6a0477.webpPK      -x]FwòGvg  vg  3           ¶`@/dist/assets/batch500/cvpr26-f02af0e77f61-thumb.webpPK      -x]§¡|y |y -           ¶'¨/dist/assets/batch500/cvpr26-f02af0e77f61.webpPK      -x]…ÅûhNÊ  NÊ  3           ¶î!1dist/assets/batch500/cvpr26-f0f764cfc460-thumb.webpPK      -x]¤˜|{şO şO -           ¶ì1dist/assets/batch500/cvpr26-f0f764cfc460.webpPK      )x]sl7ÂìŒ  ìŒ  3           ¶Ö<5dist/assets/batch500/cvpr26-f174f6ebbaab-thumb.webpPK      )x]¦_ÆhR hR -           ¶Ê5dist/assets/batch500/cvpr26-f174f6ebbaab.webpPK      2x]^N8ÔÇ  ÔÇ  3           ¶Æ8dist/assets/batch500/cvpr26-f1d601eb2131-thumb.webpPK      2x]å‡ n˜Î ˜Î -           ¶ëä8dist/assets/batch500/cvpr26-f1d601eb2131.webpPK      x]dîørˆ  rˆ  3           ¶Î³<dist/assets/batch500/cvpr26-f2a3c183b6a7-thumb.webpPK      x]À52gĞt Ğt -           ¶‘<=dist/assets/batch500/cvpr26-f2a3c183b6a7.webpPK      x]RîêÄŸ  ÄŸ  3           ¶¬±?dist/assets/batch500/cvpr26-f34e1c16e7c5-thumb.webpPK      x]™Àœ”Ôo Ôo -           ¶ÁQ@dist/assets/batch500/cvpr26-f34e1c16e7c5.webpPK      x]Ç|X  |X  3           ¶àÁCdist/assets/batch500/cvpr26-f4432cb79a35-thumb.webpPK      x]½ê¢|b |b -           ¶­Ddist/assets/batch500/cvpr26-f4432cb79a35.webpPK      !x]Ğfq5¾y  ¾y  3           ¶t}Edist/assets/batch500/cvpr26-f5dc9ed20b60-thumb.webpPK      !x]Ğ¼•Oä5 ä5 -           ¶ƒ÷Edist/assets/batch500/cvpr26-f5dc9ed20b60.webpPK      )x]¾¿‡F¬  ¬  3           ¶²-Hdist/assets/batch500/cvpr26-f65c1cb768e6-thumb.webpPK      )x]%.iĞà	 à	 -           ¶¯¯Hdist/assets/batch500/cvpr26-f65c1cb768e6.webpPK      x]h
+9q\¥  \¥  3           ¶Ú¹Jdist/assets/batch500/cvpr26-f6e3b1d99976-thumb.webpPK      x]‘?á¼¦ó ¦ó -           ¶‡_Kdist/assets/batch500/cvpr26-f6e3b1d99976.webpPK      x]0u4ú  ú  3           ¶xSOdist/assets/batch500/cvpr26-f6fefeca849e-thumb.webpPK      x]È¥/ / -           ¶áMPdist/assets/batch500/cvpr26-f6fefeca849e.webpPK      x]mKX],6  ,6  3           ¶:}Vdist/assets/batch500/cvpr26-f786543a7066-thumb.webpPK      x]?ç0†Ş  †Ş  -           ¶·³Vdist/assets/batch500/cvpr26-f786543a7066.webpPK      )x]Ş-¾ †   †  3           ¶ˆ’Wdist/assets/batch500/cvpr26-f7e87f259b69-thumb.webpPK      )x]ÿfï'V0 V0 -           ¶yXdist/assets/batch500/cvpr26-f7e87f259b69.webpPK      %x]É&hr›  ›  3           ¶JZdist/assets/batch500/cvpr26-f9088de3ab0f-thumb.webpPK      %x]3Ä¾X ¾X -           ¶måZdist/assets/batch500/cvpr26-f9088de3ab0f.webpPK      x]á%s¨jË  jË  3           ¶v>^dist/assets/batch500/cvpr26-f9e9ee0e6add-thumb.webpPK      x]CïĞÊÕ ÊÕ -           ¶1
+_dist/assets/batch500/cvpr26-f9e9ee0e6add.webpPK      $x]ÍİdB8  B8  3           ¶Fàbdist/assets/batch500/cvpr26-fa2d4d04d3df-thumb.webpPK      $x]ôÃÙ`ä  `ä  -           ¶Ùcdist/assets/batch500/cvpr26-fa2d4d04d3df.webpPK      x]š^O,’~  ’~  3           ¶„ıcdist/assets/batch500/cvpr26-fa813ce84572-thumb.webpPK      x]5ecyvv vv -           ¶g|ddist/assets/batch500/cvpr26-fa813ce84572.webpPK      -x]í†_ÃÂ Â 3           ¶(ófdist/assets/batch500/cvpr26-fc0060d49e06-thumb.webpPK      -x]]³mzM zM -           ¶;hdist/assets/batch500/cvpr26-fc0060d49e06.webpPK      &x]Â™ŠxE  xE  3           ¶ Qmdist/assets/batch500/cvpr26-fd0101d21e48-thumb.webpPK      &x]Õ$˜k´e ´e -           ¶É–mdist/assets/batch500/cvpr26-fd0101d21e48.webpPK      *x]wråÅ¬H  ¬H  3           ¶Èündist/assets/batch500/cvpr26-fd3cbd45946b-thumb.webpPK      *x]¿S¾ºA ºA -           ¶ÅEodist/assets/batch500/cvpr26-fd3cbd45946b.webpPK      0x]Š³çä<»  <»  3           ¶Ê‡pdist/assets/batch500/cvpr26-fd4191927f95-thumb.webpPK      0x]%p>¼ƒ ¼ƒ -           ¶WCqdist/assets/batch500/cvpr26-fd4191927f95.webpPK       x]EÙ¶ ¶ 3           ¶^Çudist/assets/batch500/cvpr26-fdbc69f0d759-thumb.webpPK       x]Ç²Î9TÜ TÜ -           ¶eØvdist/assets/batch500/cvpr26-fdbc69f0d759.webpPK      2x]I†ß5Î  Î  3           ¶µ{dist/assets/batch500/cvpr26-fe2af46d592f-thumb.webpPK      2x]&(2Z~9 ~9 -           ¶]ƒ|dist/assets/batch500/cvpr26-fe2af46d592f.webpPK      $x]­°¿îèu  èu  3           ¶&½dist/assets/batch500/cvpr26-fe2c2aad5f5a-thumb.webpPK      $x]¶og‡  -           ¶_3€dist/assets/batch500/cvpr26-fe2c2aad5f5a.webpPK      x]•D]òö  ö  3           ¶Ä6‚dist/assets/batch500/cvpr26-feb6f3f38a70-thumb.webpPK      x]YÄ†% †% -           ¶È‚dist/assets/batch500/cvpr26-feb6f3f38a70.webpPK      .x]ç×9cBŸ  BŸ  3           ¶Üí„dist/assets/batch500/cvpr26-fed32acfb776-thumb.webpPK      .x]‰æLp$ p$ -           ¶o…dist/assets/batch500/cvpr26-fed32acfb776.webpPK     Cx]ÈëDD;  D;  0           ¤*²ˆdist/assets/batch500/neurips2026-aeon-thumb.webpPK     Cx]dJàÈÄ×  Ä×  *           ¤¼íˆdist/assets/batch500/neurips2026-aeon.webpPK     Cx]8â3tr  tr  1           ¤ÈÅ‰dist/assets/batch500/neurips2026-anymo-thumb.webpPK     Cx]aÑddã dã +           ¤‹8Šdist/assets/batch500/neurips2026-anymo.webpPK     Cx]6.ä  ä  3           ¤8Œdist/assets/batch500/neurips2026-bimogen-thumb.webpPK     Cx]`T ®Jp Jp -           ¤m=dist/assets/batch500/neurips2026-bimogen.webpPK     Cx]Ù„»e  e  5           ¤®‘dist/assets/batch500/neurips2026-deja-view-thumb.webpPK     Cx]¹3‰Ô˜b ˜b /           ¤Y’dist/assets/batch500/neurips2026-deja-view.webpPK     Cx]Ai³.F  .F  7           ¤>v“dist/assets/batch500/neurips2026-everanimate-thumb.webpPK     Cx]L4c:† :† 1           ¤Á¼“dist/assets/batch500/neurips2026-everanimate.webpPK     Cx]Ê’šëÖ‘  Ö‘  6           ¤JC•dist/assets/batch500/neurips2026-stablehand-thumb.webpPK     Cx]¨Ğ“¥DÄ DÄ 0           ¤tÕ•dist/assets/batch500/neurips2026-stablehand.webpPK     Cx]5¶èÜW  ÜW  6           ¤š˜dist/assets/batch500/neurips2026-worldtrace-thumb.webpPK     Cx]pb6a 6a 0           ¤6ò˜dist/assets/batch500/neurips2026-worldtrace.webpPK     è¨x]û8ä–Ô  –Ô  9           ¤ºSšdist/assets/batch500/neurips2026-action-images-thumb.webpPK     è¨x]ªŒ{gÄ Ä 3           ¤§(›dist/assets/batch500/neurips2026-action-images.webpPK     è¨x];¯“»ªS  ªS  7           ¤¼:Ÿdist/assets/batch500/neurips2026-anchorworld-thumb.webpPK     è¨x]j>ÅX< < 1           ¤»Ÿdist/assets/batch500/neurips2026-anchorworld.webpPK     è¨x]Ò¿éN@  N@  6           ¤&Ë dist/assets/batch500/neurips2026-dynatokens-thumb.webpPK     è¨x]š“µ‹Âô  Âô  0           ¤È¡dist/assets/batch500/neurips2026-dynatokens.webpPK     è¨x]ÑOÛhpQ  pQ  4           ¤Ø ¢dist/assets/batch500/neurips2026-fast-wam-thumb.webpPK     è¨x],„–b b .           ¤šR¢dist/assets/batch500/neurips2026-fast-wam.webpPK     è¨x]W=|jzL  zL  5           ¤H^£dist/assets/batch500/neurips2026-longscape-thumb.webpPK     è¨x]¤Áb[ [ /           ¤«£dist/assets/batch500/neurips2026-longscape.webpPK     è¨x]œ‡¸u  ¸u  4           ¤€¥dist/assets/batch500/neurips2026-one-shot-thumb.webpPK     è¨x])0Ÿv
+l 
+l .           ¤Š|¥dist/assets/batch500/neurips2026-one-shot.webpPK     è¨x]ÛşúûŒ$  Œ$  C           ¤àè§dist/assets/batch500/neurips2026-semantic-motion-anchors-thumb.webpPK     è¨x]¤Ô$‚‘  ‚‘  =           ¤Í¨dist/assets/batch500/neurips2026-semantic-motion-anchors.webpPK     ¢0z]›R"O@I  @I  2           ¤ªŸ¨dist/assets/batch500/neurips2026-gensfm-thumb.webpPK     ¢0z]›ş¯·\7 \7 ,           ¤:é¨dist/assets/batch500/neurips2026-gensfm.webpPK     ¢0z]”Ä^<  ^<  3           ¤à ªdist/assets/batch500/neurips2026-no-pose-thumb.webpPK     ¢0z]1˜c¦j ¦j -           ¤]ªdist/assets/batch500/neurips2026-no-pose.webpPK     ¢0z]ß Ìd_  d_  1           ¤€È«dist/assets/batch500/neurips2026-phymo-thumb.webpPK     ¢0z]ã<Eù\/ \/ +           ¤3(¬dist/assets/batch500/neurips2026-phymo.webpPK     ¢0z]FzšÄ0}  0}  3           ¤ØW­dist/assets/batch500/neurips2026-proprio-thumb.webpPK     ¢0z]V	g  -           ¤YÕ­dist/assets/batch500/neurips2026-proprio.webpPK     ¢0z]Œ©zÅC  C  =           ¤¼Ù°dist/assets/batch500/neurips2026-stable-worldmodel-thumb.webpPK     ¢0z]—¥ùqÖ™ Ö™ 7           ¤+±dist/assets/batch500/neurips2026-stable-worldmodel.webpPK     ¢0z]O”ùxŒE  ŒE  0           ¤V·²dist/assets/batch500/neurips2026-t2mo-thumb.webpPK     ¢0z]á
+ÿO¦ù  ¦ù  *           ¤0ı²dist/assets/batch500/neurips2026-t2mo.webpPK     ¢0z]º¥ˆ¢.”  .”  5           ¤÷³dist/assets/batch500/neurips2026-webspline-thumb.webpPK     ¢0z]VyãÖc Öc /           ¤Ÿ‹´dist/assets/batch500/neurips2026-webspline.webpPK     0{]w2Ïı<’  <’  8           ¤Âï¶dist/assets/batch500/neurips2026-deformmaster-thumb.webpPK     0{]"ô¿	6  6  2           ¤T‚·dist/assets/batch500/neurips2026-deformmaster.webpPK     0{]û¯ƒdc  dc  6           ¤Ú¢ºdist/assets/batch500/neurips2026-hilbertgen-thumb.webpPK     0{]dk‰¸€— €— 0           ¤’»dist/assets/batch500/neurips2026-hilbertgen.webpPK     0{]±ó&	ğK  ğK  9           ¤`½dist/assets/batch500/neurips2026-imagine3d-llm-thumb.webpPK     0{]Ï2ÆÅº º 3           ¤§ê½dist/assets/batch500/neurips2026-imagine3d-llm.webpPK     0{]G6À¼m  ¼m  3           ¤²÷¾dist/assets/batch500/neurips2026-meshfim-thumb.webpPK     0{]-OôĞÜ Ü -           ¤¿e¿dist/assets/batch500/neurips2026-meshfim.webpPK     0{]RŠ™  Š™  0           ¤æõÀdist/assets/batch500/neurips2026-moca-thumb.webpPK     0{]{Z(Ğš Ğš *           ¤¾Ádist/assets/batch500/neurips2026-moca.webpPK     0{];R©¶îÔ  îÔ  3           ¤Ö*Ädist/assets/batch500/neurips2026-rigel3d-thumb.webpPK     0{]İğ|²î~ î~ -           ¤ Ådist/assets/batch500/neurips2026-rigel3d.webpPK     0{]–Âğd=  d=  7           ¤NÊdist/assets/batch500/neurips2026-structparts-thumb.webpPK     0{]¶Ö¦µX} X} 1           ¤½Êdist/assets/batch500/neurips2026-structparts.webpPK     á0|]B?`  `  2           ¤®:Ìdist/assets/batch500/neurips2026-auteur-thumb.webpPK     á0|]şí±s s ,           ¤›Ìdist/assets/batch500/neurips2026-auteur.webpPK     á0|]ôÒ(Åªh  ªh  9           ¤òÎdist/assets/batch500/neurips2026-diffusion-drf-thumb.webpPK     á0|]l§8„; „; 3           ¤ówÎdist/assets/batch500/neurips2026-diffusion-drf.webpPK     á0|]§~´G  ´G  9           ¤È³Ïdist/assets/batch500/neurips2026-faithfulfaces-thumb.webpPK     á0|]ºnÔá  Ôá  3           ¤ÓûÏdist/assets/batch500/neurips2026-faithfulfaces.webpPK     á0|]3Üe© ƒ   ƒ  0           ¤øİĞdist/assets/batch500/neurips2026-lamo-thumb.webpPK     á0|]ş'Zå Zå *           ¤FaÑdist/assets/batch500/neurips2026-lamo.webpPK     á0|]Àø®TÜ]  Ü]  4           ¤èFÓdist/assets/batch500/neurips2026-phyprobe-thumb.webpPK     á0|]%•“V V .           ¤¥Ódist/assets/batch500/neurips2026-phyprobe.webpPK     á0|]	\UYŠñ  Šñ  0           ¤ üÔdist/assets/batch500/neurips2026-pila-thumb.webpPK     á0|]")šœ0¯ 0¯ *           ¤ØíÕdist/assets/batch500/neurips2026-pila.webpPK     á0|]Ö‘ƒå„Ğ  „Ğ  :           ¤PÚdist/assets/batch500/neurips2026-socialdirector-thumb.webpPK     á0|]–›ÕàĞ Ğ 4           ¤,nÛdist/assets/batch500/neurips2026-socialdirector.webpPK     ç0}]¯¢‰ÚÄ‰  Ä‰  1           ¤N€Şdist/assets/batch500/neurips2026-blarm-thumb.webpPK     ç0}]ĞAlt4î 4î +           ¤a
+ßdist/assets/batch500/neurips2026-blarm.webpPK     ç0}]³i–¿  –¿  2           ¤Şøàdist/assets/batch500/neurips2026-nrf-gs-thumb.webpPK     ç0}]‰Ì
+zr zr ,           ¤Ä¸ádist/assets/batch500/neurips2026-nrf-gs.webpPK     ç0}]+»µÁLi  Li  6           ¤ˆ+ædist/assets/batch500/neurips2026-omniselect-thumb.webpPK     ç0}]®TéÁ°M °M 0           ¤(•ædist/assets/batch500/neurips2026-omniselect.webpPK     ç0}]+mîĞQ  ĞQ  1           ¤&ãçdist/assets/batch500/neurips2026-peach-thumb.webpPK     ç0}]ÜÅP.&$ &$ +           ¤E5èdist/assets/batch500/neurips2026-peach.webpPK     ç0}]ôôÆLu  u  1           ¤´Yédist/assets/batch500/neurips2026-sp2ec-thumb.webpPK     ç0}]Iİ¤g6= 6= +           ¤Ïédist/assets/batch500/neurips2026-sp2ec.webpPK     ç0}]s˜=ÇF³  F³  5           ¤”ìdist/assets/batch500/neurips2026-turbovggt-thumb.webpPK     ç0}]r!i1Ğ  Ğ  /           ¤-Àìdist/assets/batch500/neurips2026-turbovggt.webpPK     ç0}]¢±A¤6„  6„  5           ¤Jáîdist/assets/batch500/neurips2026-twinprune-thumb.webpPK     ç0}]Â¿lò ò /           ¤Óeïdist/assets/batch500/neurips2026-twinprune.webpPK     f0~]|WÇøl  øl  0           ¤{ñdist/assets/batch500/neurips2026-cart-thumb.webpPK     f0~]'(B¢ B¢ *           ¤Xèñdist/assets/batch500/neurips2026-cart.webpPK     f0~]ApJp  p  =           ¤âŠódist/assets/batch500/neurips2026-conditional-splat-thumb.webpPK     f0~]¹8t± t± 7           ¤­)ôdist/assets/batch500/neurips2026-conditional-splat.webpPK     f0~]Ff6^Ğ  Ğ  1           ¤vÛödist/assets/batch500/neurips2026-ghost-thumb.webpPK     f0~]ò#¹«"Ö "Ö +           ¤•]÷dist/assets/batch500/neurips2026-ghost.webpPK     f0~]ÑÕ¦Œ²  Œ²  :           ¤ 4ùdist/assets/batch500/neurips2026-horizon-stream-thumb.webpPK     f0~]™7ë5f f 4           ¤äæùdist/assets/batch500/neurips2026-horizon-stream.webpPK     f0~]2ò
+¥ön  ön  1           ¤œşdist/assets/batch500/neurips2026-prism-thumb.webpPK     f0~]&j„Şu Şu +           ¤áqşdist/assets/batch500/neurips2026-prism.webpPK     f0~] Ğ´
+ş˜  ş˜  6           ¤èÿdist/assets/batch500/neurips2026-regimevggt-thumb.webpPK     f0~]5ÜWÚÔ_ Ô_ 0           ¤Z dist/assets/batch500/neurips2026-regimevggt.webpPK     f0~]]©5hB  B  3           ¤|ádist/assets/batch500/neurips2026-volfill-thumb.webpPK     f0~]:5ÏÄå  Äå  -           ¤Ñ#dist/assets/batch500/neurips2026-volfill.webpPK     0]è‚É•<V  <V  6           ¤à	dist/assets/batch500/neurips2026-archattend-thumb.webpPK     0]5Áºö9 ö9 0           ¤p`dist/assets/batch500/neurips2026-archattend.webpPK     0]Èí•Rö…  ö…  /           ¤´šdist/assets/batch500/neurips2026-eps-thumb.webpPK     0]ï/0˜d ˜d )           ¤÷ dist/assets/batch500/neurips2026-eps.webpPK     0]g]qĞ)  Ğ)  2           ¤Ö…	dist/assets/batch500/neurips2026-grefem-thumb.webpPK     0]~w>ĞÒ›  Ò›  ,           ¤ö¯	dist/assets/batch500/neurips2026-grefem.webpPK     0]½ÃjÓ  jÓ  4           ¤L
+dist/assets/batch500/neurips2026-ll-score-thumb.webpPK     0]	k‘ ú ú .           ¤Îdist/assets/batch500/neurips2026-ll-score.webpPK     0]ÛlKH9  9  0           ¤9dist/assets/batch500/neurips2026-mess-thumb.webpPK     0]lÁÄ   *           ¤prdist/assets/batch500/neurips2026-mess.webpPK     0]Z~kíL•  L•  5           ¤Òxdist/assets/batch500/neurips2026-pygmalion-thumb.webpPK     0]0O‰r< r< /           ¤qdist/assets/batch500/neurips2026-pygmalion.webpPK     0]ª{sc†Q  †Q  7           ¤0Kdist/assets/batch500/neurips2026-token-quant-thumb.webpPK     0]É†8³B B 1           ¤dist/assets/batch500/neurips2026-token-quant.webpPK     ĞUƒ]‰|÷ìšH  šH  6           ¤œ±dist/assets/batch500/neurips2026-anchor3dgs-thumb.webpPK     ĞUƒ]R“U’  0           ¤Šúdist/assets/batch500/neurips2026-anchor3dgs.webpPK     ĞUƒ]®Ñçt[  t[  5           ¤è‰dist/assets/batch500/neurips2026-articraft-thumb.webpPK     ĞUƒ]&ÂL*] *] /           ¤¯ådist/assets/batch500/neurips2026-articraft.webpPK     ĞUƒ]Ô>·û,\  ,\  1           ¤&Cdist/assets/batch500/neurips2026-birth-thumb.webpPK     ĞUƒ]t#Ÿm~J ~J +           ¤¡Ÿdist/assets/batch500/neurips2026-birth.webpPK     ĞUƒ]ÓÈâ3  â3  3           ¤hêdist/assets/batch500/neurips2026-q-probe-thumb.webpPK     ĞUƒ]µş— Êó  Êó  -           ¤›dist/assets/batch500/neurips2026-q-probe.webpPK     ĞUƒ]iGtßb  b  4           ¤°dist/assets/batch500/neurips2026-raytun3r-thumb.webpPK     ĞUƒ]ÊÑä.Â  .Â  .           ¤d1dist/assets/batch500/neurips2026-raytun3r.webpPK     ĞUƒ]fón/  n/  3           ¤Şódist/assets/batch500/neurips2026-setdiff-thumb.webpPK     ĞUƒ]˜®BñäÚ  äÚ  -           ¤#dist/assets/batch500/neurips2026-setdiff.webpPK     ĞUƒ]:¦2V  2V  4           ¤Ìşdist/assets/batch500/neurips2026-unisharp-thumb.webpPK     ĞUƒ]µ‚"18Ê 8Ê .           ¤PUdist/assets/batch500/neurips2026-unisharp.webpPK     âUƒ]Ë¿f¶P  ¶P  7           ¤Ôdist/assets/batch500/neurips2026-av-flamingo-thumb.webpPK     âUƒ]=’÷1† † 1           ¤ßpdist/assets/batch500/neurips2026-av-flamingo.webpPK     âUƒ]Ke2ğš  ğš  1           ¤´‹dist/assets/batch500/neurips2026-baton-thumb.webpPK     âUƒ]ÅÁXÿ? ? +           ¤ó& dist/assets/batch500/neurips2026-baton.webpPK     âUƒ]".Ûbg  bg  4           ¤Hf#dist/assets/batch500/neurips2026-gs-codec-thumb.webpPK     âUƒ]ò‰.³„Â „Â .           ¤üÍ#dist/assets/batch500/neurips2026-gs-codec.webpPK     âUƒ]Ó™ÁqšW  šW  0           ¤Ì%dist/assets/batch500/neurips2026-mast-thumb.webpPK     âUƒ]|ŒéN<& <& *           ¤´è%dist/assets/batch500/neurips2026-mast.webpPK     âUƒ]‹ıl'äø  äø  0           ¤8(dist/assets/batch500/neurips2026-nava-thumb.webpPK     âUƒ]˜¥\*l *l *           ¤j)dist/assets/batch500/neurips2026-nava.webpPK     âUƒ]€¾-B]  B]  8           ¤Üt-dist/assets/batch500/neurips2026-robust-audio-thumb.webpPK     âUƒ]>	D{ D{ 2           ¤tÒ-dist/assets/batch500/neurips2026-robust-audio.webpPK     âUƒ]ÿëæ\6  \6  9           ¤N/dist/assets/batch500/neurips2026-sr-prominence-thumb.webpPK     âUƒ]ü+F™ŞÈ  ŞÈ  3           ¤»„/dist/assets/batch500/neurips2026-sr-prominence.webpPK     öR„]%ßĞd  Ğd  0           ¤êM0dist/assets/batch500/neurips2026-elma-thumb.webpPK     öR„]å3Ò|:t :t *           ¤³0dist/assets/batch500/neurips2026-elma.webpPK     öR„]Û€Ë*^  *^  0           ¤Š'3dist/assets/batch500/neurips2026-hope-thumb.webpPK     öR„]®
+]P{ P{ *           ¤†3dist/assets/batch500/neurips2026-hope.webpPK     öR„])ö9PÂI  ÂI  3           ¤š5dist/assets/batch500/neurips2026-invaria-thumb.webpPK     öR„]#Úf¾  ¾  -           ¤­K5dist/assets/batch500/neurips2026-invaria.webpPK     öR„]é`2¼E  ¼E  7           ¤¶l6dist/assets/batch500/neurips2026-lookalike3d-thumb.webpPK     öR„]F`R½ R½ 1           ¤Ç²6dist/assets/batch500/neurips2026-lookalike3d.webpPK     öR„]ºŸ„Lx™  x™  8           ¤hp8dist/assets/batch500/neurips2026-real2sim-hoi-thumb.webpPK     öR„]RUŞ2 2 2           ¤6
+9dist/assets/batch500/neurips2026-real2sim-hoi.webpPK     öR„]ã48sN=  N=  1           ¤¸<dist/assets/batch500/neurips2026-s2mdf-thumb.webpPK     öR„]ú§ú^ ^ +           ¤UJ<dist/assets/batch500/neurips2026-s2mdf.webpPK     öR„]!4ßô$Å  $Å  9           ¤ü\>dist/assets/batch500/neurips2026-seeing-speech-thumb.webpPK     öR„]ˆñúÀ$ş $ş 3           ¤w"?dist/assets/batch500/neurips2026-seeing-speech.webpPK     ÂY†]UaX    1           ¤ì Bdist/assets/batch500/neurips2026-affex-thumb.webpPK     ÂY†]ÿsdm  dm  +           ¤K?Bdist/assets/batch500/neurips2026-affex.webpPK     ÂY†]5¸KâX  âX  6           ¤ø¬Bdist/assets/batch500/neurips2026-depth2pose-thumb.webpPK     ÂY†]Á”·l,Q ,Q 0           ¤.Cdist/assets/batch500/neurips2026-depth2pose.webpPK     ÂY†]¨a]ŸÔr  Ôr  6           ¤¨WDdist/assets/batch500/neurips2026-focusdepth-thumb.webpPK     ÂY†]áF Ø Ø 0           ¤ĞÊDdist/assets/batch500/neurips2026-focusdepth.webpPK     ÂY†]ñ	m²¬  ²¬  5           ¤¬£Fdist/assets/batch500/neurips2026-fuseadapt-thumb.webpPK     ÂY†]Ÿ"{è è /           ¤±PGdist/assets/batch500/neurips2026-fuseadapt.webpPK     ÂY†]%JÛÉò  ò  7           ¤ædJdist/assets/batch500/neurips2026-s2d-keymask-thumb.webpPK     ÂY†]5í¡u±  ±  1           ¤-…Jdist/assets/batch500/neurips2026-s2d-keymask.webpPK     ÂY†]:İÓwl  l  2           ¤7Kdist/assets/batch500/neurips2026-s2smvs-thumb.webpPK     ÂY†]¤£ÍÙäk äk ,           ¤ì£Kdist/assets/batch500/neurips2026-s2smvs.webpPK     ÂY†]WX9LH  LH  7           ¤Mdist/assets/batch500/neurips2026-vincie-next-thumb.webpPK     ÂY†]ˆ±
+,& ,& 1           ¤»XMdist/assets/batch500/neurips2026-vincie-next.webpPK      ]‡]Rxr†<O  <O  D           ¤6Ndist/assets/batch500/neurips2026-dimp-dynamic-point-cloud-thumb.webpPK      ]‡];æÅ|Ğ Ğ >           ¤ÔÎNdist/assets/batch500/neurips2026-dimp-dynamic-point-cloud.webpPK      ]‡]ÏDQ#22  22  @           ¤ çOdist/assets/batch500/neurips2026-instruct-particulate-thumb.webpPK      ]‡])Ÿ¨O O :           ¤Pdist/assets/batch500/neurips2026-instruct-particulate.webpPK      ]‡]½&+JØ  JØ  ;           ¤şhQdist/assets/batch500/neurips2026-pack3d-geometry-thumb.webpPK      ]‡]GøJº¯ º¯ 5           ¤¡ARdist/assets/batch500/neurips2026-pack3d-geometry.webpPK      ]‡]“"A´Š  ´Š  8           ¤®ñUdist/assets/batch500/neurips2026-samor-motion-thumb.webpPK      ]‡]Ó1tˆ„ ˆ„ 2           ¤¸|Vdist/assets/batch500/neurips2026-samor-motion.webpPK      ]‡]Â˜?¤²  ¤²  9           ¤Zdist/assets/batch500/neurips2026-scenescaffold-thumb.webpPK      ]‡]¿=n²Ôí Ôí 3           ¤‹´Zdist/assets/batch500/neurips2026-scenescaffold.webpPK      ]‡]Ñ{.(Ìr  Ìr  B           ¤°¢]dist/assets/batch500/neurips2026-shared-canonical-frame-thumb.webpPK      ]‡]/“ĞÜ“ Ü“ <           ¤Ü^dist/assets/batch500/neurips2026-shared-canonical-frame.webpPK      ]‡]‚ ^›  ^›  ?           ¤ª_dist/assets/batch500/neurips2026-ssr3d-llm-grounding-thumb.webpPK      ]‡]¶KDšZ šZ 9           ¤ÍE`dist/assets/batch500/neurips2026-ssr3d-llm-grounding.webpPK     a0ˆ]“›`„P  „P  1           ¤¾ bdist/assets/batch500/neurips2026-3dspa-thumb.webpPK     a0ˆ]X>>Ì  +           ¤‘ñbdist/assets/batch500/neurips2026-3dspa.webpPK     a0ˆ]Ô¨="şa  şa  3           ¤êddist/assets/batch500/neurips2026-dcr-sam-thumb.webpPK     a0ˆ]H»ŒÿV« V« -           ¤9fddist/assets/batch500/neurips2026-dcr-sam.webpPK     a0ˆ]áV¿›H|  H|  @           ¤Úfdist/assets/batch500/neurips2026-dynamic-query-budget-thumb.webpPK     a0ˆ];,ª€& €& :           ¤€fdist/assets/batch500/neurips2026-dynamic-query-budget.webpPK     a0ˆ]‘9´ĞO  ĞO  4           ¤Xµhdist/assets/batch500/neurips2026-f2g-pose-thumb.webpPK     a0ˆ]üÓuìÃ ìÃ .           ¤zidist/assets/batch500/neurips2026-f2g-pose.webpPK     a0ˆ]Ìbµv4  4  0           ¤²Éjdist/assets/batch500/neurips2026-gmos-thumb.webpPK     a0ˆ]7}Êv&ï &ï *           ¤4Ikdist/assets/batch500/neurips2026-gmos.webpPK     a0ˆ]±Ìè_ò€  ò€  1           ¤¢8mdist/assets/batch500/neurips2026-ideal-thumb.webpPK     a0ˆ]€x¿š(- (- +           ¤ã¹mdist/assets/batch500/neurips2026-ideal.webpPK     a0ˆ]À×«pŞX  ŞX  5           ¤Tçqdist/assets/batch500/neurips2026-semodepth-thumb.webpPK     a0ˆ]“‡Ğ•”Ó ”Ó /           ¤…@rdist/assets/batch500/neurips2026-semodepth.webpPK     1Š]'š@ûY  Y  3           ¤ftdist/assets/batch500/neurips2026-bernini-thumb.webpPK     1Š]PvÏF F -           ¤½mtdist/assets/batch500/neurips2026-bernini.webpPK     1Š]@ú0Úg  Úg  6           ¤Nşudist/assets/batch500/neurips2026-bitresedit-thumb.webpPK     1Š]ÖVº` º` 0           ¤|fvdist/assets/batch500/neurips2026-bitresedit.webpPK     1Š]yŸâŠ  âŠ  5           ¤„Çxdist/assets/batch500/neurips2026-egostream-thumb.webpPK     1Š]‰9Œ¨ù ¨ù /           ¤¹Rydist/assets/batch500/neurips2026-egostream.webpPK     1Š]£/5X2R  2R  0           ¤®L{dist/assets/batch500/neurips2026-pisa-thumb.webpPK     1Š]ÙM5Í  *           ¤.Ÿ{dist/assets/batch500/neurips2026-pisa.webpPK     1Š]U3Z­  Z­  0           ¤½|dist/assets/batch500/neurips2026-sala-thumb.webpPK     1Š]–0b!`å `å *           ¤6k}dist/assets/batch500/neurips2026-sala.webpPK     1Š]i°»ö9  ö9  3           ¤ŞP€dist/assets/batch500/neurips2026-solaris-thumb.webpPK     1Š]÷äCäÊ  äÊ  -           ¤%‹€dist/assets/batch500/neurips2026-solaris.webpPK     1Š]¹†¤Z.  Z.  3           ¤TVdist/assets/batch500/neurips2026-tango3d-thumb.webpPK     1Š]§»n6 n6 -           ¤ÿ„dist/assets/batch500/neurips2026-tango3d.webpPK     0‹]	÷3êz  êz  3           ¤¸»‚dist/assets/batch500/neurips2026-gate-ad-thumb.webpPK     0‹]-ø¢Ü$º $º -           ¤ó6ƒdist/assets/batch500/neurips2026-gate-ad.webpPK     0‹] ÙÓ–*Y  *Y  1           ¤bñ„dist/assets/batch500/neurips2026-motif-thumb.webpPK     0‹]RÑ²~] ~] +           ¤ÛJ…dist/assets/batch500/neurips2026-motif.webpPK     0‹]NY÷îV  îV  8           ¤¢¨†dist/assets/batch500/neurips2026-paretoslider-thumb.webpPK     0‹]í‰88 88 2           ¤æÿ†dist/assets/batch500/neurips2026-paretoslider.webpPK     0‹]Ï‘{YK  K  1           ¤n8ˆdist/assets/batch500/neurips2026-sigma-thumb.webpPK     0‹]ùşêÀ êÀ +           ¤¿ƒˆdist/assets/batch500/neurips2026-sigma.webpPK     0‹]F Ôe~‹  ~‹  <           ¤òDŠdist/assets/batch500/neurips2026-streamingharness-thumb.webpPK     0‹]©ûÜM ÜM 6           ¤ÊĞŠdist/assets/batch500/neurips2026-streamingharness.webpPK     0‹]\m‘äg  äg  6           ¤údist/assets/batch500/neurips2026-tardis-bcr-thumb.webpPK     0‹]D~Ñ°fá fá 0           ¤2‡dist/assets/batch500/neurips2026-tardis-bcr.webpPK     0‹]ÊŸcÊ1  Ê1  1           ¤æhdist/assets/batch500/neurips2026-v-pvp-thumb.webpPK     0‹]ÖZğˆhÏ  hÏ  +           ¤ÿšdist/assets/batch500/neurips2026-v-pvp.webpPK     õ0Œ]emšVÊ|  Ê|  /           ¤°jdist/assets/batch500/neurips2026-bgs-thumb.webpPK     õ0Œ]…3a…Ø) Ø) )           ¤Ççdist/assets/batch500/neurips2026-bgs.webpPK     õ0Œ]l+[Äà  à  <           ¤æ“dist/assets/batch500/neurips2026-compactattention-thumb.webpPK     õ0Œ]Úëª( ª( 6           ¤ £“dist/assets/batch500/neurips2026-compactattention.webpPK     õ0Œ]F£ÚµvT  vT  7           ¤Ì•dist/assets/batch500/neurips2026-flow-map-lm-thumb.webpPK     õ0Œ]gßF b  b 1           ¤é –dist/assets/batch500/neurips2026-flow-map-lm.webpPK     õ0Œ]”KÙ$<d  <d  6           ¤Xƒ—dist/assets/batch500/neurips2026-genrm-flow-thumb.webpPK     õ0Œ]*?W¾‡ ¾‡ 0           ¤èç—dist/assets/batch500/neurips2026-genrm-flow.webpPK     õ0Œ]p¤E±  ±  3           ¤ôo™dist/assets/batch500/neurips2026-proclip-thumb.webpPK     õ0Œ]ğ¬ÔNàL àL -           ¤W!šdist/assets/batch500/neurips2026-proclip.webpPK     õ0Œ]C¯µ‘˜³  ˜³  /           ¤‚nœdist/assets/batch500/neurips2026-tpc-thumb.webpPK     õ0Œ]=²øÄ øÄ )           ¤g"dist/assets/batch500/neurips2026-tpc.webpPK     õ0Œ]Û®ŠÆ‚  Æ‚  4           ¤¦çŸdist/assets/batch500/neurips2026-worldvln-thumb.webpPK     õ0Œ]õ\ÔÎ"Ò "Ò .           ¤¾j dist/assets/batch500/neurips2026-worldvln.webpPK     s/] =Ótk  tk  1           ¤,=¢dist/assets/batch500/neurips2026-braco-thumb.webpPK     s/]¥V`¢ ¢ +           ¤ï¨¢dist/assets/batch500/neurips2026-braco.webpPK     s/]¿*». a   a  /           ¤HK¤dist/assets/batch500/neurips2026-elf-thumb.webpPK     s/]OºÈirJ rJ )           ¤5­¤dist/assets/batch500/neurips2026-elf.webpPK     s/]wÜ¹®’…  ’…  4           ¤î÷¥dist/assets/batch500/neurips2026-falcon-x-thumb.webpPK     s/]1ü‡Tè¼ è¼ .           ¤Ò}¦dist/assets/batch500/neurips2026-falcon-x.webpPK     s/]İ…Ûh…  h…  9           ¤;¨dist/assets/batch500/neurips2026-leansearch-v2-thumb.webpPK     s/]‰ŒŸÔô Ôô 3           ¤ÅÀ¨dist/assets/batch500/neurips2026-leansearch-v2.webpPK     s/]+5¿‡˜U  ˜U  1           ¤êµªdist/assets/batch500/neurips2026-mappo-thumb.webpPK     s/]V9”#Ê! Ê! +           ¤Ñ«dist/assets/batch500/neurips2026-mappo.webpPK     s/]ŞXÌ¸ö@  ö@  0           ¤ä-¬dist/assets/batch500/neurips2026-moto-thumb.webpPK     s/]Tó´f¸ f¸ *           ¤(o¬dist/assets/batch500/neurips2026-moto.webpPK     s/]S›Pã‚)  ‚)  4           ¤Ö'®dist/assets/batch500/neurips2026-streamov-thumb.webpPK     s/]€Ø¶p  p  .           ¤ªQ®dist/assets/batch500/neurips2026-streamov.webpPK     ›0]™`ÛÜæL  æL  5           ¤fà®dist/assets/batch500/neurips2026-agent-tom-thumb.webpPK     ›0]Â%Ò(ÀD ÀD /           ¤Ÿ-¯dist/assets/batch500/neurips2026-agent-tom.webpPK     ›0]qRQÅP  P  4           ¤¬r°dist/assets/batch500/neurips2026-cola-dlm-thumb.webpPK     ›0];êJ3FÈ FÈ .           ¤Ã°dist/assets/batch500/neurips2026-cola-dlm.webpPK     ›0]zésÚÀ  À  8           ¤ ‹²dist/assets/batch500/neurips2026-deltaprompts-thumb.webpPK     ›0]Öj8ßø± ø± 2           ¤L³dist/assets/batch500/neurips2026-deltaprompts.webpPK     ›0]ã;g  g  2           ¤Jşµdist/assets/batch500/neurips2026-excomm-thumb.webpPK     ›0]îîK0† 0† ,           ¤¦e¶dist/assets/batch500/neurips2026-excomm.webpPK     ›0]tY;x  x  4           ¤ ì¸dist/assets/batch500/neurips2026-langflow-thumb.webpPK     ›0]İAìR¸T ¸T .           ¤êy¹dist/assets/batch500/neurips2026-langflow.webpPK     ›0]Ëq]aö~  ö~  7           ¤îÎ»dist/assets/batch500/neurips2026-rrd-rubrics-thumb.webpPK     ›0]£|—¬ä ¬ä 1           ¤9N¼dist/assets/batch500/neurips2026-rrd-rubrics.webpPK     ›0]âš@ş	 ş	 4           ¤43¾dist/assets/batch500/neurips2026-tsqagent-thumb.webpPK     ›0]çLÃåX X .           ¤„=¿dist/assets/batch500/neurips2026-tsqagent.webpPK     n0“]×!ylu  lu  A           ¤(OÃdist/assets/batch500/neurips2026-ares-reasoning-effort-thumb.webpPK     n0“]©4‹N¸	 ¸	 ;           ¤óÄÃdist/assets/batch500/neurips2026-ares-reasoning-effort.webpPK     n0“]¼l?Í e   e  ?           ¤ÏÆdist/assets/batch500/neurips2026-compact-so3-pruning-thumb.webpPK     n0“]µ	d d 9           ¤a4Çdist/assets/batch500/neurips2026-compact-so3-pruning.webpPK     n0“]?oğ    A           ¤Ò˜Èdist/assets/batch500/neurips2026-dual-pathway-circuits-thumb.webpPK     n0“]—è¾£Ìè Ìè ;           ¤O(Édist/assets/batch500/neurips2026-dual-pathway-circuits.webpPK     n0“]'„q  „q  @           ¤tËdist/assets/batch500/neurips2026-nca-pre-pre-training-thumb.webpPK     n0“]í|—ƒ†¯ †¯ :           ¤VƒËdist/assets/batch500/neurips2026-nca-pre-pre-training.webpPK     n0“]iY¾bk  k  ?           ¤43Îdist/assets/batch500/neurips2026-refine-fast-weights-thumb.webpPK     n0“]XwàB¶€ ¶€ 9           ¤—Îdist/assets/batch500/neurips2026-refine-fast-weights.webpPK     n0“]—Ñ0“  0“  8           ¤¤Ğdist/assets/batch500/neurips2026-roboalign-r1-thumb.webpPK     n0“]K<åò ò 2           ¤*³Ğdist/assets/batch500/neurips2026-roboalign-r1.webpPK     n0“]L9ã’b  ’b  L           ¤lQÔdist/assets/batch500/neurips2026-spatialbench-depth-anything-next-thumb.webpPK     n0“]ÖÁOš*¼ *¼ F           ¤h´Ôdist/assets/batch500/neurips2026-spatialbench-depth-anything-next.webpPK     11”]ÈØÊy ^   ^  =           ¤öpÖdist/assets/batch500/neurips2026-catch-your-breath-thumb.webpPK     11”]‰HxÍNU NU 7           ¤ñÏÖdist/assets/batch500/neurips2026-catch-your-breath.webpPK     11”]4ÄË.ò3  ò3  C           ¤”%Ødist/assets/batch500/neurips2026-cross-model-kv-transfer-thumb.webpPK     11”]"¾«¾À  ¾À  =           ¤çYØdist/assets/batch500/neurips2026-cross-model-kv-transfer.webpPK     11”]¯4ÎÚ¦  Ú¦  1           ¤ Ùdist/assets/batch500/neurips2026-ervla-thumb.webpPK     11”]³+”Õ¬± ¬± +           ¤)ÂÙdist/assets/batch500/neurips2026-ervla.webpPK     11”]†6ã&H  &H  H           ¤tÜdist/assets/batch500/neurips2026-gaussian-neural-color-fields-thumb.webpPK     11”]şè  B           ¤ª¼Üdist/assets/batch500/neurips2026-gaussian-neural-color-fields.webpPK     11”]xë_ë´  ´  5           ¤¨Óİdist/assets/batch500/neurips2026-mobilewan-thumb.webpPK     11”]ñ;<³¸  ¸  /           ¤¯ñİdist/assets/batch500/neurips2026-mobilewan.webpPK     11”]êËù´    B           ¤´€Şdist/assets/batch500/neurips2026-next-latent-transition-thumb.webpPK     11”]¢Ôü)v€  v€  <           ¤¢˜Şdist/assets/batch500/neurips2026-next-latent-transition.webpPK     11”]q.xŒC  ŒC  M           ¤rßdist/assets/batch500/neurips2026-token-alignment-semantic-blending-thumb.webpPK     11”]8Ñ:ìú  ìú  G           ¤i]ßdist/assets/batch500/neurips2026-token-alignment-semantic-blending.webpPK     01•]¥ ¸Ò  ¸Ò  2           ¤ºXàdist/assets/batch500/neurips2026-b3-pwl-thumb.webpPK     01•]š%œˆ5 ˆ5 ,           ¤Â+ádist/assets/batch500/neurips2026-b3-pwl.webpPK     01•]A–v bN  bN  B           ¤”aädist/assets/batch500/neurips2026-contrastive-twist-head-thumb.webpPK     01•]ü”ëiT T <           ¤V°ädist/assets/batch500/neurips2026-contrastive-twist-head.webpPK     01•]¬Ë1?  ?  :           ¤Îædist/assets/batch500/neurips2026-engine-v-cycle-thumb.webpPK     01•]z^b™h h 4           ¤:Dædist/assets/batch500/neurips2026-engine-v-cycle.webpPK     01•]×9€¥X  X  8           ¤­çdist/assets/batch500/neurips2026-evooptigraph-thumb.webpPK     01•]Âyq€Ÿ €Ÿ 2           ¤È.èdist/assets/batch500/neurips2026-evooptigraph.webpPK     01•]àSŸfE  fE  8           ¤˜Îëdist/assets/batch500/neurips2026-norm-anchors-thumb.webpPK     01•]°Š[¢v v 2           ¤Tìdist/assets/batch500/neurips2026-norm-anchors.webpPK     01•]äJË  JË  F           ¤ídist/assets/batch500/neurips2026-paraphrase-aware-conformal-thumb.webpPK     01•]_d˜–Â –Â @           ¤Èæídist/assets/batch500/neurips2026-paraphrase-aware-conformal.webpPK     01•][g-¸rx  rx  @           ¤¼©ñdist/assets/batch500/neurips2026-robust-reformulation-thumb.webpPK     01•]
+µ´ü ´ü :           ¤Œ"òdist/assets/batch500/neurips2026-robust-reformulation.webpPK     î0–]CëÛb[  b[  2           ¤˜ôdist/assets/batch500/neurips2026-canvit-thumb.webpPK     î0–]„ë\×ì ì ,           ¤J{ôdist/assets/batch500/neurips2026-canvit.webpPK     î0–]Yÿ8„  8„  A           ¤€”õdist/assets/batch500/neurips2026-diffusion-meta-prompt-thumb.webpPK     î0–]Šg	m*Ü *Ü ;           ¤ödist/assets/batch500/neurips2026-diffusion-meta-prompt.webpPK     î0–]+
+<P]  P]  I           ¤šõ÷dist/assets/batch500/neurips2026-latent-posterior-optimization-thumb.webpPK     î0–]W›Ë¿úŒ úŒ C           ¤QSødist/assets/batch500/neurips2026-latent-posterior-optimization.webpPK     î0–]NäcÓ<,  <,  @           ¤¬àùdist/assets/batch500/neurips2026-min-sliced-transport-thumb.webpPK     î0–]¨Ãù’ ’ :           ¤Fúdist/assets/batch500/neurips2026-min-sliced-transport.webpPK     î0–]1!øï    0           ¤0-ûdist/assets/batch500/neurips2026-reef-thumb.webpPK     î0–]`ìÀQPœ Pœ *           ¤†Ëûdist/assets/batch500/neurips2026-reef.webpPK     î0–]Ş#0 ¿   ¿  A           ¤hşdist/assets/batch500/neurips2026-spectra-latent-graphs-thumb.webpPK     î0–]k+YÊ
+2 
+2 ;           ¤}'ÿdist/assets/batch500/neurips2026-spectra-latent-graphs.webpPK     î0–]—8  >           ¤àYdist/assets/batch500/neurips2026-star-state-adapter-thumb.webpPK     î0–]®ZéÓŠ7 Š7 8           ¤Xxdist/assets/batch500/neurips2026-star-state-adapter.webpPK     {0—]³ ö-zŠ  zŠ  7           ¤8°dist/assets/batch500/neurips2026-hybrid-lora-thumb.webpPK     {0—]!±@5 5 1           ¤;dist/assets/batch500/neurips2026-hybrid-lora.webpPK     {0—]Ú,Z¸  ¸  3           ¤lp
+dist/assets/batch500/neurips2026-npusper-thumb.webpPK     {0—]9¯¯¸ç ç -           ¤Ñ(dist/assets/batch500/neurips2026-npusper.webpPK     {0—]êøbñV¹  V¹  6           ¤ºdist/assets/batch500/neurips2026-permuquant-thumb.webpPK     {0—]¤>;Høá øá 0           ¤dÊdist/assets/batch500/neurips2026-permuquant.webpPK     {0—]r«„×>Ê  >Ê  4           ¤ª¬dist/assets/batch500/neurips2026-polestar-thumb.webpPK     {0—]7r§Ó$  $  .           ¤:wdist/assets/batch500/neurips2026-polestar.webpPK     {0—]u],wB}  B}  7           ¤ªwdist/assets/batch500/neurips2026-selfboottok-thumb.webpPK     {0—]»¶ Œè Œè 1           ¤Aõdist/assets/batch500/neurips2026-selfboottok.webpPK     {0—]Ğä	zm  zm  ;           ¤Şdist/assets/batch500/neurips2026-sub-expert-peft-thumb.webpPK     {0—]ÏÛQü@‘ @‘ 5           ¤ïKdist/assets/batch500/neurips2026-sub-expert-peft.webpPK     {0—].ù»2~Y  ~Y  7           ¤‚İdist/assets/batch500/neurips2026-textpro-slm-thumb.webpPK     {0—]§¸1¾A ¾A 1           ¤U7dist/assets/batch500/neurips2026-textpro-slm.webpPK     00˜]Ú¬‰=ªY  ªY  9           ¤bydist/assets/batch500/neurips2026-dit-long-skip-thumb.webpPK     00˜]´Öß<Q <Q 3           ¤cÓdist/assets/batch500/neurips2026-dit-long-skip.webpPK     00˜]'–É½Òˆ  Òˆ  0           ¤ğ$dist/assets/batch500/neurips2026-hril-thumb.webpPK     00˜]ˆï+àí àí *           ¤®dist/assets/batch500/neurips2026-hril.webpPK     00˜]ØõÇáìI  ìI  F           ¤8œ dist/assets/batch500/neurips2026-interleaved-head-attention-thumb.webpPK     00˜]›š¶ ¶ @           ¤ˆæ dist/assets/batch500/neurips2026-interleaved-head-attention.webpPK     00˜]eÛÎC  ÎC  3           ¤œ"dist/assets/batch500/neurips2026-patchkv-thumb.webpPK     00˜]3Qúˆì  ˆì  -           ¤»F"dist/assets/batch500/neurips2026-patchkv.webpPK     00˜]Ş¢6=~P  ~P  5           ¤3#dist/assets/batch500/neurips2026-repercent-thumb.webpPK     00˜][tFèD« D« /           ¤_„#dist/assets/batch500/neurips2026-repercent.webpPK     00˜]È:1  1  A           ¤ğ/%dist/assets/batch500/neurips2026-seed-self-speculative-thumb.webpPK     00˜]‡‘«Q Q ;           ¤ía%dist/assets/batch500/neurips2026-seed-self-speculative.webpPK     00˜]”pY$F  $F  1           ¤Ö³&dist/assets/batch500/neurips2026-sieve-thumb.webpPK     00˜]8z*İ  +           ¤Iú&dist/assets/batch500/neurips2026-sieve.webpPK     00˜]Qå:õ8 õ8            ¤”(dist/collection-audit.jsonPK    33lí àı`  
