@@ -23877,5 +23877,230 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "图 1 对照标准缓存压缩和参数补偿计算，保留完整机制；分布示意不参与色样提取。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-rad-tfm",
+    "order": 675,
+    "name": "RAD-TFM",
+    "title": "RAD-TFM: Robust and Domain-Adapted Tabular Foundation Models",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "深红色 × 绿色 × 紫色",
+    "colors": [
+      "#A20025",
+      "#6D8764",
+      "#76608A",
+      "#A0522D"
+    ],
+    "analysis": "深红、灰绿、灰紫和棕橙的网格线以同一造型区分候选合成表格，参数图与采样路径保持黑灰色。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-rad-tfm.webp",
+    "thumbnail": "assets/batch500/neurips2026-rad-tfm-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.10230v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/tabular/rad_tfm_robust_and_domain_adapted_tabular_foundation_models/",
+    "provenance": "Peroni, Matthew; Le, Franck; Sheinin, Vadim · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.10230v1/images/diagrams/rtfm.drawio.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1(b) 的困难参数采样与合成表格生成子流程；去掉上半部分与右侧带火焰标记的训练框。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-sgma",
+    "order": 676,
+    "name": "SGMA",
+    "title": "Structure-Guided Masked Autoencoders for Ultra-High Resolution Scientific Image Understanding",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "浅红色 × 浅蓝色 × 浅橙色",
+    "colors": [
+      "#F7CECC",
+      "#B3C6E7",
+      "#FFE6CD",
+      "#01CC01",
+      "#E3D3EA"
+    ],
+    "analysis": "绿色可见 token 与浅粉遮挡 token 构成高辨识度对照；淡粉编码器和淡紫解码器意图分明，蓝色标题提示训练阶段。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-sgma.webp",
+    "thumbnail": "assets/batch500/neurips2026-sgma-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.30682v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/structure-guided_masked_autoencoders_for_ultra-high_resolution_scientific_image_/",
+    "provenance": "Zhang, Enzhi; Wu, Du; Zhong, Rui; Ma, Cong; Lyngaas, Isaac; Ziabari, Amir Koushyar; Wang, Xiao; Chen, Peng; Luo, Tao; Endo, Toshio; Shoji, Fumiyoshi; Sato, Kento; Uesugi, Kentaro; Nonoyama, Takayuki; Kiyama, Ryuji; Yoshida, Masahiro; Tezuka, Masaru; Ishikawa, Tetsuya; Matsuoka, Satoshi; Munetomo, Masaharu; Wahib, Mohamed · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.30682v1/overview3.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1 仅保留右侧预训练结构，排除原始显微图和结构响应热图。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-herl",
+    "order": 677,
+    "name": "HERL",
+    "title": "Elastic Representations via Hyperbolic Geometry",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "橙色 × 黄色 × 浅粉色",
+    "colors": [
+      "#FFD579",
+      "#FFD400",
+      "#D7A800",
+      "#FFD8FF",
+      "#AB7CAA",
+      "#7A4679"
+    ],
+    "analysis": "两条潜变量条带分别用黄色和紫色的明暗阶梯表示，色彩与深色边框共同强化维度区别；不从洛伦兹曲面渐变取样。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-herl.webp",
+    "thumbnail": "assets/batch500/neurips2026-herl-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.11001v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/elastic_representations_via_hyperbolic_geometry/",
+    "provenance": "Kaushik, Arjun Ramesh; Chakraborty, Rudrasis; Ratha, Nalini; Govindaraju, Venu · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.11001v1/Figs/intro.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1(a) 保留投影后潜变量到双曲空间的映射子模块，排除左侧图标和右侧性能图。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mars",
+    "order": 678,
+    "name": "MARS",
+    "title": "MARS: Enabling Autoregressive Models Multi-Token Generation",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅黄色 × 浅蓝色 × 浅紫色",
+    "colors": [
+      "#FBE8A0",
+      "#A7D4F0",
+      "#C7B8DF",
+      "#F0B8B8",
+      "#F7C7A0",
+      "#7DCFBF"
+    ],
+    "analysis": "训练掩码用粉红、紫、浅黄、桃橙和薄荷绿划分 token 与不同因果区域；推理侧浅蓝突出已接受 token。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-mars.webp",
+    "thumbnail": "assets/batch500/neurips2026-mars-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2604.07023v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/mars_enabling_autoregressive_models_multi_token_generation/",
+    "provenance": "Jin, Ziqi; Wang, Lei; Luo, Ziwei; Sun, Aixin · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2604.07023v1/build.html.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2，包含训练注意力掩码和滑窗推理例子；无照片与结果热图。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-llops",
+    "order": 679,
+    "name": "LLoPS",
+    "title": "Learnable Low-Rank Polynomial Sketch for Effective Linear Attention",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅橙色 × 浅绿色 × 浅紫色",
+    "colors": [
+      "#FFECD9",
+      "#ECFFD9",
+      "#ECD9FF",
+      "#FFD9D9",
+      "#FFFFD9",
+      "#D9ECFF"
+    ],
+    "analysis": "低饱和桃、绿、紫填色使原矩阵行可连续追踪，粉、黄与浅蓝分离分解后的共享因子；斜线纹理提供非色彩辅助。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-llops.webp",
+    "thumbnail": "assets/batch500/neurips2026-llops-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.14219v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/learnable_low_rank_polynomial_sketch_for_effective_linear_attention/",
+    "provenance": "Qin, Zongyue; Deng, Haoran; Cong, Jason; Sun, Yizhou · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.14219v1/figures/decompose.drawio.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 1 的三段计算示例；选择矩阵格和向量块内部原始像素。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mean-field-parallel-decoding",
+    "order": 680,
+    "name": "Mean-Field Parallel Decoding",
+    "title": "Mean-Field Parallel Decoding for Discrete Diffusion Language Models",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅蓝色 × 浅紫色 × 浅橙色",
+    "colors": [
+      "#DFF1F9",
+      "#E0E8F6",
+      "#EAE3F6",
+      "#F5E7DE",
+      "#DDEDE8"
+    ],
+    "analysis": "浅蓝、淡紫、浅桃与浅绿区分候选位置和成对交互模块；网络节点沿用同类柔和色系，灰色公式保持信息主次。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-mean-field-parallel-decoding.webp",
+    "thumbnail": "assets/batch500/neurips2026-mean-field-parallel-decoding-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2606.15805v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/mean_field_parallel_decoding_for_discrete_diffusion_language_models/",
+    "provenance": "Zoabi, Tamim; Ali, Ameen; Ringel, Liran; Wolf, Lior · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2606.15805v1/mainfig.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅保留图 1 中间均场提交模块；排除左右示例结果，不从概率曲线、灰度柱状或图标取色。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-sfm-classifier-inheritance",
+    "order": 681,
+    "name": "SFM",
+    "title": "Efficient Dataset Distillation for Pre-Trained Self-Supervised Models via Statistical Flow Matching",
+    "domain": "自监督/表示学习",
+    "tags": [
+      "自监督/表示学习"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 橙色",
+    "colors": [
+      "#C5DCEA",
+      "#FBE1D5",
+      "#FFBD79",
+      "#D9D5E1"
+    ],
+    "analysis": "浅蓝统一两个模型，浅桃突出轻量投影器，橙色分类器与灰紫知识表示框分开，使知识迁移路径清晰。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-sfm-classifier-inheritance.webp",
+    "thumbnail": "assets/batch500/neurips2026-sfm-classifier-inheritance-thumb.webp",
+    "figure": "Figure 7",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.05391v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/self_supervised/efficient_dataset_distillation_for_pre-trained_self-supervised_models_via_statis/",
+    "provenance": "Xia, Qianxin; Du, Jiawei; Zhang, Yuhan; Zhang, Xin; He, Xuewan; Jiang, Wenbo; Wang, Jielei; Luo, Tao; Lu, Guoming · Figure 7 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.05391v3/ci.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 7 CI 评估子流程，裁掉原始图像和合成照片，只保留模型、知识投影和分类预测机制。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
