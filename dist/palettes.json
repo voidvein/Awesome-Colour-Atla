@@ -24102,5 +24102,224 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "图 7 CI 评估子流程，裁掉原始图像和合成照片，只保留模型、知识投影和分类预测机制。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-bsfa",
+    "order": 682,
+    "name": "Block Sparse Flash Attention",
+    "title": "Block Sparse Flash Attention",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "绿色 × 橙色 × 浅灰色",
+    "colors": [
+      "#7AA67E",
+      "#D68A3C",
+      "#DCDCDC"
+    ],
+    "analysis": "绿色保留块、橙色对角块和灰色跳过块将离散阈值决策直接编码在矩阵中；突出运算而非以连续热图取色。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-bsfa.webp",
+    "thumbnail": "assets/batch500/neurips2026-bsfa-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2512.07011v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/",
+    "provenance": "Ohayon, Daniel; Lamprecht, Itay; Hubara, Itay; Cohen, Israel; Soudry, Daniel; Elata, Noam · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2512.07011v2/bsfa_method_overview.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 2(b) 仅保留离散块选择矩阵，排除左侧连续得分图、阈值条和色标。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-d-pace",
+    "order": 683,
+    "name": "D-PACE",
+    "title": "D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅蓝色 × 浅绿色 × 绿色",
+    "colors": [
+      "#E9F0F9",
+      "#ECF0E8",
+      "#C8D1EA",
+      "#BACAAE"
+    ],
+    "analysis": "浅蓝与浅绿将固定衰减和自适应权重两条计算路径并列；对应的蓝紫与灰绿权重条延续分组颜色。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-d-pace.webp",
+    "thumbnail": "assets/batch500/neurips2026-d-pace-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.18810v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/",
+    "provenance": "Wu, Tianyu; Yao, Yu; Qi, Zhenting; Zheng, Han; Wang, Zhuohan; Ma, Haoran; Liao, Lawrence; Lakkaraju, Himabindu; Li, Ju; Du, Yilun · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.18810v1/D-PACE_example.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2 的两种训练权重计算示意；不取实验结果曲线。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-dynamic-expert-sharing",
+    "order": 684,
+    "name": "DES",
+    "title": "Dynamic Expert Sharing: Decoupling Memory from Parallelism in Mixture-of-Experts Diffusion LLMs",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅粉色 × 浅青色 × 浅绿色",
+    "colors": [
+      "#FFDEFF",
+      "#E8FFFD",
+      "#D9FFCC",
+      "#FFFFE0",
+      "#A9FFE0",
+      "#8F1F4D"
+    ],
+    "analysis": "粉、青、绿、淡黄的面板填色区分路由策略，深酒红和薄荷绿专家小块跨面板保持对应关系。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-dynamic-expert-sharing.webp",
+    "thumbnail": "assets/batch500/neurips2026-dynamic-expert-sharing-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.00879v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/dynamic_expert_sharing_decoupling_memory_from_parallelism_in_mixture_of_experts/",
+    "provenance": "Chen, Hao Mark; Mo, Zhiwen; Lee, Royson; Wang, Qianzhou; Li, Da; Hu, Shell Xu; Luk, Wayne; Hospedales, Timothy; Fan, Hongxiang · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.00879v2/method_v4.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2 方法图；仅从策略容器和专家图元取样，不取条形高度示意。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-prism-attention",
+    "order": 685,
+    "name": "Prism Attention",
+    "title": "Prism Attention: Proposal-Refined Index Sharing Mechanism for Efficient LLMs Inference",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅蓝色 × 浅红色 × 浅绿色",
+    "colors": [
+      "#DAE8FC",
+      "#F8CECC",
+      "#D5E8D4",
+      "#FFF2CC",
+      "#E1D5E7"
+    ],
+    "analysis": "蓝色低精度缓存与粉色精修键相邻，绿色 TopK、淡黄索引和紫色缓存槽形成清楚的处理路径。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-prism-attention.webp",
+    "thumbnail": "assets/batch500/neurips2026-prism-attention-thumb.webp",
+    "figure": "Figure 4",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.22985v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/prism_attention_proposal-refined_index_sharing_mechanism_for_efficient_llms_infe/",
+    "provenance": "Tian, Zhenxu; Liu, Kebin; Yang, Zhengwu; Su, Yi; Dang, Qingqing; Sha, Yanlin; Deng, Kaipeng; Yu, Dianhai; Ma, Yanjun; Li, Juntao; Zhang, Min · Figure 4 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.22985v1/methodv4.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 4 计算路径，未使用实验热图。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-proteus",
+    "order": 686,
+    "name": "Proteus",
+    "title": "Proteus: Incremental Memory Activation for Long-Context Sequence Modeling",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅红色 × 红色",
+    "colors": [
+      "#E4D7D7",
+      "#CDB6B6",
+      "#B79595",
+      "#956463"
+    ],
+    "analysis": "同一灰玫瑰色系由浅到深映射历史记忆与上下文分块；保留模块边界与阴影区分层次，避免从背景取色。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-proteus.webp",
+    "thumbnail": "assets/batch500/neurips2026-proteus-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2608.16844v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/proteus_incremental_memory_activation_for_long-context_sequence_modeling/",
+    "provenance": "Bayat, Reza; Behrouz, Ali; Mirrokni, Vahab; Courville, Aaron · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2608.16844v1/figs/proteus.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "图 1 保留右侧随时间激活的记忆状态及上下文流，排除独立图例。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mobilemoe",
+    "order": 687,
+    "name": "MobileMoE",
+    "title": "MobileMoE: Scaling On-Device Mixture of Experts",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅绿色",
+    "colors": [
+      "#D9D9FB",
+      "#FCEDDA",
+      "#E0FEDC"
+    ],
+    "analysis": "浅紫统一 MoE 层和注意力主干，浅米橙用于单独专家，浅绿突出共享专家；线框与连接分离层次。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-mobilemoe.webp",
+    "thumbnail": "assets/batch500/neurips2026-mobilemoe-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.27358v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/",
+    "provenance": "Chen, Yanbei; Huang, Hanxian; Chang, Ernie; Szwejbka, Jacob; Desai, Digant; Liu, Zechun; Chandra, Vikas; Krishnamoorthi, Raghuraman · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.27358v2/moe.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2 的 MoE 模型结构原图，非训练结果。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-swimba",
+    "order": 688,
+    "name": "Swimba",
+    "title": "Swimba: Switch Mamba Model Scales State Space Models",
+    "domain": "LLM 效率",
+    "tags": [
+      "LLM 效率"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅绿色",
+    "colors": [
+      "#C1E5F5",
+      "#FBE3D6",
+      "#D9F2D0",
+      "#F2CFEE",
+      "#EFF8FC"
+    ],
+    "analysis": "蓝色投影、淡桃卷积和 SSM、绿色路由与加权和、粉紫非线性操作构成稳定的模块词汇；未激活专家用淡蓝降对比。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-swimba.webp",
+    "thumbnail": "assets/batch500/neurips2026-swimba-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2603.06938v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/llm_efficiency/swimba_switch_mamba_model_scales_state_space_models/",
+    "provenance": "Du, Zhixu; Chitty-Venkata, Krishna Teja; Emani, Murali; Vishwanath, Venkatram; Li, Hai Helen; Chen, Yiran · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2603.06938v1/arch.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 3 Swimba 层，颜色样本仅在实际计算块内。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

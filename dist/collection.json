@@ -1,19 +1,19 @@
 {
-  "target": 682,
-  "published": 682,
+  "target": 689,
+  "published": 689,
   "domains": 55,
-  "colours": 3466,
-  "updatedAt": "2026-12-24T22:07:32Z",
+  "colours": 3496,
+  "updatedAt": "2026-12-25T22:10:32Z",
   "reviewed": true,
-  "previousPublished": 675,
+  "previousPublished": 682,
   "added": 7,
   "newIds": [
-    "neurips2026-rad-tfm",
-    "neurips2026-sgma",
-    "neurips2026-herl",
-    "neurips2026-mars",
-    "neurips2026-llops",
-    "neurips2026-mean-field-parallel-decoding",
-    "neurips2026-sfm-classifier-inheritance"
+    "neurips2026-bsfa",
+    "neurips2026-d-pace",
+    "neurips2026-dynamic-expert-sharing",
+    "neurips2026-prism-attention",
+    "neurips2026-proteus",
+    "neurips2026-mobilemoe",
+    "neurips2026-swimba"
   ]
 }
