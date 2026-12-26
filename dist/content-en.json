@@ -3611,7 +3611,26 @@
     "黄色表示需要拆分，绿色保留到后续加权，浅粉标识被过滤条目；颜色配合勾叉而非独自传递状态。": "Yellow indicates criteria to decompose, green carries retained criteria into weighting, and pink marks filtered criteria. Check and cross marks reinforce the colours.",
     "黑盒基础模型": "Black-Box Foundation Models",
     "黑盒方法": "Black-box methods",
-    "黑色 × 红色": "Black × Red"
+    "黑色 × 红色": "Black × Red",
+    "淡蓝冻结层、浅紫提示适配器与珊瑚粉提示片相互区分；绿色基向量保留输入投影阶段的分组。": "Pale blue frozen layers, violet prompt adapters and coral prompt tiles distinguish computational roles; green basis vectors retain the input projection grouping.",
+    "完整图 2 谱反向提示计算框架；仅采计算模块及向量，不取奇异值柱状图。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Full Figure 2 spectral prompt computation; samples from actual modules and vectors, not singular value bars. Author SVG rasterized directly with Inkscape at 1800 px width, no redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "青绿目标表与浅青表格单元保持数据角色一致，深红遮蔽标记与柔粉预测位置形成训练监督的对照。": "Dark teal target tables and pale teal table cells sustain data identity, while deep red mask markers and soft pink prediction cells contrast the supervision path.",
+    "完整图 1 预训练流程，色样仅取表格数据角色、mask 标记与示意预测单元；不是性能热图。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Full Figure 1 training recipe; samples from table roles, mask markers and schematic prediction cells, not performance heatmaps. Author SVG rasterized directly with Inkscape at 1800 px width, no redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "淡绿、浅蓝和粉红编码上下文片段与正负关系提示，柔紫作为提示序列的辅助色；保持图中令牌顺序可辨。": "Pale green, blue and rose encode context segments and relation prompts; soft violet separates auxiliary prompt tokens, preserving readable sequence order.",
+    "完整图 2 关系图谱编码和提示架构；仅采图元与提示 token，不取预测概率色条。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Full Figure 2 atlas encoding and prompting architecture; samples from graph elements and prompt tokens, not prediction probability strip. No redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "浅蓝连接重复的图构建计算模块；红、蓝、绿、橙、紫边框逐一编码预测概率类型，跨阶段读图清楚。": "Light blue unifies the repeated graph constructor modules; red, blue, green, orange and purple outlines encode distinct predicted probability types.",
+    "完整图 3 拓扑编码解码框架；从图构建模块和类型框的实际边框取色，不取结果图。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Full Figure 3 topological encoder-decoder framework; sample graph constructor fills and type outlines, not results. No redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "红、黄、橙及蓝色张量分别标识谱、空间、时间及融合表示；共享的浅蓝运算块和青绿任务头令不同计算层次一目了然。": "Red, yellow, orange and blue tensors separate spectral, spatial, temporal and fused representations; shared light-blue operators and the aqua task head clarify computational levels.",
+    "完整图 2 Hydra 主干与任务头，采样仅在张量、运算框及任务容器。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Full Figure 2 Hydra trunk and task heads; samples limited to tensors, operator boxes and task containers. Author SVG rasterized directly with Inkscape at 1800 px width, no redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "预处理绿色、神经模块深蓝与亮蓝、符号组装浅粉形成三段高对比配色，色彩从容器延伸到所属运算模块。": "Green preprocessing, deep and bright blue neural modules, and pale pink symbolic assembly make three high-contrast stages, with colours extending from containers into operators.",
+    "完整图 1 作者框架示意，取样只在容器及运算块，不取示例分子结构。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Full Figure 1 author framework, sampling only containers and operators, not example molecular structures. No redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "金色径向框、淡紫角向扇区与绿色输运轨迹形成克制的几何方法配色；与左侧实验曲线分开观察。": "Gold radial outline, pale violet angular sector and green transport path give the geometric method a restrained palette; distinct from the experimental plots at left.",
+    "仅截取图 1(c) 黎曼极坐标与流匹配计算示意，排除左侧实验图、底部结论条；边框、扇区与轨迹为实际像素。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Crop of Figure 1(c) Riemannian polar/flow computation, excluding left experimental plots and bottom conclusion; actual outline, sector and path pixels. No redraw. The figure was converted to WebP; equal-width swatches do not represent area.",
+    "浅蓝色 × 浅紫色 × 浅红色": "Pale blue × Pale violet × Pale red",
+    "深青色 × 浅青色 × 青色": "Deep teal × Pale teal × Teal",
+    "红色 × 黄色 × 橙色": "Red × Yellow × Orange",
+    "绿色 × 深蓝色 × 蓝色": "Green × Deep blue × Blue",
+    "橙色 × 浅紫色 × 深绿色": "Orange × Pale violet × Deep green"
   },
   "version": 1
 }

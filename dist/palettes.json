@@ -24321,5 +24321,227 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "完整图 3 Swimba 层，颜色样本仅在实际计算块内。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-spectral-reversal",
+    "order": 689,
+    "name": "Spectral Reversal Prompt",
+    "title": "Spectral Reversal: Counteracting Singular Value Bias for Graph Prompting",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "浅蓝色 × 浅紫色 × 浅红色",
+    "colors": [
+      "#CCE5FF",
+      "#DED3EA",
+      "#FAD9D5",
+      "#A9D18E"
+    ],
+    "analysis": "淡蓝冻结层、浅紫提示适配器与珊瑚粉提示片相互区分；绿色基向量保留输入投影阶段的分组。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-spectral-reversal.webp",
+    "thumbnail": "assets/batch500/neurips2026-spectral-reversal-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2609.32143v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/spectral_reversal_counteracting_singular_value_bias_for_graph_prompting/",
+    "provenance": "Hanxu Yang; Yuhuan Zhao; Xiaodong He; Zhao Kang · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2609.32143v1/overframe.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2 谱反向提示计算框架；仅采计算模块及向量，不取奇异值柱状图。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-rt-j",
+    "order": 690,
+    "name": "RT-J",
+    "title": "RT-J: Large-Scale Pretraining of Relational Transformers for Context-Efficient Predictions",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "深青色 × 浅青色 × 青色",
+    "colors": [
+      "#175E54",
+      "#D1E3DF",
+      "#8BADA6",
+      "#8C1515",
+      "#FAD4CF"
+    ],
+    "analysis": "青绿目标表与浅青表格单元保持数据角色一致，深红遮蔽标记与柔粉预测位置形成训练监督的对照。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-rt-j.webp",
+    "thumbnail": "assets/batch500/neurips2026-rt-j-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.17867v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/rt_j_large_scale_pretraining_of_relational_transformers_for_context_eff/",
+    "provenance": "Rishabh Ranjan; Vignesh Kothapalli; Harshvardhan Agarwal; Charilaos Kanatsoulis; Roshan Upendra; Tom Palczewski; Carlos Guestrin; Jure Leskovec · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.17867v3/recipe.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 1 预训练流程，色样仅取表格数据角色、mask 标记与示意预测单元；不是性能热图。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-atlasulp",
+    "order": 691,
+    "name": "AtlasULP",
+    "title": "AtlasULP: Domain-aware Universal Link Prediction via Relation Atlas",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "浅绿色 × 浅蓝色 × 浅红色",
+    "colors": [
+      "#D4E4C6",
+      "#CEDDF2",
+      "#F1C5C5",
+      "#F2E6FF",
+      "#C9EBF9"
+    ],
+    "analysis": "淡绿、浅蓝和粉红编码上下文片段与正负关系提示，柔紫作为提示序列的辅助色；保持图中令牌顺序可辨。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-atlasulp.webp",
+    "thumbnail": "assets/batch500/neurips2026-atlasulp-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.07347v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/atlasulp_domain_aware_universal_link_prediction_via_relation_atlas/",
+    "provenance": "Yujing Liu; Yixin Liu; Yu Zheng; Lianhua Chi; Alan Wee-Chung Liew; Heng Tao Shen; Shirui Pan · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.07347v1/framework.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2 关系图谱编码和提示架构；仅采图元与提示 token，不取预测概率色条。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-topoged",
+    "order": 692,
+    "name": "TopoGED",
+    "title": "A Topological Encoder Decoder Framework for Temporal Graph Learning",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "浅蓝色 × 浅红色 × 蓝色",
+    "colors": [
+      "#E9F6FF",
+      "#ED9CA2",
+      "#4A91E0",
+      "#28A127",
+      "#F7AC3E",
+      "#9129DE"
+    ],
+    "analysis": "浅蓝连接重复的图构建计算模块；红、蓝、绿、橙、紫边框逐一编码预测概率类型，跨阶段读图清楚。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-topoged.webp",
+    "thumbnail": "assets/batch500/neurips2026-topoged-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.10385v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/a_topological_encoder_decoder_framework_for_temporal_graph_learning/",
+    "provenance": "Ronan Buck; Kiarash Shamsi; Tran Gia Bao Ngo; Astrit Tola; Baris Coskunuzer; Cuneyt Gurcan Akcora · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.10385v1/TopoGED_fixed.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 3 拓扑编码解码框架；从图构建模块和类型框的实际边框取色，不取结果图。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-hydra-graph",
+    "order": 693,
+    "name": "Hydra",
+    "title": "Hydra: Towards Transferable Multi-Task Learning on Temporal Graphs",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "红色 × 黄色 × 橙色",
+    "colors": [
+      "#D0021B",
+      "#EFDF28",
+      "#ECA52F",
+      "#4A90E2",
+      "#D5E8F5",
+      "#53E3C3"
+    ],
+    "analysis": "红、黄、橙及蓝色张量分别标识谱、空间、时间及融合表示；共享的浅蓝运算块和青绿任务头令不同计算层次一目了然。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-hydra-graph.webp",
+    "thumbnail": "assets/batch500/neurips2026-hydra-graph-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.11520v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/hydra_towards_transferablemulti_task_learning_on_temporal_graphs/",
+    "provenance": "Kiarash Shamsi; Farimah Poursafaei; Tran Gia Bao Ngo; Reihaneh Rabbany; Baris Coskunuzer; Guillaume Rabusseau; Michael M. Bronstein; Shenyang Huang; Cuneyt Gurcan Akcora · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.11520v1/system_flow_f3.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 2 Hydra 主干与任务头，采样仅在张量、运算框及任务容器。 作者 SVG 用 Inkscape 以 1800 像素宽度直接光栅化，无重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-nsggm",
+    "order": 694,
+    "name": "NSGGM",
+    "title": "Neural Proposals, Symbolic Guarantees: Neuro-Symbolic Graph Generative Modeling",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "绿色 × 深蓝色 × 蓝色",
+    "colors": [
+      "#86C354",
+      "#121C9F",
+      "#3B58D6",
+      "#F0B0B0"
+    ],
+    "analysis": "预处理绿色、神经模块深蓝与亮蓝、符号组装浅粉形成三段高对比配色，色彩从容器延伸到所属运算模块。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-nsggm.webp",
+    "thumbnail": "assets/batch500/neurips2026-nsggm-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.16954v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/neural_proposals_symbolic_guarantees_neuro-symbolic_graph_generative_modeling/",
+    "provenance": "Chuqin Geng; Li Zhang; Mark Zhang; Zhaoyue Wang; Haolin Ye; Xujie Si · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.16954v3/NSGGM_graph_pretty.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "完整图 1 作者框架示意，取样只在容器及运算块，不取示例分子结构。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-disrfm",
+    "order": 695,
+    "name": "DisRFM",
+    "title": "DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "橙色 × 浅紫色 × 深绿色",
+    "colors": [
+      "#CDB783",
+      "#D3BDE1",
+      "#3E7139"
+    ],
+    "analysis": "金色径向框、淡紫角向扇区与绿色输运轨迹形成克制的几何方法配色；与左侧实验曲线分开观察。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-disrfm.webp",
+    "thumbnail": "assets/batch500/neurips2026-disrfm-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.00656v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/",
+    "provenance": "Wang, Yingxu; Liu, Xinwang; Wang, Mengzhu; Gao, Siyang; Yin, Nan · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.00656v2/figure/challenge_new.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "仅截取图 1(c) 黎曼极坐标与流匹配计算示意，排除左侧实验图、底部结论条；边框、扇区与轨迹为实际像素。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

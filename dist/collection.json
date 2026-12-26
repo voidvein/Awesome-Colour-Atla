@@ -1,19 +1,19 @@
 {
-  "target": 689,
-  "published": 689,
+  "target": 696,
+  "published": 696,
   "domains": 55,
-  "colours": 3496,
-  "updatedAt": "2026-12-25T22:10:32Z",
+  "colours": 3529,
+  "updatedAt": "2026-12-26T22:06:21Z",
   "reviewed": true,
-  "previousPublished": 682,
+  "previousPublished": 689,
   "added": 7,
   "newIds": [
-    "neurips2026-bsfa",
-    "neurips2026-d-pace",
-    "neurips2026-dynamic-expert-sharing",
-    "neurips2026-prism-attention",
-    "neurips2026-proteus",
-    "neurips2026-mobilemoe",
-    "neurips2026-swimba"
+    "neurips2026-spectral-reversal",
+    "neurips2026-rt-j",
+    "neurips2026-atlasulp",
+    "neurips2026-topoged",
+    "neurips2026-hydra-graph",
+    "neurips2026-nsggm",
+    "neurips2026-disrfm"
   ]
 }
