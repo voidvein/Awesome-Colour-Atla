@@ -1,19 +1,19 @@
 {
-  "target": 696,
-  "published": 696,
+  "target": 703,
+  "published": 703,
   "domains": 55,
-  "colours": 3529,
-  "updatedAt": "2026-12-26T22:06:21Z",
+  "colours": 3560,
+  "updatedAt": "2026-12-27T22:01:36Z",
   "reviewed": true,
-  "previousPublished": 689,
+  "previousPublished": 696,
   "added": 7,
   "newIds": [
-    "neurips2026-spectral-reversal",
-    "neurips2026-rt-j",
-    "neurips2026-atlasulp",
-    "neurips2026-topoged",
-    "neurips2026-hydra-graph",
-    "neurips2026-nsggm",
-    "neurips2026-disrfm"
+    "neurips2026-echo2",
+    "neurips2026-d3po",
+    "neurips2026-ham-world",
+    "neurips2026-poise",
+    "neurips2026-mix-intention",
+    "neurips2026-mhwa",
+    "neurips2026-cv-icrl"
   ]
 }

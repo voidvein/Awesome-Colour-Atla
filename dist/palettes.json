@@ -24543,5 +24543,229 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "仅截取图 1(c) 黎曼极坐标与流匹配计算示意，排除左侧实验图、底部结论条；边框、扇区与轨迹为实际像素。 未重绘。；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-echo2",
+    "order": 696,
+    "name": "ECHO-2",
+    "title": "ECHO-2: A Large-Scale Distributed Rollout Framework for Cost-Efficient Reinforcement Learning",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "分布式训练"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅绿色",
+    "colors": [
+      "#B0CAE9",
+      "#FBE5D6",
+      "#C5E0B4",
+      "#D9D9D9"
+    ],
+    "analysis": "蓝色集中学习层与橙色缓冲和采样层分区，绿色重复工作节点突出分布式并行；灰色接口模块弱化背景逻辑。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-echo2.webp",
+    "thumbnail": "assets/batch500/neurips2026-echo2-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.02192v6",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/",
+    "provenance": "Song, Jingwei, Chen, Meng, Xiao, Jie, Ren, Qingnan, Huang, Jiaqi, Deng, Yangshen, Tong, Chris, Chen, Wanyi, Wang, Suli, Chen, Zhisheng, Bi, Ziqian, Lu, Shuo, Duan, Yiqun, Wang, Xu, Yu, Rymon, Ai, Lynn, Yang, Eric, Shi, Tianyu · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.02192v6/fig/architecture.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-d3po",
+    "order": 697,
+    "name": "D³PO",
+    "title": "Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习"
+    ],
+    "mood": "蓝色 × 深青色 × 橙色",
+    "colors": [
+      "#56B4E9",
+      "#009E73",
+      "#E69E00"
+    ],
+    "analysis": "蓝色环境及偏好向量、绿色策略和多头价值模块、橙色损失与加权环节形成三组一致的语义色。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-d3po.webp",
+    "thumbnail": "assets/batch500/neurips2026-d3po-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.07764v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/",
+    "provenance": "Ambadkar, Tanmay, Panda, Sourav, Kale, Shreyash, Dodge, Jonathan, Verma, Abhinav · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.07764v2/D3PPO.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-ham-world",
+    "order": 698,
+    "name": "HaM-World",
+    "title": "HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "世界模型"
+    ],
+    "mood": "浅蓝色 × 浅绿色 × 浅粉色",
+    "colors": [
+      "#CCE5FF",
+      "#B6FF99",
+      "#D9E7D9",
+      "#F1ADE1",
+      "#DAE8FC",
+      "#EBEBEB"
+    ],
+    "analysis": "浅蓝标识位置和动量表示，浅绿区分上下文及哈密顿计算，粉色记忆与灰色动作条件形成独立输入层。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-ham-world.webp",
+    "thumbnail": "assets/batch500/neurips2026-ham-world-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.05951v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/ham-world_soft-hamiltonian_world_models_with_selective_memory_for_planning/",
+    "provenance": "Tang, Haoyun, Cui, Haodong, Xu, Keyao, Mei, Zhandong, Wang, Kun · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.05951v3/figures/main/architecture_overview.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-poise",
+    "order": 699,
+    "name": "POISE",
+    "title": "Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor's Internal States",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习"
+    ],
+    "mood": "浅粉色 × 粉色 × 深粉色",
+    "colors": [
+      "#F8CBE0",
+      "#B9306A",
+      "#7E2148",
+      "#E09AF8",
+      "#CFCFCF",
+      "#ED8F2D"
+    ],
+    "analysis": "浅粉将各段输入归为同一组，深玫红标记抽取的隐藏状态，橙色边框标记概率特征，紫色价值估计器是流程的视觉焦点。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-poise.webp",
+    "thumbnail": "assets/batch500/neurips2026-poise-thumb.webp",
+    "figure": "Figure 3",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.07579v4",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/",
+    "provenance": "Choi, Yunho, Lim, Jongwon, Ahn, Woojin, Oh, Minjae, Shim, Jeonghoon, Jo, Yohan · Figure 3 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.07579v4/main_figure.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mix-intention",
+    "order": 700,
+    "name": "MIX",
+    "title": "Generalized Intention Modeling in Multi-Agent Reinforcement Learning",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "多智能体"
+    ],
+    "mood": "浅灰色 × 浅蓝色",
+    "colors": [
+      "#E0E0E0",
+      "#C5D2E0"
+    ],
+    "analysis": "灰色计算模块与蓝灰色潜在表示反复交替；相同色块明确区分变换层与嵌入张量。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-mix-intention.webp",
+    "thumbnail": "assets/batch500/neurips2026-mix-intention-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.31318v4",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/generalized_intention_modeling_in_multi_agent_reinforcement_learning/",
+    "provenance": "Odrowaz-Sypniewski, Mateusz, Bayrooti, Jasmine, Shankar, Ajay, Prorok, Amanda · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.31318v4/mixer-arch.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-mhwa",
+    "order": 701,
+    "name": "MHWA",
+    "title": "MHWA: Multi-timescale Hierarchical World-Action Model",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "世界模型"
+    ],
+    "mood": "浅紫色 × 浅红色 × 浅蓝色",
+    "colors": [
+      "#EEDEFB",
+      "#F8CECC",
+      "#C3DCF7",
+      "#CC00CC"
+    ],
+    "analysis": "紫色编码网络与专家路由，暖粉色是输出预测，蓝色区分密集及跨步输入；高饱和品红强调上下层连接。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-mhwa.webp",
+    "thumbnail": "assets/batch500/neurips2026-mhwa-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.14727v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/mhwa_multi_timescale_hierarchical_world_action_model/",
+    "provenance": "Pan, Pengcheng, Ma, Guoqing, Zhang, Yuhan, Chen, Yang, Liu, Yichen, Li, Ziheng, Yu, Shan · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.14727v1/MHWA_architecture.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-cv-icrl",
+    "order": 702,
+    "name": "CV-ICRL",
+    "title": "Context Value Informed In-Context Reinforcement Learning",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习"
+    ],
+    "mood": "浅蓝色 × 橙色 × 绿色",
+    "colors": [
+      "#B4C7E7",
+      "#F4B183",
+      "#A9D18E",
+      "#ECCCE7",
+      "#7030A0",
+      "#548235"
+    ],
+    "analysis": "蓝、橙、绿、淡紫分别编码状态、动作、奖励和值 token；深紫 Actor 和深绿 Critic 与上方的序列标识形成清楚的层级。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-cv-icrl.webp",
+    "thumbnail": "assets/batch500/neurips2026-cv-icrl-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2509.23209v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/context_value_informed_in-context_reinforcement_learning/",
+    "provenance": "Zhang, Wenhao, Zhang, Shao, Wang, Xihuai, Li, Yang, Wen, Ying · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2509.23209v2/main_pg.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

@@ -3630,7 +3630,20 @@
     "深青色 × 浅青色 × 青色": "Deep teal × Pale teal × Teal",
     "红色 × 黄色 × 橙色": "Red × Yellow × Orange",
     "绿色 × 深蓝色 × 蓝色": "Green × Deep blue × Blue",
-    "橙色 × 浅紫色 × 深绿色": "Orange × Pale violet × Deep green"
+    "橙色 × 浅紫色 × 深绿色": "Orange × Pale violet × Deep green",
+    "分布式训练": "Distributed training",
+    "蓝色集中学习层与橙色缓冲和采样层分区，绿色重复工作节点突出分布式并行；灰色接口模块弱化背景逻辑。": "Blue separates centralized learning from the orange buffer and sampling stage; repeated green workers emphasize distributed parallelism, with gray interface blocks de-emphasizing auxiliary logic.",
+    "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original author schematic retained in full; web image composited on white where transparent, proportionally resized and encoded as WebP. Equal swatch widths do not indicate area proportions.",
+    "蓝色环境及偏好向量、绿色策略和多头价值模块、橙色损失与加权环节形成三组一致的语义色。": "Blue marks the environment and preference vector, green the policy and multi-head critic, and orange the losses and weighting stage.",
+    "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Cropped to retain the computational modules and omit non-architecture material; web image composited on white where transparent, proportionally resized and encoded as WebP. Equal swatch widths do not indicate area proportions.",
+    "浅蓝标识位置和动量表示，浅绿区分上下文及哈密顿计算，粉色记忆与灰色动作条件形成独立输入层。": "Pale blue denotes position and momentum; green distinguishes context and Hamiltonian computation, while pink memory and gray action conditioning form separate input channels.",
+    "浅蓝色 × 浅绿色 × 浅粉色": "Light blue × Light green × Light pink",
+    "浅粉将各段输入归为同一组，深玫红标记抽取的隐藏状态，橙色边框标记概率特征，紫色价值估计器是流程的视觉焦点。": "Pale pink groups input spans, deep rose marks extracted hidden states, orange outlines probability features, and purple makes the value estimator the focal point.",
+    "浅粉色 × 粉色 × 深粉色": "Light pink × Pink × Dark pink",
+    "灰色计算模块与蓝灰色潜在表示反复交替；相同色块明确区分变换层与嵌入张量。": "Gray computational blocks alternate with blue-gray latent representations; repeated fills distinguish transformations from embedding tensors.",
+    "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original SVG safely rasterized; Original author schematic retained in full; web image composited on white where transparent, proportionally resized and encoded as WebP. Equal swatch widths do not indicate area proportions.",
+    "紫色编码网络与专家路由，暖粉色是输出预测，蓝色区分密集及跨步输入；高饱和品红强调上下层连接。": "Purple denotes the network and expert routing, warm pink the outputs, and blue the dense and strided input sequences; saturated magenta emphasizes cross-level connections.",
+    "蓝、橙、绿、淡紫分别编码状态、动作、奖励和值 token；深紫 Actor 和深绿 Critic 与上方的序列标识形成清楚的层级。": "Blue, orange, green and pale purple encode state, action, reward and value tokens; the deep purple actor and dark green critic create a distinct hierarchy beneath the sequence."
   },
   "version": 1
 }
