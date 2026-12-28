@@ -1,19 +1,19 @@
 {
-  "target": 703,
-  "published": 703,
+  "target": 710,
+  "published": 710,
   "domains": 55,
-  "colours": 3560,
-  "updatedAt": "2026-12-27T22:01:36Z",
+  "colours": 3594,
+  "updatedAt": "2026-12-28T22:07:03Z",
   "reviewed": true,
-  "previousPublished": 696,
+  "previousPublished": 703,
   "added": 7,
   "newIds": [
-    "neurips2026-echo2",
-    "neurips2026-d3po",
-    "neurips2026-ham-world",
-    "neurips2026-poise",
-    "neurips2026-mix-intention",
-    "neurips2026-mhwa",
-    "neurips2026-cv-icrl"
+    "neurips2026-icprl",
+    "neurips2026-id-wm",
+    "neurips2026-costgrad",
+    "neurips2026-ibd",
+    "neurips2026-flowette",
+    "neurips2026-joint-lsp",
+    "neurips2026-beyond-flat-walks"
   ]
 }

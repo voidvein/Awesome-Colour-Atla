@@ -24767,5 +24767,232 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-icprl",
+    "order": 703,
+    "name": "ICPRL",
+    "title": "Learning in Context, Guided by Choice: A Reward-Free Paradigm for Reinforcement Learning with Transformers",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习"
+    ],
+    "mood": "蓝色 × 红色",
+    "colors": [
+      "#4F9EF9",
+      "#EC7055"
+    ],
+    "analysis": "两条蓝色 Transformer 策略共享相同填色，红色细框强调部署时读取最后一个动作输出。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-icprl.webp",
+    "thumbnail": "assets/batch500/neurips2026-icprl-thumb.webp",
+    "figure": "Figure 4",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.08244v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_in_context_guided_by_choice_a_reward_free_paradigm_for_reinforceme/",
+    "provenance": "Dong, Juncheng, He, Bowen, Guo, Moyang, Fang, Ethan X., Yang, Zhuoran, Tarokh, Vahid · Figure 4 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.08244v1/figures/Transformer_policy.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-id-wm",
+    "order": 704,
+    "name": "ID-WM",
+    "title": "Hierarchical World Models with Implicit Dynamics",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "世界模型"
+    ],
+    "mood": "灰色 × 浅蓝色 × 青色",
+    "colors": [
+      "#D5D5D5",
+      "#E5F4FE",
+      "#A4C1C7",
+      "#F7E0B7",
+      "#EF9A37"
+    ],
+    "analysis": "浅灰高层与浅蓝低层并列分区，蓝灰色动力学模块重复出现，橙色突出测试时优化以及规划代价的边界。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-id-wm.webp",
+    "thumbnail": "assets/batch500/neurips2026-id-wm-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.42146v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/hierarchical_world_models_with_implicit_dynamics/",
+    "provenance": "Zhou, Gaoyue, Wu, Yvonne, Cui, Zichen Jeff, Ballas, Nicolas, Assran, Mido, Pinto, Lerrel, LeCun, Yann · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.42146v1/method.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-costgrad",
+    "order": 705,
+    "name": "CostGrad",
+    "title": "Sparse Planning in Visual World Models via Cost Gradients",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "世界模型"
+    ],
+    "mood": "浅蓝色 × 蓝色 × 浅青色",
+    "colors": [
+      "#ECF3F6",
+      "#90ADBD",
+      "#BDDDDC",
+      "#FFF7F0",
+      "#087D83",
+      "#BA6740"
+    ],
+    "analysis": "蓝灰色网格表示完整 token，深青色选中稀疏子集，暖浅橙与橙色边框区分规划代价；下方计算流程以低饱和灰蓝保持统一。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-costgrad.webp",
+    "thumbnail": "assets/batch500/neurips2026-costgrad-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.10274v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/sparse_planning_in_visual_world_models_via_cost_gradients/",
+    "provenance": "Xu, Yingchen, Grefenstette, Edward · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.10274v1/costgrad_method_diagram.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-ibd",
+    "order": 706,
+    "name": "IBD",
+    "title": "Discovering What You Can Control: Interventional Boundary Discovery for Reinforcement Learning",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习"
+    ],
+    "mood": "浅紫色 × 浅蓝色 × 绿色",
+    "colors": [
+      "#DF8EFF",
+      "#CEE3FF",
+      "#75B97F"
+    ],
+    "analysis": "右侧紫色多重检验节点、绿色掩码位和浅蓝色智能体/环境单元分别编码筛选、保留和交互；仅展示控制边界计算的末端。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-ibd.webp",
+    "thumbnail": "assets/batch500/neurips2026-ibd-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2603.18257v3",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/discovering_what_you_can_control_interventional_boundary_discovery_for_reinforce/",
+    "provenance": "Liu, Jiaxin, Cheng, Anzhe, Bogdan, Paul · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2603.18257v3/overview_v2.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-flowette",
+    "order": 707,
+    "name": "Flowette",
+    "title": "Flowette: Flow Matching with Graphette Priors for Graph Generation",
+    "domain": "图学习",
+    "tags": [
+      "图学习",
+      "流匹配"
+    ],
+    "mood": "深绿色 × 橙色 × 红色",
+    "colors": [
+      "#486F58",
+      "#EBA519",
+      "#F0BE5D",
+      "#E87B63",
+      "#8C95E8",
+      "#87A6B1",
+      "#B9898A"
+    ],
+    "analysis": "绿色和金黄色节点对比源图与目标图；金、珊瑚、淡紫三条损失色带在右侧由齿轮呼应，蓝灰与灰粉节点区分 GNN 层。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-flowette.webp",
+    "thumbnail": "assets/batch500/neurips2026-flowette-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2602.23566v6",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/flowette_flow_matching_with_graphette_priors_for_graph_generation/",
+    "provenance": "Wijesinghe, Asiri, Kandanaarachchi, Sevvandi, Steinberg, Daniel M., Ong, Cheng Soon · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2602.23566v6/Flowette.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-joint-lsp",
+    "order": 708,
+    "name": "JointLSP",
+    "title": "When Edge Independence Fails: Joint Graph Diffusion with Latent Sociability Priors",
+    "domain": "图学习",
+    "tags": [
+      "图学习",
+      "扩散模型"
+    ],
+    "mood": "浅蓝色 × 浅橙色 × 浅紫色",
+    "colors": [
+      "#E9F4FD",
+      "#FDF1DE",
+      "#D9C6EE",
+      "#C7DCF2",
+      "#EFE6F8",
+      "#7B3FA0"
+    ],
+    "analysis": "浅蓝与浅暖黄分隔正向加噪和反向去噪，紫色网络边框与浅蓝 MLP 对应反向计算。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-joint-lsp.webp",
+    "thumbnail": "assets/batch500/neurips2026-joint-lsp-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.13765v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/when_edge_independence_fails_joint_graph_diffusion_with_latent_sociabilit/",
+    "provenance": "Jamadandi, Adarsh, Keriven, Nicolas, Roumy, Aline · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.13765v1/lspjointdiffusionfinalcorrected.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-beyond-flat-walks",
+    "order": 709,
+    "name": "MOSAIC",
+    "title": "Beyond Flat Walks: Compositional Abstraction for Autoregressive Graph Generation",
+    "domain": "图学习",
+    "tags": [
+      "图学习"
+    ],
+    "mood": "红色 × 青色 × 橙色",
+    "colors": [
+      "#FF6B6B",
+      "#4ECDC4",
+      "#FF8C00",
+      "#95A5A6",
+      "#16213E"
+    ],
+    "analysis": "深藏蓝根节点和 token 统一语法层，珊瑚红与青绿标记两个社区，橙色回边和对应 token 保持语义一致。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-beyond-flat-walks.webp",
+    "thumbnail": "assets/batch500/neurips2026-beyond-flat-walks-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2611.12160v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/graph_learning/beyond_flat_walks_compositional_abstraction_for_autoregressive_graph_generation/",
+    "provenance": "Bian, Kaiwen, Yang, Andrew H., Wang, Yusu, Parviz, Ali, Mishne, Gal · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2611.12160v1/pipeline_overview_camptothecin_encoding.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]

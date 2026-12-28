@@ -3643,7 +3643,19 @@
     "灰色计算模块与蓝灰色潜在表示反复交替；相同色块明确区分变换层与嵌入张量。": "Gray computational blocks alternate with blue-gray latent representations; repeated fills distinguish transformations from embedding tensors.",
     "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original SVG safely rasterized; Original author schematic retained in full; web image composited on white where transparent, proportionally resized and encoded as WebP. Equal swatch widths do not indicate area proportions.",
     "紫色编码网络与专家路由，暖粉色是输出预测，蓝色区分密集及跨步输入；高饱和品红强调上下层连接。": "Purple denotes the network and expert routing, warm pink the outputs, and blue the dense and strided input sequences; saturated magenta emphasizes cross-level connections.",
-    "蓝、橙、绿、淡紫分别编码状态、动作、奖励和值 token；深紫 Actor 和深绿 Critic 与上方的序列标识形成清楚的层级。": "Blue, orange, green and pale purple encode state, action, reward and value tokens; the deep purple actor and dark green critic create a distinct hierarchy beneath the sequence."
+    "蓝、橙、绿、淡紫分别编码状态、动作、奖励和值 token；深紫 Actor 和深绿 Critic 与上方的序列标识形成清楚的层级。": "Blue, orange, green and pale purple encode state, action, reward and value tokens; the deep purple actor and dark green critic create a distinct hierarchy beneath the sequence.",
+    "两条蓝色 Transformer 策略共享相同填色，红色细框强调部署时读取最后一个动作输出。": "Both transformer policy variants share blue; red outlines distinguish the final action read out at deployment.",
+    "蓝色 × 红色": "Blue × Red",
+    "浅灰高层与浅蓝低层并列分区，蓝灰色动力学模块重复出现，橙色突出测试时优化以及规划代价的边界。": "Light gray and pale blue separate high- and low-level models; blue-gray dynamics blocks recur, while orange emphasizes optimization and planning-cost boundaries.",
+    "灰色 × 浅蓝色 × 青色": "Gray × Pale blue × Teal",
+    "蓝灰色网格表示完整 token，深青色选中稀疏子集，暖浅橙与橙色边框区分规划代价；下方计算流程以低饱和灰蓝保持统一。": "Blue-gray grids mark all tokens, deep teal denotes the selected subset, and warm orange distinguishes the planning cost; subdued gray-blue unifies the lower planning steps.",
+    "浅蓝色 × 蓝色 × 浅青色": "Pale blue × Blue × Pale teal",
+    "右侧紫色多重检验节点、绿色掩码位和浅蓝色智能体/环境单元分别编码筛选、保留和交互；仅展示控制边界计算的末端。": "Purple multiple-testing nodes, green retained mask entries, and pale-blue agent/environment blocks distinguish selection, retention and interaction in the terminal control-boundary computation.",
+    "绿色和金黄色节点对比源图与目标图；金、珊瑚、淡紫三条损失色带在右侧由齿轮呼应，蓝灰与灰粉节点区分 GNN 层。": "Green and gold distinguish coupled source and target nodes. Gold, coral and lavender separate losses, while blue-gray and muted rose distinguish the GNN layers.",
+    "深绿色 × 橙色 × 红色": "Deep green × Orange × Red",
+    "浅蓝与浅暖黄分隔正向加噪和反向去噪，紫色网络边框与浅蓝 MLP 对应反向计算。": "Pale blue and warm cream separate forward noising from reverse denoising; purple module outlines and light-blue MLP blocks identify reverse computation.",
+    "深藏蓝根节点和 token 统一语法层，珊瑚红与青绿标记两个社区，橙色回边和对应 token 保持语义一致。": "Dark navy unifies the root and syntax tokens, coral and teal encode two communities, and orange connects back-edges to corresponding tokens.",
+    "红色 × 青色 × 橙色": "Red × Teal × Orange"
   },
   "version": 1
 }
