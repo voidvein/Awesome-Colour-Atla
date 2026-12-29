@@ -1,19 +1,19 @@
 {
-  "target": 710,
-  "published": 710,
+  "target": 717,
+  "published": 717,
   "domains": 55,
-  "colours": 3594,
-  "updatedAt": "2026-12-28T22:07:03Z",
+  "colours": 3625,
+  "updatedAt": "2026-12-29T22:03:28Z",
   "reviewed": true,
-  "previousPublished": 703,
+  "previousPublished": 710,
   "added": 7,
   "newIds": [
-    "neurips2026-icprl",
-    "neurips2026-id-wm",
-    "neurips2026-costgrad",
-    "neurips2026-ibd",
-    "neurips2026-flowette",
-    "neurips2026-joint-lsp",
-    "neurips2026-beyond-flat-walks"
+    "neurips2026-fidec",
+    "neurips2026-graft",
+    "neurips2026-gormpo",
+    "neurips2026-vigor",
+    "neurips2026-tippfn",
+    "neurips2026-arch-spatiotemporal",
+    "neurips2026-r2r-time-series"
   ]
 }

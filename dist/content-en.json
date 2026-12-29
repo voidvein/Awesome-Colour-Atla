@@ -3655,7 +3655,22 @@
     "深绿色 × 橙色 × 红色": "Deep green × Orange × Red",
     "浅蓝与浅暖黄分隔正向加噪和反向去噪，紫色网络边框与浅蓝 MLP 对应反向计算。": "Pale blue and warm cream separate forward noising from reverse denoising; purple module outlines and light-blue MLP blocks identify reverse computation.",
     "深藏蓝根节点和 token 统一语法层，珊瑚红与青绿标记两个社区，橙色回边和对应 token 保持语义一致。": "Dark navy unifies the root and syntax tokens, coral and teal encode two communities, and orange connects back-edges to corresponding tokens.",
-    "红色 × 青色 × 橙色": "Red × Teal × Orange"
+    "红色 × 青色 × 橙色": "Red × Teal × Orange",
+    "浅珊瑚色表示原始流策略的动作端点，青蓝色标出局部搬运后的动作及路径，灰色起点在两种范式中保持一致。": "Coral marks the base flow action, cyan distinguishes the transported action and its path, and gray anchors the shared noise input.",
+    "灰色 × 浅橙色 × 浅青色": "Gray × Pale orange × Pale teal",
+    "淡蓝填充与深蓝边框标注冻结参数，橙色表示更新的适配器；加粗双层橙框强调加倍更新。": "Light blue and navy outlines mark frozen parameters, orange marks updated adapters, and a doubled orange outline emphasizes the amplified update.",
+    "浅蓝色 × 橙色 × 深蓝色": "Pale blue × Orange × Dark blue",
+    "浅蓝区承载基础 MBPO 回路，浅红区突出生成式分布外正则化；中性灰外框统一系统边界。": "Pale blue contains the base MBPO loop, pale red isolates generative OOD regularization, and neutral gray encloses the full system.",
+    "浅灰色 × 浅红色 × 浅蓝色": "Light gray × Pale red × Pale blue",
+    "蓝色三角形串联递推的潜在动力学模块，黄色损失与红色目标环形成监督色组；截取动力学一致性计算部分，不取环境图像像素。": "Blue triangles repeat across the latent dynamics rollout, with yellow losses and red target rings marking supervision; the crop isolates the consistency computation.",
+    "蓝色 × 黄色 × 红色": "Blue × Yellow × Red",
+    "蓝橙色序列单元区分输入通道，深色列编码训练目标，橙色 TipPFN 模块贯穿训练与推理；仅取编码网格和模型模块实际色，不采样曲线预测图。": "Blue and orange cells distinguish input channels, dark cells mark training targets, and an orange TipPFN block connects training and inference. Forecast curves are not sampled.",
+    "橙色 × 浅蓝色 × 蓝色": "Orange × Pale blue × Blue",
+    "原始 SVG 安全栅格化；裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。": "Original SVG safely rasterized; cropped to retain computational modules and omit non-architecture material; web image composited on white where transparent, proportionally resized and encoded as WebP. Equal swatch widths do not indicate area proportions.",
+    "淡紫承载双流背景、浅蓝区分历史编码器，浅暖黄标注解码层；青绿输入输出与紫色注意力节点在时间和空间两路复用。": "Lavender encloses the two flows, light blue separates history encoders, and warm cream marks decoder layers; mint inputs and outputs and purple attention blocks recur across both streams.",
+    "浅蓝色 × 浅青色 × 浅橙色": "Pale blue × Pale teal × Pale orange",
+    "检索模块采用淡紫背景，较深紫色矩形编码知识库嵌入，桃色圆形突出查询，形成形状与色彩双重区分。": "The retrieval module uses a lavender backdrop and darker purple knowledge-base embedding blocks; peach query circles distinguish roles by both shape and hue.",
+    "蓝色 × 浅橙色 × 浅蓝色": "Blue × Pale orange × Pale blue"
   },
   "version": 1
 }

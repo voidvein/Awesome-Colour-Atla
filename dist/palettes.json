@@ -24994,5 +24994,230 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
     "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-fidec",
+    "order": 710,
+    "name": "FiDec",
+    "title": "Fisher Decorator: Refining Flow Policy via a Local Transport Map",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "流匹配"
+    ],
+    "mood": "灰色 × 浅橙色 × 浅青色",
+    "colors": [
+      "#D5D5D5",
+      "#FFC3AC",
+      "#A1E7FC"
+    ],
+    "analysis": "浅珊瑚色表示原始流策略的动作端点，青蓝色标出局部搬运后的动作及路径，灰色起点在两种范式中保持一致。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-fidec.webp",
+    "thumbnail": "assets/batch500/neurips2026-fidec-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2604.17919v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/fisher_decorator_refining_flow_policy_via_a_local_transport_map/",
+    "provenance": "Cheng, Xiaoyuan, Wang, Haoyu, Yuan, Wenxuan, Wang, Ziyan, Chen, Zonghao, Zeng, Li, Sun, Zhuo · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2604.17919v2/method_comparison.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-graft",
+    "order": 711,
+    "name": "GRAFT",
+    "title": "Gradient Routing Localizes and Removes Unintended Behaviors in RL",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习"
+    ],
+    "mood": "浅蓝色 × 橙色 × 深蓝色",
+    "colors": [
+      "#D6E9F8",
+      "#D96D00",
+      "#0B2647"
+    ],
+    "analysis": "淡蓝填充与深蓝边框标注冻结参数，橙色表示更新的适配器；加粗双层橙框强调加倍更新。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-graft.webp",
+    "thumbnail": "assets/batch500/neurips2026-graft-thumb.webp",
+    "figure": "Figure 1",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.17062v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/gradient_routing_localizes_and_removes_unintended_behaviors_in_rl/",
+    "provenance": "Ward, Jake, Hu, Shawn, Wong, Aria, Hu, Nathan, Woodworth, Bryce, Turner, Alexander Matt, Cloud, Alex · Figure 1 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.17062v1/method_diagram.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-gormpo",
+    "order": 712,
+    "name": "GORMPO",
+    "title": "Generative OOD-regularized Model-based Policy Optimization",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "世界模型"
+    ],
+    "mood": "浅灰色 × 浅红色 × 浅蓝色",
+    "colors": [
+      "#EDEDED",
+      "#FFCCCC",
+      "#CCE4FF"
+    ],
+    "analysis": "浅蓝区承载基础 MBPO 回路，浅红区突出生成式分布外正则化；中性灰外框统一系统边界。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-gormpo.webp",
+    "thumbnail": "assets/batch500/neurips2026-gormpo-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.24405v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/generative_ood_regularized_model_based_policy_optimization/",
+    "provenance": "Tumay, Aysin, Huang, Jiahe, Jortberg, Elise, Yu, Rose · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.24405v2/GORMPO_icon.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-vigor",
+    "order": 713,
+    "name": "VIGOR",
+    "title": "VIGOR: Zero-Shot Visual Generalization via Latent-Space Consistency in Model-Based Reinforcement Learning",
+    "domain": "强化学习",
+    "tags": [
+      "强化学习",
+      "世界模型"
+    ],
+    "mood": "蓝色 × 黄色 × 红色",
+    "colors": [
+      "#A5BDDC",
+      "#FFC000",
+      "#BC3B40",
+      "#4E7DBA"
+    ],
+    "analysis": "蓝色三角形串联递推的潜在动力学模块，黄色损失与红色目标环形成监督色组；截取动力学一致性计算部分，不取环境图像像素。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-vigor.webp",
+    "thumbnail": "assets/batch500/neurips2026-vigor-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.02801v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/reinforcement_learning/vigor_zero-shot_visual_generalization_via_latent-space_consistency_in_model-base/",
+    "provenance": "Park, Mingyu, Noh, Samyeul, Myung, Hyun, Lee, Donghwan · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.02801v2/Overview_of_VIGOR.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-tippfn",
+    "order": 714,
+    "name": "TipPFN",
+    "title": "In-context learning to predict critical transitions in dynamical systems",
+    "domain": "时间序列",
+    "tags": [
+      "时间序列"
+    ],
+    "mood": "橙色 × 浅蓝色 × 蓝色",
+    "colors": [
+      "#F1AE83",
+      "#C3D2DE",
+      "#7B9EB7",
+      "#1E2730",
+      "#F5A30B",
+      "#EAF1F7"
+    ],
+    "analysis": "蓝橙色序列单元区分输入通道，深色列编码训练目标，橙色 TipPFN 模块贯穿训练与推理；仅取编码网格和模型模块实际色，不采样曲线预测图。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-tippfn.webp",
+    "thumbnail": "assets/batch500/neurips2026-tippfn-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.12308v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/time_series/in_context_learning_to_predict_critical_transitions_in_dynamical_systems/",
+    "provenance": "Sevinchan, Yunus, Nathaniel, Juan, UeltzhÃ¶ffer, Kai, Roesch, Carla, Laschos, Vaios, Weber, Tobias, Fan, Hang, Ramien, Gregor, Haux, Johannes, Gentine, Pierre, Herdeanu, Benjamin · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.12308v2/overview_v2.svg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "原始 SVG 安全栅格化；裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-arch-spatiotemporal",
+    "order": 715,
+    "name": "ARCH",
+    "title": "Arbitrarily Conditioned Hierarchical Flows for Spatiotemporal Events",
+    "domain": "时间序列",
+    "tags": [
+      "时间序列",
+      "流匹配",
+      "Transformer"
+    ],
+    "mood": "浅蓝色 × 浅青色 × 浅橙色",
+    "colors": [
+      "#ECEDFF",
+      "#E9F8F5",
+      "#DCE8FF",
+      "#FFECD1",
+      "#B1B4DF",
+      "#E9E9F5",
+      "#D7D7D7",
+      "#FEF0E7"
+    ],
+    "analysis": "淡紫承载双流背景、浅蓝区分历史编码器，浅暖黄标注解码层；青绿输入输出与紫色注意力节点在时间和空间两路复用。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-arch-spatiotemporal.webp",
+    "thumbnail": "assets/batch500/neurips2026-arch-spatiotemporal-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2605.01226v2",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/time_series/arbitrarily_conditioned_hierarchical_flows_for_spatiotemporal_events/",
+    "provenance": "Chen, Keyan, Yuan, Qiwei, Xu, Zhitong, Shen, Bin, Zhe, Shandian · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2605.01226v2/ARCH_architecture.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留原图完整计算示意；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
+  },
+  {
+    "id": "neurips2026-r2r-time-series",
+    "order": 716,
+    "name": "R2R",
+    "title": "From Retrieval to Recognition:Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification",
+    "domain": "时间序列",
+    "tags": [
+      "时间序列"
+    ],
+    "mood": "蓝色 × 浅橙色 × 浅蓝色",
+    "colors": [
+      "#A7A2CD",
+      "#F8CAAC",
+      "#C7C5DF",
+      "#E4E3EF"
+    ],
+    "analysis": "检索模块采用淡紫背景，较深紫色矩形编码知识库嵌入，桃色圆形突出查询，形成形状与色彩双重区分。",
+    "usage": "可参考模块填色与强调色分工；保留深色文字和连线以维持可读性。",
+    "image": "assets/batch500/neurips2026-r2r-time-series.webp",
+    "thumbnail": "assets/batch500/neurips2026-r2r-time-series-thumb.webp",
+    "figure": "Figure 2",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/html/2610.26114v1",
+    "sourceLabel": "arXiv · 原论文",
+    "noteUrl": "https://papernotes.org/NeurIPS2026/time_series/from_retrieval_to_recognition_knowledge_enhanced_post_training_of_time_seri/",
+    "provenance": "Liu, Zhen, Wang, Yucheng, Du, Yingpeng, Wei, Tianjun, Ma, Qianli, Wu, Min, Zhang, Jie, Sun, Zhu · Figure 2 · CC BY 4.0",
+    "imageSource": "https://arxiv.org/html/2610.26114v1/Fig_framework_202609.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "裁切保留计算模块，排除非架构内容；网页版本以白底合成透明区（如有）、等比缩放并转存 WebP。色卡等宽，不表示面积比例。",
+    "reviewStatus": "visually_reviewed"
   }
 ]
