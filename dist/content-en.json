@@ -3670,7 +3670,19 @@
     "淡紫承载双流背景、浅蓝区分历史编码器，浅暖黄标注解码层；青绿输入输出与紫色注意力节点在时间和空间两路复用。": "Lavender encloses the two flows, light blue separates history encoders, and warm cream marks decoder layers; mint inputs and outputs and purple attention blocks recur across both streams.",
     "浅蓝色 × 浅青色 × 浅橙色": "Pale blue × Pale teal × Pale orange",
     "检索模块采用淡紫背景，较深紫色矩形编码知识库嵌入，桃色圆形突出查询，形成形状与色彩双重区分。": "The retrieval module uses a lavender backdrop and darker purple knowledge-base embedding blocks; peach query circles distinguish roles by both shape and hue.",
-    "蓝色 × 浅橙色 × 浅蓝色": "Blue × Pale orange × Pale blue"
+    "蓝色 × 浅橙色 × 浅蓝色": "Blue × Pale orange × Pale blue",
+    "浅蓝梯形表示跨单位的集合汇总，暖粉梯形表示各单位独立的时序预测；两条运算路径用冷暖对比区分。": "Pale blue identifies the cross-unit set summary and warm pink the per-unit sequence model, separating the two computational paths.",
+    "浅蓝色 × 红色": "Pale blue × Red",
+    "浅蓝序列 token 对应共享及聚合表示，红色主序列与绿色协变量在编码与混合前保持独立，淡黄查询 token 与蓝色上下文区分。": "Light-blue tokens represent shared and aggregated states, red and green distinguish the main series and covariates before mixing, and pale-yellow queries contrast with blue context tokens.",
+    "浅蓝色 × 浅红色 × 红色": "Pale blue × Pale red × Red",
+    "浅蓝、浅绿与淡黄的连续嵌入，在对应的多尺度码本及量化输出中复用相同色系，较深填色强化量化后的离散表示。": "Pale blue, green and yellow embeddings retain their hue families in the multi-scale patch codebook and quantized outputs; deeper fills emphasize the discrete representation.",
+    "淡青绿色 PMA 模块居中，粉色记忆节点与浅橙、深橙的权重块形成清晰分工。": "A pale teal PMA block anchors the composition, with a pink memory node and two shades of orange distinguishing weight blocks.",
+    "浅青色 × 橙色 × 浅粉色": "Pale teal × Orange × Pale pink",
+    "绿、橙、红、蓝的序列片段重复编码不同变量；浅暖色注意力与浅蓝预测头使两路计算的层级一致。": "Green, orange, red and blue segments consistently encode variables; warm attention blocks and light-blue prediction heads align the two streams visually.",
+    "绿色 × 浅橙色 × 浅红色": "Green × Pale orange × Pale red",
+    "紫色离散词元与淡黄堆叠结构统一嵌入示意，浅绿时间编码器、浅蓝变量编码器及淡黄嵌入层按功能分色。": "Purple discrete tokens and pale-yellow stacks unify the embedding diagram; pale green, blue and yellow separate temporal, variate and embedding layers.",
+    "深青蓝隐藏状态和绿色输出重复形成时间链，黄色横向递推箭头与红色输出映射形成方向编码；彩色输入点区分多尺度特征。": "Deep teal-blue hidden states and green outputs repeat along time; yellow recurrence arrows and red output projections distinguish directions, while colored input dots mark multi-scale features.",
+    "绿色 × 深蓝色 × 红色": "Green × Dark blue × Red"
   },
   "version": 1
 }

@@ -1,19 +1,19 @@
 {
-  "target": 717,
-  "published": 717,
+  "target": 724,
+  "published": 724,
   "domains": 55,
-  "colours": 3625,
-  "updatedAt": "2026-12-29T22:03:28Z",
+  "colours": 3663,
+  "updatedAt": "2026-12-30T22:04:06Z",
   "reviewed": true,
-  "previousPublished": 710,
+  "previousPublished": 717,
   "added": 7,
   "newIds": [
-    "neurips2026-fidec",
-    "neurips2026-graft",
-    "neurips2026-gormpo",
-    "neurips2026-vigor",
-    "neurips2026-tippfn",
-    "neurips2026-arch-spatiotemporal",
-    "neurips2026-r2r-time-series"
+    "neurips2026-set-sequence",
+    "neurips2026-ts-icl",
+    "neurips2026-comet-ts",
+    "neurips2026-progressive-memory-transformer",
+    "neurips2026-cvta",
+    "neurips2026-mdtim",
+    "neurips2026-logsig-ssm"
   ]
 }
