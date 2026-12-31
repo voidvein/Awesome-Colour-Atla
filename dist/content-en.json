@@ -3682,7 +3682,17 @@
     "绿色 × 浅橙色 × 浅红色": "Green × Pale orange × Pale red",
     "紫色离散词元与淡黄堆叠结构统一嵌入示意，浅绿时间编码器、浅蓝变量编码器及淡黄嵌入层按功能分色。": "Purple discrete tokens and pale-yellow stacks unify the embedding diagram; pale green, blue and yellow separate temporal, variate and embedding layers.",
     "深青蓝隐藏状态和绿色输出重复形成时间链，黄色横向递推箭头与红色输出映射形成方向编码；彩色输入点区分多尺度特征。": "Deep teal-blue hidden states and green outputs repeat along time; yellow recurrence arrows and red output projections distinguish directions, while colored input dots mark multi-scale features.",
-    "绿色 × 深蓝色 × 红色": "Green × Dark blue × Red"
+    "绿色 × 深蓝色 × 红色": "Green × Dark blue × Red",
+    "淡黄框集中标示三个损失项，粉色训练背景与深蓝过程箭头区分计算阶段，红色虚线强调统一损失。": "Pale yellow groups the three loss terms; a pink training background, navy process arrows and a red dashed outline emphasize the unified objective.",
+    "浅绿计算面板搭配深绿轮廓，珊瑚色方向标记和灰色观测节点区分速度场内的缺失与已观测位置。": "A pale green computation panel and darker green outline frame coral directional marks and gray observed nodes, distinguishing missing from observed positions.",
+    "浅蓝主干与浅绿色采样和分布区域形成清楚分区，暖黄奖励框使优化反馈从预测路径中凸显。": "A pale-blue backbone separates from pale-green sampling and distribution regions; a warm reward block highlights optimization feedback.",
+    "共享主干采用冷蓝层叠结构，绿色和橙色分别贯穿两种潜在时序表示与双向转换，虚线与实线强化路径区分。": "Cool blue layers form the shared backbone; green and orange track the two latent temporal representations and bidirectional transitions, with dashed and solid paths.",
+    "橙色调制区域与蓝色时空建模区域对应两阶段，紫粉色聚合模块单独突出，绿色全连接层收束输出。": "An orange modulation region and blue spatiotemporal region distinguish two stages, with a pink-purple aggregation block and green output layer.",
+    "浅橙变量混合器与浅蓝时间混合器构成模块级冷暖对照；粉、黄、绿 token 分别对应目标、过去协变量和未来协变量。": "Pale orange variate mixing and pale blue time mixing set up a warm/cool module contrast; pink, yellow and green tokens mark targets, past covariates and future covariates.",
+    "暖橙语义预测器与浅绿极值控制模块形成并列分区，深青蓝数据连接与浅灰变换模块使两条计算支路易读。": "Warm orange semantic prediction and pale green extreme-control modules form two regions; deep teal connections and pale-gray transformer blocks maintain readable data flow.",
+    "浅橙色 × 浅红色 × 红色": "Pale orange × Pale red × Red",
+    "浅橙色 × 橙色 × 浅粉色": "Pale orange × Orange × Pale pink",
+    "浅橙色 × 浅灰色 × 深蓝色": "Pale orange × Pale gray × Deep blue"
   },
   "version": 1
 }
