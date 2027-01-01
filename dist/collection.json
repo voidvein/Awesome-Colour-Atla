@@ -1,19 +1,19 @@
 {
-  "target": 731,
-  "published": 731,
+  "target": 738,
+  "published": 738,
   "domains": 55,
-  "colours": 3700,
-  "updatedAt": "2026-12-31T22:07:27Z",
+  "colours": 3740,
+  "updatedAt": "2027-01-01T22:02:38Z",
   "reviewed": true,
-  "previousPublished": 724,
+  "previousPublished": 731,
   "added": 7,
   "newIds": [
-    "neurips2026-diffpts",
-    "neurips2026-misspath-fm",
-    "neurips2026-dgf",
-    "neurips2026-olio",
-    "neurips2026-simbad",
-    "neurips2026-tirex-2",
-    "neurips2026-e4gen"
+    "neurips2026-emc",
+    "neurips2026-chase",
+    "neurips2026-smnc",
+    "neurips2026-geotransolver",
+    "neurips2026-gist",
+    "neurips2026-advectra",
+    "neurips2026-lgn"
   ]
 }

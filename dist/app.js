@@ -98,7 +98,7 @@ $('#download-all').onclick=()=>{
 async function loadPapers(){
  if(loading)return;loading=true;loadState='loading';$('#cards').setAttribute('aria-busy','true');$('#load-error').hidden=true;$('#results').textContent=t('loading');$('#download-all').disabled=true;
  try{
-  const responses=await Promise.all([fetch('palettes.json?v=38973c79605af955'),fetch('content-en.json?v=38973c79605af955'),fetch('content-zh.json?v=38973c79605af955')]);if(responses.some(r=>!r.ok))throw Error('Data could not be loaded');
+  const responses=await Promise.all([fetch('palettes.json?v=d16dc3af1e15a6aa'),fetch('content-en.json?v=d16dc3af1e15a6aa'),fetch('content-zh.json?v=d16dc3af1e15a6aa')]);if(responses.some(r=>!r.ok))throw Error('Data could not be loaded');
   const [data,english,chinese]=await Promise.all(responses.map(r=>r.json()));
   if(!english||english.version!==1||!english.strings||typeof english.strings!=='object')throw Error('Invalid English dictionary');
   if(!chinese||chinese.version!==1||!chinese.strings||typeof chinese.strings!=='object')throw Error('Invalid Chinese dictionary');
